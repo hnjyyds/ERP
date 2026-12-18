@@ -1,0 +1,2012 @@
+[
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:17:09.080Z",
+    "items": [
+      {
+        "tab": "银行水单汇总",
+        "label": "收款性质",
+        "open": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": [
+            978,
+            216,
+            1178.8203125,
+            354
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                983,
+                221,
+                1173.8203125,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "预收",
+              "b": [
+                983,
+                253,
+                1173.8203125,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "普通",
+              "b": [
+                983,
+                285,
+                1173.8203125,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "退税",
+              "b": [
+                983,
+                317,
+                1173.8203125,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-0-1440.png",
+        "edge": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": [
+            978,
+            216,
+            1178.8203125,
+            354
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                983,
+                221,
+                1173.8203125,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "预收",
+              "b": [
+                983,
+                253,
+                1173.8203125,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "普通",
+              "b": [
+                983,
+                285,
+                1173.8203125,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "退税",
+              "b": [
+                983,
+                317,
+                1173.8203125,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "退税",
+        "valueShot": "screenshots/report-picked-0-1440.png",
+        "closed": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "货款支付情况",
+        "label": "状态",
+        "open": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": [
+            1196,
+            216,
+            1398.5,
+            354
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                1201,
+                221,
+                1393.5,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "待审批",
+              "b": [
+                1201,
+                253,
+                1393.5,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已审批",
+              "b": [
+                1201,
+                285,
+                1393.5,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退回",
+              "b": [
+                1201,
+                317,
+                1393.5,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-1-1440.png",
+        "edge": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": [
+            1196,
+            216,
+            1398.5,
+            354
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                1201,
+                221,
+                1393.5,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "待审批",
+              "b": [
+                1201,
+                253,
+                1393.5,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已审批",
+              "b": [
+                1201,
+                285,
+                1393.5,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退回",
+              "b": [
+                1201,
+                317,
+                1393.5,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "已退回",
+        "valueShot": "screenshots/report-picked-1-1440.png",
+        "closed": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "费用支付情况",
+        "label": "费用类型",
+        "open": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": [
+            1061,
+            216,
+            1223.9453125,
+            450
+          ],
+          "scroll": [
+            0,
+            224,
+            224
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                1066,
+                221,
+                1218.9453125,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "货代费",
+              "b": [
+                1066,
+                253,
+                1218.9453125,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "保险费",
+              "b": [
+                1066,
+                285,
+                1218.9453125,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "运输费",
+              "b": [
+                1066,
+                317,
+                1218.9453125,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "查验费",
+              "b": [
+                1066,
+                349,
+                1218.9453125,
+                381
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "快递费",
+              "b": [
+                1066,
+                381,
+                1218.9453125,
+                413
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "其他费用",
+              "b": [
+                1066,
+                413,
+                1218.9453125,
+                445
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-2-1440.png",
+        "edge": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": [
+            1061,
+            216,
+            1223.9453125,
+            450
+          ],
+          "scroll": [
+            0,
+            224,
+            224
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                1066,
+                221,
+                1218.9453125,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "货代费",
+              "b": [
+                1066,
+                253,
+                1218.9453125,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "保险费",
+              "b": [
+                1066,
+                285,
+                1218.9453125,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "运输费",
+              "b": [
+                1066,
+                317,
+                1218.9453125,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "查验费",
+              "b": [
+                1066,
+                349,
+                1218.9453125,
+                381
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "快递费",
+              "b": [
+                1066,
+                381,
+                1218.9453125,
+                413
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "其他费用",
+              "b": [
+                1066,
+                413,
+                1218.9453125,
+                445
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "其他费用",
+        "valueShot": "screenshots/report-picked-2-1440.png",
+        "closed": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "申报退税统计",
+        "label": "状态",
+        "open": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": [
+            978,
+            216,
+            1178.8203125,
+            386
+          ],
+          "scroll": [
+            0,
+            160,
+            160
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                983,
+                221,
+                1173.8203125,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "已领用",
+              "b": [
+                983,
+                253,
+                1173.8203125,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已回单",
+              "b": [
+                983,
+                285,
+                1173.8203125,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已核销",
+              "b": [
+                983,
+                317,
+                1173.8203125,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退税",
+              "b": [
+                983,
+                349,
+                1173.8203125,
+                381
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-3-1440.png",
+        "edge": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": [
+            978,
+            216,
+            1178.8203125,
+            386
+          ],
+          "scroll": [
+            0,
+            160,
+            160
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                983,
+                221,
+                1173.8203125,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "已领用",
+              "b": [
+                983,
+                253,
+                1173.8203125,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已回单",
+              "b": [
+                983,
+                285,
+                1173.8203125,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已核销",
+              "b": [
+                983,
+                317,
+                1173.8203125,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退税",
+              "b": [
+                983,
+                349,
+                1173.8203125,
+                381
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "已退税",
+        "valueShot": "screenshots/report-picked-3-1440.png",
+        "closed": {
+          "size": [
+            1440,
+            900
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      }
+    ],
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:17:19.218Z",
+    "items": [
+      {
+        "tab": "银行水单汇总",
+        "label": "收款性质",
+        "open": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": [
+            859,
+            216,
+            1019,
+            354
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                864,
+                221,
+                1014,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "预收",
+              "b": [
+                864,
+                253,
+                1014,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "普通",
+              "b": [
+                864,
+                285,
+                1014,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "退税",
+              "b": [
+                864,
+                317,
+                1014,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-0-1280.png",
+        "edge": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": [
+            859,
+            216,
+            1019,
+            354
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                864,
+                221,
+                1014,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "预收",
+              "b": [
+                864,
+                253,
+                1014,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "普通",
+              "b": [
+                864,
+                285,
+                1014,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "退税",
+              "b": [
+                864,
+                317,
+                1014,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "退税",
+        "valueShot": "screenshots/report-picked-0-1280.png",
+        "closed": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "货款支付情况",
+        "label": "状态",
+        "open": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": [
+            1073,
+            216,
+            1238.515625,
+            354
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                1078,
+                221,
+                1233.515625,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "待审批",
+              "b": [
+                1078,
+                253,
+                1233.515625,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已审批",
+              "b": [
+                1078,
+                285,
+                1233.515625,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退回",
+              "b": [
+                1078,
+                317,
+                1233.515625,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-1-1280.png",
+        "edge": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": [
+            1073,
+            216,
+            1238.515625,
+            354
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                1078,
+                221,
+                1233.515625,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "待审批",
+              "b": [
+                1078,
+                253,
+                1233.515625,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已审批",
+              "b": [
+                1078,
+                285,
+                1233.515625,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退回",
+              "b": [
+                1078,
+                317,
+                1233.515625,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "已退回",
+        "valueShot": "screenshots/report-picked-1-1280.png",
+        "closed": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "费用支付情况",
+        "label": "费用类型",
+        "open": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": [
+            1073,
+            216,
+            1238.515625,
+            450
+          ],
+          "scroll": [
+            0,
+            224,
+            224
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                1078,
+                221,
+                1233.515625,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "货代费",
+              "b": [
+                1078,
+                253,
+                1233.515625,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "保险费",
+              "b": [
+                1078,
+                285,
+                1233.515625,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "运输费",
+              "b": [
+                1078,
+                317,
+                1233.515625,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "查验费",
+              "b": [
+                1078,
+                349,
+                1233.515625,
+                381
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "快递费",
+              "b": [
+                1078,
+                381,
+                1233.515625,
+                413
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "其他费用",
+              "b": [
+                1078,
+                413,
+                1233.515625,
+                445
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-2-1280.png",
+        "edge": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": [
+            1073,
+            216,
+            1238.515625,
+            450
+          ],
+          "scroll": [
+            0,
+            224,
+            224
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                1078,
+                221,
+                1233.515625,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "货代费",
+              "b": [
+                1078,
+                253,
+                1233.515625,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "保险费",
+              "b": [
+                1078,
+                285,
+                1233.515625,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "运输费",
+              "b": [
+                1078,
+                317,
+                1233.515625,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "查验费",
+              "b": [
+                1078,
+                349,
+                1233.515625,
+                381
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "快递费",
+              "b": [
+                1078,
+                381,
+                1233.515625,
+                413
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "其他费用",
+              "b": [
+                1078,
+                413,
+                1233.515625,
+                445
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "其他费用",
+        "valueShot": "screenshots/report-picked-2-1280.png",
+        "closed": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "申报退税统计",
+        "label": "状态",
+        "open": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": [
+            859,
+            216,
+            1019,
+            386
+          ],
+          "scroll": [
+            0,
+            160,
+            160
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                864,
+                221,
+                1014,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "已领用",
+              "b": [
+                864,
+                253,
+                1014,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已回单",
+              "b": [
+                864,
+                285,
+                1014,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已核销",
+              "b": [
+                864,
+                317,
+                1014,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退税",
+              "b": [
+                864,
+                349,
+                1014,
+                381
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-3-1280.png",
+        "edge": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": [
+            859,
+            216,
+            1019,
+            386
+          ],
+          "scroll": [
+            0,
+            160,
+            160
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                864,
+                221,
+                1014,
+                253
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "已领用",
+              "b": [
+                864,
+                253,
+                1014,
+                285
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已回单",
+              "b": [
+                864,
+                285,
+                1014,
+                317
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已核销",
+              "b": [
+                864,
+                317,
+                1014,
+                349
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退税",
+              "b": [
+                864,
+                349,
+                1014,
+                381
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "已退税",
+        "valueShot": "screenshots/report-picked-3-1280.png",
+        "closed": {
+          "size": [
+            1280,
+            720
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      }
+    ],
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:17:29.603Z",
+    "items": [
+      {
+        "tab": "银行水单汇总",
+        "label": "收款性质",
+        "open": {
+          "size": [
+            390,
+            844
+          ],
+          "box": [
+            31,
+            518,
+            359,
+            656
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                36,
+                523,
+                354,
+                555
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "预收",
+              "b": [
+                36,
+                555,
+                354,
+                587
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "普通",
+              "b": [
+                36,
+                587,
+                354,
+                619
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "退税",
+              "b": [
+                36,
+                619,
+                354,
+                651
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-0-390.png",
+        "edge": {
+          "size": [
+            390,
+            844
+          ],
+          "box": [
+            31,
+            518,
+            359,
+            656
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                36,
+                523,
+                354,
+                555
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "预收",
+              "b": [
+                36,
+                555,
+                354,
+                587
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "普通",
+              "b": [
+                36,
+                587,
+                354,
+                619
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "退税",
+              "b": [
+                36,
+                619,
+                354,
+                651
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "退税",
+        "valueShot": "screenshots/report-picked-0-390.png",
+        "closed": {
+          "size": [
+            390,
+            844
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "货款支付情况",
+        "label": "状态",
+        "open": {
+          "size": [
+            390,
+            844
+          ],
+          "box": [
+            31,
+            596,
+            359,
+            734
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                36,
+                601,
+                354,
+                633
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "待审批",
+              "b": [
+                36,
+                633,
+                354,
+                665
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已审批",
+              "b": [
+                36,
+                665,
+                354,
+                697
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退回",
+              "b": [
+                36,
+                697,
+                354,
+                729
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-1-390.png",
+        "edge": {
+          "size": [
+            390,
+            844
+          ],
+          "box": [
+            31,
+            596,
+            359,
+            734
+          ],
+          "scroll": [
+            0,
+            128,
+            128
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                36,
+                601,
+                354,
+                633
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "待审批",
+              "b": [
+                36,
+                633,
+                354,
+                665
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已审批",
+              "b": [
+                36,
+                665,
+                354,
+                697
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退回",
+              "b": [
+                36,
+                697,
+                354,
+                729
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "已退回",
+        "valueShot": "screenshots/report-picked-1-390.png",
+        "closed": {
+          "size": [
+            390,
+            844
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "费用支付情况",
+        "label": "费用类型",
+        "open": {
+          "size": [
+            390,
+            844
+          ],
+          "box": [
+            31,
+            596,
+            359,
+            830
+          ],
+          "scroll": [
+            0,
+            224,
+            224
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                36,
+                601,
+                354,
+                633
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "货代费",
+              "b": [
+                36,
+                633,
+                354,
+                665
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "保险费",
+              "b": [
+                36,
+                665,
+                354,
+                697
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "运输费",
+              "b": [
+                36,
+                697,
+                354,
+                729
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "查验费",
+              "b": [
+                36,
+                729,
+                354,
+                761
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "快递费",
+              "b": [
+                36,
+                761,
+                354,
+                793
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "其他费用",
+              "b": [
+                36,
+                793,
+                354,
+                825
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-2-390.png",
+        "edge": {
+          "size": [
+            390,
+            844
+          ],
+          "box": [
+            31,
+            596,
+            359,
+            830
+          ],
+          "scroll": [
+            0,
+            224,
+            224
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                36,
+                601,
+                354,
+                633
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "货代费",
+              "b": [
+                36,
+                633,
+                354,
+                665
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "保险费",
+              "b": [
+                36,
+                665,
+                354,
+                697
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "运输费",
+              "b": [
+                36,
+                697,
+                354,
+                729
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "查验费",
+              "b": [
+                36,
+                729,
+                354,
+                761
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "快递费",
+              "b": [
+                36,
+                761,
+                354,
+                793
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "其他费用",
+              "b": [
+                36,
+                793,
+                354,
+                825
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "其他费用",
+        "valueShot": "screenshots/report-picked-2-390.png",
+        "closed": {
+          "size": [
+            390,
+            844
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      },
+      {
+        "tab": "申报退税统计",
+        "label": "状态",
+        "open": {
+          "size": [
+            390,
+            844
+          ],
+          "box": [
+            31,
+            518,
+            359,
+            688
+          ],
+          "scroll": [
+            0,
+            160,
+            160
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                36,
+                523,
+                354,
+                555
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "已领用",
+              "b": [
+                36,
+                555,
+                354,
+                587
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已回单",
+              "b": [
+                36,
+                587,
+                354,
+                619
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已核销",
+              "b": [
+                36,
+                619,
+                354,
+                651
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退税",
+              "b": [
+                36,
+                651,
+                354,
+                683
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "openShot": "screenshots/report-option-3-390.png",
+        "edge": {
+          "size": [
+            390,
+            844
+          ],
+          "box": [
+            31,
+            518,
+            359,
+            688
+          ],
+          "scroll": [
+            0,
+            160,
+            160
+          ],
+          "keys": [
+            {
+              "name": "全部",
+              "b": [
+                36,
+                523,
+                354,
+                555
+              ],
+              "selected": true,
+              "hit": true
+            },
+            {
+              "name": "已领用",
+              "b": [
+                36,
+                555,
+                354,
+                587
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已回单",
+              "b": [
+                36,
+                587,
+                354,
+                619
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已核销",
+              "b": [
+                36,
+                619,
+                354,
+                651
+              ],
+              "selected": false,
+              "hit": true
+            },
+            {
+              "name": "已退税",
+              "b": [
+                36,
+                651,
+                354,
+                683
+              ],
+              "selected": false,
+              "hit": true
+            }
+          ]
+        },
+        "pick": "已退税",
+        "valueShot": "screenshots/report-picked-3-390.png",
+        "closed": {
+          "size": [
+            390,
+            844
+          ],
+          "box": null,
+          "scroll": null,
+          "keys": []
+        }
+      }
+    ],
+    "result": "实测",
+    "done": true
+  }
+]

@@ -1,0 +1,4931 @@
+[
+  {
+    "route": "/finance/port-data",
+    "id": "D07",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:05.385Z",
+    "initial": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-finance-port-data-initial-1440.png",
+    "draft": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "UIQA529-预览不导入",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-finance-port-data-draft-1440.png",
+    "reset": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "resetShot": "screenshots/extra-finance-port-data-reset-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D07",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:07.918Z",
+    "initial": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-finance-port-data-initial-1280.png",
+    "draft": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "UIQA529-预览不导入",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-finance-port-data-draft-1280.png",
+    "reset": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "resetShot": "screenshots/extra-finance-port-data-reset-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D07",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:10.113Z",
+    "initial": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-finance-port-data-initial-390.png",
+    "draft": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "UIQA529-预览不导入",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-finance-port-data-draft-390.png",
+    "reset": {
+      "txt": "业务模块\n\n口岸数据\n76\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "fields": [
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口\n全部",
+          "value": "全部",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "页码",
+          "value": "50 条/页",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "批次号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "数据来源",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "导入日期",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关单号",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关回单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "进出口类型\n出口",
+          "value": "出口",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "商品名称",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "报关金额",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "resetShot": "screenshots/extra-finance-port-data-reset-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D02",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:12.422Z",
+    "initial": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "QA261112 测试经办",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-orders-initial-1440.png",
+    "blur": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-warehouse-inbound-orders-blur-1440.png",
+    "options": [
+      "工厂",
+      "公司仓库",
+      "QA261112 测试仓库"
+    ],
+    "change": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "changeShot": "screenshots/extra-warehouse-inbound-orders-change-1440.png",
+    "draft": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-orders-draft-1440.png",
+    "reopened": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "QA261112 测试经办",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-orders-reopened-1440.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D02",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:20.069Z",
+    "initial": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "QA261112 测试经办",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-orders-initial-1280.png",
+    "blur": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-warehouse-inbound-orders-blur-1280.png",
+    "options": [
+      "工厂",
+      "公司仓库",
+      "QA261112 测试仓库"
+    ],
+    "change": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "changeShot": "screenshots/extra-warehouse-inbound-orders-change-1280.png",
+    "draft": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-orders-draft-1280.png",
+    "reopened": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "QA261112 测试经办",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-orders-reopened-1280.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D02",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:27.754Z",
+    "initial": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "QA261112 测试经办",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-orders-initial-390.png",
+    "blur": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-warehouse-inbound-orders-blur-390.png",
+    "options": [
+      "工厂",
+      "公司仓库",
+      "QA261112 测试仓库"
+    ],
+    "change": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "changeShot": "screenshots/extra-warehouse-inbound-orders-change-390.png",
+    "draft": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-orders-draft-390.png",
+    "reopened": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "PC-HR36RU",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "QA261112 测试仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "QA261112-A01",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "QA261112 测试经办",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管 / demo / 业务部",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-orders-reopened-390.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D07",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:36.232Z",
+    "initial": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-plans-initial-1440.png",
+    "draft": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-plans-draft-1440.png",
+    "reopened": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-plans-reopened-1440.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D07",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:42.952Z",
+    "initial": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-plans-initial-1280.png",
+    "draft": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-plans-draft-1280.png",
+    "reopened": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-plans-reopened-1280.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D07",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:49.312Z",
+    "initial": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-plans-initial-390.png",
+    "draft": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-plans-draft-390.png",
+    "reopened": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "PC-HR36RU / QA261112 测试供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-plans-reopened-390.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D07",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:18:54.261Z",
+    "initial": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-plans-initial-1440.png",
+    "draft": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-plans-draft-1440.png",
+    "reopened": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-plans-reopened-1440.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D07",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:19:00.771Z",
+    "initial": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-plans-initial-1280.png",
+    "draft": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-plans-draft-1280.png",
+    "reopened": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-plans-reopened-1280.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D07",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:19:07.282Z",
+    "initial": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-plans-initial-390.png",
+    "draft": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-plans-draft-390.png",
+    "reopened": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\nSP-DAEPEG / Q",
+          "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-plans-reopened-390.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D07",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:19:13.955Z",
+    "initial": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-orders-initial-1440.png",
+    "draft": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-orders-draft-1440.png",
+    "reopened": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-orders-reopened-1440.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D07",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:19:20.437Z",
+    "initial": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-orders-initial-1280.png",
+    "draft": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-orders-draft-1280.png",
+    "reopened": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-orders-reopened-1280.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D07",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:19:26.879Z",
+    "initial": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-orders-initial-390.png",
+    "draft": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA529 临时经办人",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-orders-draft-390.png",
+    "reopened": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "演示业务主管",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-11-12",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-orders-reopened-390.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D04",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:19:33.837Z",
+    "initial": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-finance-tax-initial-1440.png",
+    "blur": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-finance-tax-blur-1440.png",
+    "automatic": [
+      [
+        "保存后自动生成",
+        true,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ]
+    ],
+    "options": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "optionsShot": "screenshots/extra-finance-tax-options-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D04",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:19:38.047Z",
+    "initial": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-finance-tax-initial-1280.png",
+    "blur": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-finance-tax-blur-1280.png",
+    "automatic": [
+      [
+        "保存后自动生成",
+        true,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ]
+    ],
+    "options": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "optionsShot": "screenshots/extra-finance-tax-options-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D04",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:19:42.051Z",
+    "initial": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-finance-tax-initial-390.png",
+    "blur": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-finance-tax-blur-390.png",
+    "automatic": [
+      [
+        "保存后自动生成",
+        true,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ],
+      [
+        "",
+        false,
+        false
+      ]
+    ],
+    "options": {
+      "txt": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+      "fields": [
+        {
+          "label": "核销单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "领用日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "关联出运单",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出运单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "业务员姓名",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "客户名称",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "有效期至",
+          "value": "2027-01-17",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "可退税金额",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "币种",
+          "value": "USD",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "备注",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "optionsShot": "screenshots/extra-finance-tax-options-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

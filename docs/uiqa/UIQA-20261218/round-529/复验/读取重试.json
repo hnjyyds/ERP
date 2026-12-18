@@ -1,0 +1,935 @@
+[
+  {
+    "route": "/workspace/notifications",
+    "id": "申请读取",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-OHpWpsQ6.js",
+    "time": "2026-12-18T06:28:11.242Z",
+    "cases": [
+      {
+        "code": "PR-ZAWWF6",
+        "failure": {
+          "route": "/finance/payments/requests/46c941cf-01bf-4a0f-8715-ca697f2dafab",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n付款管理\n76\n付款管理\n付款申请详情\n无法读取这张申请。请确认访问权限或重试。\n重 试",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "重 试",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "before": "screenshots/blocked-0-1440.png",
+        "restored": {
+          "route": "/finance/payments/requests/46c941cf-01bf-4a0f-8715-ca697f2dafab",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n付款管理\n76\n付款管理\n付款申请详情\n付款申请号\nPR-ZAWWF6\n状态\n已审批\n申请日期\n2026-11-12\n申请人\n系统管理员\n供应商名称\nQA261112 测试供应商\n供应商发票号\nQA261112-INV01\n付款类别\n货款\n申请金额\nRMB 60.00\n审批金额\nRMB 60.00\n已付\nRMB 60.00\n审批人\n演示财务主管\n审批日期\n2026-11-12\n备注\nQA261112 并发60测试\n查找关联发票",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "查找关联发票",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "after": "screenshots/retry-0-1440.png",
+        "back": {
+          "route": "/finance/payments",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n付款管理\n76\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "发票登记",
+              false
+            ],
+            [
+              "UIQA-20261117-04-INV01",
+              false
+            ],
+            [
+              "QA261112-INV01",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "供应商发票",
+                "状态",
+                "供应商",
+                "采购合同",
+                "发票金额",
+                "已付",
+                "未付",
+                "超付"
+              ],
+              "rows": [
+                "UIQA-20261117-04-INV01 已付清 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 -",
+                "QA261112-INV01 已付清 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00"
+              ],
+              "pager": "共 2 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "供应商发票",
+                "供应商",
+                "采购合同",
+                "发票金额",
+                "已付款",
+                "应付余额",
+                "超付",
+                "状态"
+              ],
+              "rows": [
+                "QA261112-INV01 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00 已付清",
+                "UIQA-20261117-04-INV01 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 - 已付清"
+              ],
+              "pager": "共 2 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "backShot": "screenshots/back-0-1440.png"
+      },
+      {
+        "code": "FPR-G7WTAX",
+        "failure": {
+          "route": "/finance/fees/requests/9e779acb-18a4-4bf4-a846-78d826e47e6c",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n付费管理\n76\n付费管理\n付费申请详情\n无法读取这张申请。请确认访问权限或重试。\n重 试",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付费管理",
+              false
+            ],
+            [
+              "重 试",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "before": "screenshots/blocked-1-1440.png",
+        "restored": {
+          "route": "/finance/fees/requests/9e779acb-18a4-4bf4-a846-78d826e47e6c",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n付费管理\n76\n付费管理\n付费申请详情\n付费申请号\nFPR-G7WTAX\n状态\n已审批\n申请日期\n2026-11-12\n申请人\n系统管理员\n合作伙伴名称\nQA261112 测试货代\n费用发票号\nQA261112-FEE01\n费用类型\n货代费\n申请金额\nUSD 20.00\n审批金额\nUSD 20.00\n已付\nUSD 20.00\n审批人\n演示财务主管\n审批日期\n2026-11-12\n备注\n-\n查找关联发票",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付费管理",
+              false
+            ],
+            [
+              "查找关联发票",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "after": "screenshots/retry-1-1440.png",
+        "back": {
+          "route": "/finance/fees",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n付费管理\n76\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "发票登记",
+              false
+            ],
+            [
+              "QA261112-FEE01",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "费用发票",
+                "状态",
+                "合作伙伴",
+                "出运单",
+                "费用类型",
+                "发票金额",
+                "未付"
+              ],
+              "rows": [
+                "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00"
+              ],
+              "pager": "共 1 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "费用发票",
+                "合作伙伴",
+                "出运单",
+                "费用类型",
+                "发票金额",
+                "已付费",
+                "应付余额",
+                "状态"
+              ],
+              "rows": [
+                "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+              ],
+              "pager": "共 1 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "backShot": "screenshots/back-1-1440.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "申请读取",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-OHpWpsQ6.js",
+    "time": "2026-12-18T06:28:16.565Z",
+    "cases": [
+      {
+        "code": "PR-ZAWWF6",
+        "failure": {
+          "route": "/finance/payments/requests/46c941cf-01bf-4a0f-8715-ca697f2dafab",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n付款管理\n76\n付款管理\n付款申请详情\n无法读取这张申请。请确认访问权限或重试。\n重 试",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "重 试",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "before": "screenshots/blocked-0-1280.png",
+        "restored": {
+          "route": "/finance/payments/requests/46c941cf-01bf-4a0f-8715-ca697f2dafab",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n付款管理\n76\n付款管理\n付款申请详情\n付款申请号\nPR-ZAWWF6\n状态\n已审批\n申请日期\n2026-11-12\n申请人\n系统管理员\n供应商名称\nQA261112 测试供应商\n供应商发票号\nQA261112-INV01\n付款类别\n货款\n申请金额\nRMB 60.00\n审批金额\nRMB 60.00\n已付\nRMB 60.00\n审批人\n演示财务主管\n审批日期\n2026-11-12\n备注\nQA261112 并发60测试\n查找关联发票",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "查找关联发票",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "after": "screenshots/retry-0-1280.png",
+        "back": {
+          "route": "/finance/payments",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n付款管理\n76\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "发票登记",
+              false
+            ],
+            [
+              "UIQA-20261117-04-INV01",
+              false
+            ],
+            [
+              "QA261112-INV01",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "供应商发票",
+                "状态",
+                "供应商",
+                "采购合同",
+                "发票金额",
+                "已付",
+                "未付",
+                "超付"
+              ],
+              "rows": [
+                "UIQA-20261117-04-INV01 已付清 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 -",
+                "QA261112-INV01 已付清 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00"
+              ],
+              "pager": "共 2 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "供应商发票",
+                "供应商",
+                "采购合同",
+                "发票金额",
+                "已付款",
+                "应付余额",
+                "超付",
+                "状态"
+              ],
+              "rows": [
+                "QA261112-INV01 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00 已付清",
+                "UIQA-20261117-04-INV01 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 - 已付清"
+              ],
+              "pager": "共 2 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "backShot": "screenshots/back-0-1280.png"
+      },
+      {
+        "code": "FPR-G7WTAX",
+        "failure": {
+          "route": "/finance/fees/requests/9e779acb-18a4-4bf4-a846-78d826e47e6c",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n付费管理\n76\n付费管理\n付费申请详情\n无法读取这张申请。请确认访问权限或重试。\n重 试",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付费管理",
+              false
+            ],
+            [
+              "重 试",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "before": "screenshots/blocked-1-1280.png",
+        "restored": {
+          "route": "/finance/fees/requests/9e779acb-18a4-4bf4-a846-78d826e47e6c",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n付费管理\n76\n付费管理\n付费申请详情\n付费申请号\nFPR-G7WTAX\n状态\n已审批\n申请日期\n2026-11-12\n申请人\n系统管理员\n合作伙伴名称\nQA261112 测试货代\n费用发票号\nQA261112-FEE01\n费用类型\n货代费\n申请金额\nUSD 20.00\n审批金额\nUSD 20.00\n已付\nUSD 20.00\n审批人\n演示财务主管\n审批日期\n2026-11-12\n备注\n-\n查找关联发票",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付费管理",
+              false
+            ],
+            [
+              "查找关联发票",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "after": "screenshots/retry-1-1280.png",
+        "back": {
+          "route": "/finance/fees",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n付费管理\n76\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "发票登记",
+              false
+            ],
+            [
+              "QA261112-FEE01",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "费用发票",
+                "状态",
+                "合作伙伴",
+                "出运单",
+                "费用类型",
+                "发票金额",
+                "未付"
+              ],
+              "rows": [
+                "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00"
+              ],
+              "pager": "共 1 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "费用发票",
+                "合作伙伴",
+                "出运单",
+                "费用类型",
+                "发票金额",
+                "已付费",
+                "应付余额",
+                "状态"
+              ],
+              "rows": [
+                "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+              ],
+              "pager": "共 1 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "backShot": "screenshots/back-1-1280.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "申请读取",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-OHpWpsQ6.js",
+    "time": "2026-12-18T06:28:21.791Z",
+    "cases": [
+      {
+        "code": "PR-ZAWWF6",
+        "failure": {
+          "route": "/finance/payments/requests/46c941cf-01bf-4a0f-8715-ca697f2dafab",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n付款管理\n76\n付款管理\n付款申请详情\n无法读取这张申请。请确认访问权限或重试。\n重 试",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "重 试",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "before": "screenshots/blocked-0-390.png",
+        "restored": {
+          "route": "/finance/payments/requests/46c941cf-01bf-4a0f-8715-ca697f2dafab",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n付款管理\n76\n付款管理\n付款申请详情\n付款申请号\nPR-ZAWWF6\n状态\n已审批\n申请日期\n2026-11-12\n申请人\n系统管理员\n供应商名称\nQA261112 测试供应商\n供应商发票号\nQA261112-INV01\n付款类别\n货款\n申请金额\nRMB 60.00\n审批金额\nRMB 60.00\n已付\nRMB 60.00\n审批人\n演示财务主管\n审批日期\n2026-11-12\n备注\nQA261112 并发60测试\n查找关联发票",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "查找关联发票",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "after": "screenshots/retry-0-390.png",
+        "back": {
+          "route": "/finance/payments",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n付款管理\n76\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "发票登记",
+              false
+            ],
+            [
+              "UIQA-20261117-04-INV01",
+              false
+            ],
+            [
+              "QA261112-INV01",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "供应商发票",
+                "状态",
+                "供应商",
+                "采购合同",
+                "发票金额",
+                "已付",
+                "未付",
+                "超付"
+              ],
+              "rows": [
+                "UIQA-20261117-04-INV01 已付清 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 -",
+                "QA261112-INV01 已付清 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00"
+              ],
+              "pager": "共 2 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "供应商发票",
+                "供应商",
+                "采购合同",
+                "发票金额",
+                "已付款",
+                "应付余额",
+                "超付",
+                "状态"
+              ],
+              "rows": [
+                "QA261112-INV01 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00 已付清",
+                "UIQA-20261117-04-INV01 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 - 已付清"
+              ],
+              "pager": "共 2 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "backShot": "screenshots/back-0-390.png"
+      },
+      {
+        "code": "FPR-G7WTAX",
+        "failure": {
+          "route": "/finance/fees/requests/9e779acb-18a4-4bf4-a846-78d826e47e6c",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n付费管理\n76\n付费管理\n付费申请详情\n无法读取这张申请。请确认访问权限或重试。\n重 试",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付费管理",
+              false
+            ],
+            [
+              "重 试",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "before": "screenshots/blocked-1-390.png",
+        "restored": {
+          "route": "/finance/fees/requests/9e779acb-18a4-4bf4-a846-78d826e47e6c",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n付费管理\n76\n付费管理\n付费申请详情\n付费申请号\nFPR-G7WTAX\n状态\n已审批\n申请日期\n2026-11-12\n申请人\n系统管理员\n合作伙伴名称\nQA261112 测试货代\n费用发票号\nQA261112-FEE01\n费用类型\n货代费\n申请金额\nUSD 20.00\n审批金额\nUSD 20.00\n已付\nUSD 20.00\n审批人\n演示财务主管\n审批日期\n2026-11-12\n备注\n-\n查找关联发票",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付费管理",
+              false
+            ],
+            [
+              "查找关联发票",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "after": "screenshots/retry-1-390.png",
+        "back": {
+          "route": "/finance/fees",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n付费管理\n76\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "发票登记",
+              false
+            ],
+            [
+              "QA261112-FEE01",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "费用发票",
+                "状态",
+                "合作伙伴",
+                "出运单",
+                "费用类型",
+                "发票金额",
+                "未付"
+              ],
+              "rows": [
+                "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00"
+              ],
+              "pager": "共 1 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "费用发票",
+                "合作伙伴",
+                "出运单",
+                "费用类型",
+                "发票金额",
+                "已付费",
+                "应付余额",
+                "状态"
+              ],
+              "rows": [
+                "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+              ],
+              "pager": "共 1 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "backShot": "screenshots/back-1-390.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  }
+]

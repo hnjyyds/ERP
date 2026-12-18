@@ -1,0 +1,6440 @@
+[
+  {
+    "route": "/organization/users",
+    "id": "A06",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:11.947Z",
+    "steps": [
+      {
+        "key": "org",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n部门管理\n\n统一维护组织部门；新增成员时需关联一个有效部门。\n\n新增部门\nQA261112 测试部门\n一级部门 · 0 人\n管理部\n一级部门 · 1 人\n业务部\n一级部门 · 1 人\n采购部\n一级部门 · 1 人\n财务部\n一级部门 · 2 人\n仓储部\n一级部门 · 1 人\n品质部\n一级部门 · 1 人\n角色管理\n\n新增、改名或删除角色；已分配给用户的角色需先解除关联才能删除。\n\n新增角色\nQC 专员\nqc · 9 项权限 · 1 人 · 全部数据\n业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据\n仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据\n财务\nfinance · 5 项权限 · 2 人 · 全部数据\n超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据\n采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "新增部门",
+              false
+            ],
+            [
+              "QA261112 测试部门\n一级部门 · 0 人",
+              false
+            ],
+            [
+              "编辑 QA261112 测试部门",
+              false
+            ],
+            [
+              "删除 QA261112 测试部门",
+              false
+            ],
+            [
+              "管理部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 管理部",
+              false
+            ],
+            [
+              "删除 管理部",
+              false
+            ],
+            [
+              "业务部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 业务部",
+              false
+            ],
+            [
+              "删除 业务部",
+              false
+            ],
+            [
+              "采购部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 采购部",
+              false
+            ],
+            [
+              "删除 采购部",
+              false
+            ],
+            [
+              "财务部\n一级部门 · 2 人",
+              false
+            ],
+            [
+              "编辑 财务部",
+              false
+            ],
+            [
+              "删除 财务部",
+              false
+            ],
+            [
+              "仓储部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 仓储部",
+              false
+            ],
+            [
+              "删除 仓储部",
+              false
+            ],
+            [
+              "品质部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 品质部",
+              false
+            ],
+            [
+              "删除 品质部",
+              false
+            ],
+            [
+              "新增角色",
+              false
+            ],
+            [
+              "QC 专员\nqc · 9 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 QC 专员",
+              false
+            ],
+            [
+              "删除 QC 专员",
+              true
+            ],
+            [
+              "业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 业务主管",
+              false
+            ],
+            [
+              "删除 业务主管",
+              true
+            ],
+            [
+              "仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 仓库专员",
+              false
+            ],
+            [
+              "删除 仓库专员",
+              true
+            ],
+            [
+              "财务\nfinance · 5 项权限 · 2 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 财务",
+              false
+            ],
+            [
+              "删除 财务",
+              true
+            ],
+            [
+              "超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 超级管理员",
+              false
+            ],
+            [
+              "删除 超级管理员",
+              true
+            ],
+            [
+              "采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 采购专员",
+              false
+            ],
+            [
+              "删除 采购专员",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-org-1440.png"
+      },
+      {
+        "key": "orgEnd",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\nTab 2 of 2\n部门与角色\n部门管理\n\n统一维护组织部门；新增成员时需关联一个有效部门。\n\n新增部门\nQA261112 测试部门\n一级部门 · 0 人\n管理部\n一级部门 · 1 人\n业务部\n一级部门 · 1 人\n采购部\n一级部门 · 1 人\n财务部\n一级部门 · 2 人\n仓储部\n一级部门 · 1 人\n品质部\n一级部门 · 1 人\n角色管理\n\n新增、改名或删除角色；已分配给用户的角色需先解除关联才能删除。\n\n新增角色\nQC 专员\nqc · 9 项权限 · 1 人 · 全部数据\n业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据\n仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据\n财务\nfinance · 5 项权限 · 2 人 · 全部数据\n超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据\n采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "新增部门",
+              false
+            ],
+            [
+              "QA261112 测试部门\n一级部门 · 0 人",
+              false
+            ],
+            [
+              "编辑 QA261112 测试部门",
+              false
+            ],
+            [
+              "删除 QA261112 测试部门",
+              false
+            ],
+            [
+              "管理部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 管理部",
+              false
+            ],
+            [
+              "删除 管理部",
+              false
+            ],
+            [
+              "业务部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 业务部",
+              false
+            ],
+            [
+              "删除 业务部",
+              false
+            ],
+            [
+              "采购部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 采购部",
+              false
+            ],
+            [
+              "删除 采购部",
+              false
+            ],
+            [
+              "财务部\n一级部门 · 2 人",
+              false
+            ],
+            [
+              "编辑 财务部",
+              false
+            ],
+            [
+              "删除 财务部",
+              false
+            ],
+            [
+              "仓储部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 仓储部",
+              false
+            ],
+            [
+              "删除 仓储部",
+              false
+            ],
+            [
+              "品质部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 品质部",
+              false
+            ],
+            [
+              "删除 品质部",
+              false
+            ],
+            [
+              "新增角色",
+              false
+            ],
+            [
+              "QC 专员\nqc · 9 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 QC 专员",
+              false
+            ],
+            [
+              "删除 QC 专员",
+              true
+            ],
+            [
+              "业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 业务主管",
+              false
+            ],
+            [
+              "删除 业务主管",
+              true
+            ],
+            [
+              "仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 仓库专员",
+              false
+            ],
+            [
+              "删除 仓库专员",
+              true
+            ],
+            [
+              "财务\nfinance · 5 项权限 · 2 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 财务",
+              false
+            ],
+            [
+              "删除 财务",
+              true
+            ],
+            [
+              "超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 超级管理员",
+              false
+            ],
+            [
+              "删除 超级管理员",
+              true
+            ],
+            [
+              "采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 采购专员",
+              false
+            ],
+            [
+              "删除 采购专员",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-orgEnd-1440.png"
+      },
+      {
+        "key": "disabled",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "清空筛选",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-disabled-1440.png"
+      },
+      {
+        "key": "all",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "演示 QC 专员\nqc · 品质部\n启用",
+              false
+            ],
+            [
+              "演示仓库专员\nwarehouse · 仓储部\n启用",
+              false
+            ],
+            [
+              "演示财务主管\nfinance_manager · 财务部\n启用",
+              false
+            ],
+            [
+              "演示财务\nfinance · 财务部\n启用",
+              false
+            ],
+            [
+              "演示采购专员\npurchase · 采购部\n启用",
+              false
+            ],
+            [
+              "演示业务主管\ndemo · 业务部\n启用",
+              false
+            ],
+            [
+              "系统管理员\nadmin · 管理部\n启用",
+              false
+            ],
+            [
+              "编辑资料",
+              false
+            ],
+            [
+              "编辑所属角色权限",
+              false
+            ],
+            [
+              "重置密码",
+              false
+            ],
+            [
+              "删除用户",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-all-1440.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "A06",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:14.042Z",
+    "steps": [
+      {
+        "key": "org",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n部门管理\n\n统一维护组织部门；新增成员时需关联一个有效部门。\n\n新增部门\nQA261112 测试部门\n一级部门 · 0 人\n管理部\n一级部门 · 1 人\n业务部\n一级部门 · 1 人\n采购部\n一级部门 · 1 人\n财务部\n一级部门 · 2 人\n仓储部\n一级部门 · 1 人\n品质部\n一级部门 · 1 人\n角色管理\n\n新增、改名或删除角色；已分配给用户的角色需先解除关联才能删除。\n\n新增角色\nQC 专员\nqc · 9 项权限 · 1 人 · 全部数据\n业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据\n仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据\n财务\nfinance · 5 项权限 · 2 人 · 全部数据\n超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据\n采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "新增部门",
+              false
+            ],
+            [
+              "QA261112 测试部门\n一级部门 · 0 人",
+              false
+            ],
+            [
+              "编辑 QA261112 测试部门",
+              false
+            ],
+            [
+              "删除 QA261112 测试部门",
+              false
+            ],
+            [
+              "管理部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 管理部",
+              false
+            ],
+            [
+              "删除 管理部",
+              false
+            ],
+            [
+              "业务部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 业务部",
+              false
+            ],
+            [
+              "删除 业务部",
+              false
+            ],
+            [
+              "采购部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 采购部",
+              false
+            ],
+            [
+              "删除 采购部",
+              false
+            ],
+            [
+              "财务部\n一级部门 · 2 人",
+              false
+            ],
+            [
+              "编辑 财务部",
+              false
+            ],
+            [
+              "删除 财务部",
+              false
+            ],
+            [
+              "仓储部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 仓储部",
+              false
+            ],
+            [
+              "删除 仓储部",
+              false
+            ],
+            [
+              "品质部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 品质部",
+              false
+            ],
+            [
+              "删除 品质部",
+              false
+            ],
+            [
+              "新增角色",
+              false
+            ],
+            [
+              "QC 专员\nqc · 9 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 QC 专员",
+              false
+            ],
+            [
+              "删除 QC 专员",
+              true
+            ],
+            [
+              "业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 业务主管",
+              false
+            ],
+            [
+              "删除 业务主管",
+              true
+            ],
+            [
+              "仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 仓库专员",
+              false
+            ],
+            [
+              "删除 仓库专员",
+              true
+            ],
+            [
+              "财务\nfinance · 5 项权限 · 2 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 财务",
+              false
+            ],
+            [
+              "删除 财务",
+              true
+            ],
+            [
+              "超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 超级管理员",
+              false
+            ],
+            [
+              "删除 超级管理员",
+              true
+            ],
+            [
+              "采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 采购专员",
+              false
+            ],
+            [
+              "删除 采购专员",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-org-1280.png"
+      },
+      {
+        "key": "orgEnd",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\nTab 2 of 2\n部门与角色\n部门管理\n\n统一维护组织部门；新增成员时需关联一个有效部门。\n\n新增部门\nQA261112 测试部门\n一级部门 · 0 人\n管理部\n一级部门 · 1 人\n业务部\n一级部门 · 1 人\n采购部\n一级部门 · 1 人\n财务部\n一级部门 · 2 人\n仓储部\n一级部门 · 1 人\n品质部\n一级部门 · 1 人\n角色管理\n\n新增、改名或删除角色；已分配给用户的角色需先解除关联才能删除。\n\n新增角色\nQC 专员\nqc · 9 项权限 · 1 人 · 全部数据\n业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据\n仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据\n财务\nfinance · 5 项权限 · 2 人 · 全部数据\n超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据\n采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "新增部门",
+              false
+            ],
+            [
+              "QA261112 测试部门\n一级部门 · 0 人",
+              false
+            ],
+            [
+              "编辑 QA261112 测试部门",
+              false
+            ],
+            [
+              "删除 QA261112 测试部门",
+              false
+            ],
+            [
+              "管理部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 管理部",
+              false
+            ],
+            [
+              "删除 管理部",
+              false
+            ],
+            [
+              "业务部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 业务部",
+              false
+            ],
+            [
+              "删除 业务部",
+              false
+            ],
+            [
+              "采购部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 采购部",
+              false
+            ],
+            [
+              "删除 采购部",
+              false
+            ],
+            [
+              "财务部\n一级部门 · 2 人",
+              false
+            ],
+            [
+              "编辑 财务部",
+              false
+            ],
+            [
+              "删除 财务部",
+              false
+            ],
+            [
+              "仓储部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 仓储部",
+              false
+            ],
+            [
+              "删除 仓储部",
+              false
+            ],
+            [
+              "品质部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 品质部",
+              false
+            ],
+            [
+              "删除 品质部",
+              false
+            ],
+            [
+              "新增角色",
+              false
+            ],
+            [
+              "QC 专员\nqc · 9 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 QC 专员",
+              false
+            ],
+            [
+              "删除 QC 专员",
+              true
+            ],
+            [
+              "业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 业务主管",
+              false
+            ],
+            [
+              "删除 业务主管",
+              true
+            ],
+            [
+              "仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 仓库专员",
+              false
+            ],
+            [
+              "删除 仓库专员",
+              true
+            ],
+            [
+              "财务\nfinance · 5 项权限 · 2 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 财务",
+              false
+            ],
+            [
+              "删除 财务",
+              true
+            ],
+            [
+              "超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 超级管理员",
+              false
+            ],
+            [
+              "删除 超级管理员",
+              true
+            ],
+            [
+              "采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 采购专员",
+              false
+            ],
+            [
+              "删除 采购专员",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-orgEnd-1280.png"
+      },
+      {
+        "key": "disabled",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "清空筛选",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-disabled-1280.png"
+      },
+      {
+        "key": "all",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "演示 QC 专员\nqc · 品质部\n启用",
+              false
+            ],
+            [
+              "演示仓库专员\nwarehouse · 仓储部\n启用",
+              false
+            ],
+            [
+              "演示财务主管\nfinance_manager · 财务部\n启用",
+              false
+            ],
+            [
+              "演示财务\nfinance · 财务部\n启用",
+              false
+            ],
+            [
+              "演示采购专员\npurchase · 采购部\n启用",
+              false
+            ],
+            [
+              "演示业务主管\ndemo · 业务部\n启用",
+              false
+            ],
+            [
+              "系统管理员\nadmin · 管理部\n启用",
+              false
+            ],
+            [
+              "编辑资料",
+              false
+            ],
+            [
+              "编辑所属角色权限",
+              false
+            ],
+            [
+              "重置密码",
+              false
+            ],
+            [
+              "删除用户",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-all-1280.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "A06",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:16.488Z",
+    "steps": [
+      {
+        "key": "org",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n部门管理\n\n统一维护组织部门；新增成员时需关联一个有效部门。\n\n新增部门\nQA261112 测试部门\n一级部门 · 0 人\n管理部\n一级部门 · 1 人\n业务部\n一级部门 · 1 人\n采购部\n一级部门 · 1 人\n财务部\n一级部门 · 2 人\n仓储部\n一级部门 · 1 人\n品质部\n一级部门 · 1 人\n角色管理\n\n新增、改名或删除角色；已分配给用户的角色需先解除关联才能删除。\n\n新增角色\nQC 专员\nqc · 9 项权限 · 1 人 · 全部数据\n业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据\n仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据\n财务\nfinance · 5 项权限 · 2 人 · 全部数据\n超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据\n采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "新增部门",
+              false
+            ],
+            [
+              "QA261112 测试部门\n一级部门 · 0 人",
+              false
+            ],
+            [
+              "编辑 QA261112 测试部门",
+              false
+            ],
+            [
+              "删除 QA261112 测试部门",
+              false
+            ],
+            [
+              "管理部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 管理部",
+              false
+            ],
+            [
+              "删除 管理部",
+              false
+            ],
+            [
+              "业务部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 业务部",
+              false
+            ],
+            [
+              "删除 业务部",
+              false
+            ],
+            [
+              "采购部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 采购部",
+              false
+            ],
+            [
+              "删除 采购部",
+              false
+            ],
+            [
+              "财务部\n一级部门 · 2 人",
+              false
+            ],
+            [
+              "编辑 财务部",
+              false
+            ],
+            [
+              "删除 财务部",
+              false
+            ],
+            [
+              "仓储部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 仓储部",
+              false
+            ],
+            [
+              "删除 仓储部",
+              false
+            ],
+            [
+              "品质部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 品质部",
+              false
+            ],
+            [
+              "删除 品质部",
+              false
+            ],
+            [
+              "新增角色",
+              false
+            ],
+            [
+              "QC 专员\nqc · 9 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 QC 专员",
+              false
+            ],
+            [
+              "删除 QC 专员",
+              true
+            ],
+            [
+              "业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 业务主管",
+              false
+            ],
+            [
+              "删除 业务主管",
+              true
+            ],
+            [
+              "仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 仓库专员",
+              false
+            ],
+            [
+              "删除 仓库专员",
+              true
+            ],
+            [
+              "财务\nfinance · 5 项权限 · 2 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 财务",
+              false
+            ],
+            [
+              "删除 财务",
+              true
+            ],
+            [
+              "超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 超级管理员",
+              false
+            ],
+            [
+              "删除 超级管理员",
+              true
+            ],
+            [
+              "采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 采购专员",
+              false
+            ],
+            [
+              "删除 采购专员",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-org-390.png"
+      },
+      {
+        "key": "orgEnd",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\nTab 2 of 2\n部门与角色\n部门管理\n\n统一维护组织部门；新增成员时需关联一个有效部门。\n\n新增部门\nQA261112 测试部门\n一级部门 · 0 人\n管理部\n一级部门 · 1 人\n业务部\n一级部门 · 1 人\n采购部\n一级部门 · 1 人\n财务部\n一级部门 · 2 人\n仓储部\n一级部门 · 1 人\n品质部\n一级部门 · 1 人\n角色管理\n\n新增、改名或删除角色；已分配给用户的角色需先解除关联才能删除。\n\n新增角色\nQC 专员\nqc · 9 项权限 · 1 人 · 全部数据\n业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据\n仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据\n财务\nfinance · 5 项权限 · 2 人 · 全部数据\n超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据\n采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "新增部门",
+              false
+            ],
+            [
+              "QA261112 测试部门\n一级部门 · 0 人",
+              false
+            ],
+            [
+              "编辑 QA261112 测试部门",
+              false
+            ],
+            [
+              "删除 QA261112 测试部门",
+              false
+            ],
+            [
+              "管理部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 管理部",
+              false
+            ],
+            [
+              "删除 管理部",
+              false
+            ],
+            [
+              "业务部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 业务部",
+              false
+            ],
+            [
+              "删除 业务部",
+              false
+            ],
+            [
+              "采购部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 采购部",
+              false
+            ],
+            [
+              "删除 采购部",
+              false
+            ],
+            [
+              "财务部\n一级部门 · 2 人",
+              false
+            ],
+            [
+              "编辑 财务部",
+              false
+            ],
+            [
+              "删除 财务部",
+              false
+            ],
+            [
+              "仓储部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 仓储部",
+              false
+            ],
+            [
+              "删除 仓储部",
+              false
+            ],
+            [
+              "品质部\n一级部门 · 1 人",
+              false
+            ],
+            [
+              "编辑 品质部",
+              false
+            ],
+            [
+              "删除 品质部",
+              false
+            ],
+            [
+              "新增角色",
+              false
+            ],
+            [
+              "QC 专员\nqc · 9 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 QC 专员",
+              false
+            ],
+            [
+              "删除 QC 专员",
+              true
+            ],
+            [
+              "业务主管\nsales_manager · 87 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 业务主管",
+              false
+            ],
+            [
+              "删除 业务主管",
+              true
+            ],
+            [
+              "仓库专员\nwarehouse · 21 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 仓库专员",
+              false
+            ],
+            [
+              "删除 仓库专员",
+              true
+            ],
+            [
+              "财务\nfinance · 5 项权限 · 2 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 财务",
+              false
+            ],
+            [
+              "删除 财务",
+              true
+            ],
+            [
+              "超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 超级管理员",
+              false
+            ],
+            [
+              "删除 超级管理员",
+              true
+            ],
+            [
+              "采购专员\npurchase · 23 项权限 · 1 人 · 全部数据",
+              false
+            ],
+            [
+              "编辑 采购专员",
+              false
+            ],
+            [
+              "删除 采购专员",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-orgEnd-390.png"
+      },
+      {
+        "key": "disabled",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "清空筛选",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-disabled-390.png"
+      },
+      {
+        "key": "all",
+        "meta": {
+          "body": "业务模块\n\n组织管理\n76\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "新增用户",
+              false
+            ],
+            [
+              "编辑公司信息",
+              false
+            ],
+            [
+              "演示 QC 专员\nqc · 品质部\n启用",
+              false
+            ],
+            [
+              "演示仓库专员\nwarehouse · 仓储部\n启用",
+              false
+            ],
+            [
+              "演示财务主管\nfinance_manager · 财务部\n启用",
+              false
+            ],
+            [
+              "演示财务\nfinance · 财务部\n启用",
+              false
+            ],
+            [
+              "演示采购专员\npurchase · 采购部\n启用",
+              false
+            ],
+            [
+              "演示业务主管\ndemo · 业务部\n启用",
+              false
+            ],
+            [
+              "系统管理员\nadmin · 管理部\n启用",
+              false
+            ],
+            [
+              "编辑资料",
+              false
+            ],
+            [
+              "编辑所属角色权限",
+              false
+            ],
+            [
+              "重置密码",
+              false
+            ],
+            [
+              "删除用户",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "搜索用户、部门或角色",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-organization-users-all-390.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "A06",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:18.609Z",
+    "steps": [
+      {
+        "key": "start0",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-workspace-todos-start0-1440.png"
+      },
+      {
+        "key": "menu00",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部类型",
+            "跟单",
+            "手动",
+            "QC 查验"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu00-1440.png"
+      },
+      {
+        "key": "menu01",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部时效",
+            "已逾期",
+            "今日到期",
+            "未到期",
+            "未排期"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu01-1440.png"
+      },
+      {
+        "key": "start1",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-workspace-todos-start1-1440.png"
+      },
+      {
+        "key": "menu10",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部类型",
+            "跟单",
+            "手动",
+            "QC 查验"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu10-1440.png"
+      },
+      {
+        "key": "menu11",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部时效",
+            "已逾期",
+            "今日到期",
+            "未到期",
+            "未排期"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu11-1440.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "A06",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:22.048Z",
+    "steps": [
+      {
+        "key": "start0",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-workspace-todos-start0-1280.png"
+      },
+      {
+        "key": "menu00",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部类型",
+            "跟单",
+            "手动",
+            "QC 查验"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu00-1280.png"
+      },
+      {
+        "key": "menu01",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部时效",
+            "已逾期",
+            "今日到期",
+            "未到期",
+            "未排期"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu01-1280.png"
+      },
+      {
+        "key": "start1",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-workspace-todos-start1-1280.png"
+      },
+      {
+        "key": "menu10",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部类型",
+            "跟单",
+            "手动",
+            "QC 查验"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu10-1280.png"
+      },
+      {
+        "key": "menu11",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部时效",
+            "已逾期",
+            "今日到期",
+            "未到期",
+            "未排期"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu11-1280.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "A06",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:25.607Z",
+    "steps": [
+      {
+        "key": "start0",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-workspace-todos-start0-390.png"
+      },
+      {
+        "key": "menu00",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部类型",
+            "跟单",
+            "手动",
+            "QC 查验"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu00-390.png"
+      },
+      {
+        "key": "menu01",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n已逾期\n\t\n去处理\n随单据状态自动关闭",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部时效",
+            "已逾期",
+            "今日到期",
+            "未到期",
+            "未排期"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu01-390.png"
+      },
+      {
+        "key": "start1",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-workspace-todos-start1-390.png"
+      },
+      {
+        "key": "menu10",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部类型",
+            "跟单",
+            "手动",
+            "QC 查验"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu10-390.png"
+      },
+      {
+        "key": "menu11",
+        "meta": {
+          "body": "业务模块\n\n工作台\n76\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 12\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+          "buttons": [
+            [
+              "76",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "去处理",
+              false
+            ],
+            [
+              "完成",
+              false
+            ],
+            [
+              "改派",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "全局业务待办 4",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "我创建的 12",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "搜索任务、客户或供应商",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "任务类型筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "截止状态筛选",
+              false,
+              true,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": [
+            "全部时效",
+            "已逾期",
+            "今日到期",
+            "未到期",
+            "未排期"
+          ]
+        },
+        "shot": "screenshots/status-workspace-todos-menu11-390.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D04",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:28.902Z",
+    "steps": [
+      {
+        "key": "initial",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-initial-1440.png"
+      },
+      {
+        "key": "clear",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-clear-1440.png"
+      },
+      {
+        "key": "restored",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-restored-1440.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D04",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:32.731Z",
+    "steps": [
+      {
+        "key": "initial",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-initial-1280.png"
+      },
+      {
+        "key": "clear",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-clear-1280.png"
+      },
+      {
+        "key": "restored",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-restored-1280.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D04",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:36.265Z",
+    "steps": [
+      {
+        "key": "initial",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-initial-390.png"
+      },
+      {
+        "key": "clear",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-clear-390.png"
+      },
+      {
+        "key": "restored",
+        "meta": {
+          "body": "核销单领用\n核销单号\n领用日期\n关联出运单\n输入关键词搜索\n出运单号\n业务员\n输入关键词搜索\n业务员姓名\n客户名称\n有效期至\n可退税金额\n币种\n备注\n取消\n领用核销单",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "取消",
+              false
+            ],
+            [
+              "领用核销单",
+              false
+            ]
+          ],
+          "fields": [
+            [
+              "核销单号",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "领用日期",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "关联出运单\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "出运单号",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员\n输入关键词搜索",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "业务员姓名",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "客户名称",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "有效期至",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "可退税金额",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "币种",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "备注",
+              false,
+              false,
+              false,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-finance-tax-restored-390.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D04",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:40.345Z",
+    "steps": [
+      {
+        "key": "initial",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-initial-1440.png"
+      },
+      {
+        "key": "clear",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-clear-1440.png"
+      },
+      {
+        "key": "restored",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-restored-1440.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D04",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:43.817Z",
+    "steps": [
+      {
+        "key": "initial",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-initial-1280.png"
+      },
+      {
+        "key": "clear",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-clear-1280.png"
+      },
+      {
+        "key": "restored",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-restored-1280.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D04",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B9FAeuR2.js",
+    "time": "2026-12-18T04:25:47.490Z",
+    "steps": [
+      {
+        "key": "initial",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-initial-390.png"
+      },
+      {
+        "key": "clear",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-clear-390.png"
+      },
+      {
+        "key": "restored",
+        "meta": {
+          "body": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+          "buttons": [
+            [
+              "Close",
+              false
+            ],
+            [
+              "生成入库单",
+              true
+            ],
+            [
+              "提交审批",
+              true
+            ],
+            [
+              "审批入库",
+              true
+            ]
+          ],
+          "fields": [
+            [
+              "采购订单号\nPC-HR36RU",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库单",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库模式\n正式入库",
+              false,
+              true,
+              false,
+              false,
+              null
+            ],
+            [
+              "入库日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "仓库\nQA261112 测试仓库",
+              false,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "库位",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "经办人",
+              false,
+              false,
+              true,
+              false,
+              null
+            ],
+            [
+              "审批人\n演示业务主管 / demo / 业务部",
+              true,
+              false,
+              false,
+              false,
+              null
+            ],
+            [
+              "审批日期",
+              false,
+              false,
+              true,
+              false,
+              null
+            ]
+          ],
+          "options": []
+        },
+        "shot": "screenshots/status-warehouse-inbound-orders-restored-390.png"
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  }
+]
