@@ -683,17 +683,17 @@ describe('SampleDeliveriesPage', () => {
 
     render(<SampleDeliveriesPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
 
-    expect(await screen.findByText('加载失败')).toBeTruthy()
+    const errorCell = (await screen.findByText('加载失败')).closest('td')
+    if (!errorCell) throw new Error('列表未在表格内展示加载失败状态')
     expect(screen.queryByText('完成首次录入后，这里会显示对应记录')).toBeNull()
     expect(screen.getByLabelText('寄样搜索')).toHaveValue('SD-9')
 
-    await waitFor(() => {
-      expect(window.getComputedStyle(screen.getByRole('button', { name: /重\s*试/ })).pointerEvents)
-        .not.toBe('none')
-    })
-    await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    const retry = within(errorCell).getByRole('button', { name: /重\s*试/ })
+    await waitFor(() => expect(window.getComputedStyle(retry).pointerEvents).not.toBe('none'))
+    await userEvent.click(retry)
 
     expect(await screen.findByText('SD-001')).toBeTruthy()
+    expect(listSpy).toHaveBeenCalledTimes(2)
     expect(listSpy).toHaveBeenLastCalledWith(expect.objectContaining({ q: 'SD-9' }))
   })
 })
