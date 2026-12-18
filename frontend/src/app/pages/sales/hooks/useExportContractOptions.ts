@@ -21,7 +21,7 @@ function mergeById<T extends { id: string }>(pinned: T[], latest: T[]): T[] {
 }
 
 /** 出口合同表单需要的下拉数据：客户、商品，以及按需加载的可指派人员。 */
-export function useExportContractOptions() {
+export function useExportContractOptions(access = { customers: true, products: true }) {
   const [customers, setCustomers] = useState<Customer[]>([])
   const [products, setProducts] = useState<Product[]>([])
   const [pinnedCustomers, setPinnedCustomers] = useState<Customer[]>([])
@@ -36,6 +36,7 @@ export function useExportContractOptions() {
   const productRequestRef = useRef(0)
 
   const loadCustomers = useCallback(async (query = '') => {
+    if (!access.customers) return
     const requestId = customerRequestRef.current + 1
     customerRequestRef.current = requestId
     setLoadingCustomers(true)
@@ -51,9 +52,10 @@ export function useExportContractOptions() {
     } finally {
       if (requestId === customerRequestRef.current) setLoadingCustomers(false)
     }
-  }, [])
+  }, [access.customers])
 
   const loadProducts = useCallback(async (query = '') => {
+    if (!access.products) return
     const requestId = productRequestRef.current + 1
     productRequestRef.current = requestId
     setLoadingProducts(true)
@@ -69,7 +71,7 @@ export function useExportContractOptions() {
     } finally {
       if (requestId === productRequestRef.current) setLoadingProducts(false)
     }
-  }, [])
+  }, [access.products])
 
   const pinCustomer = useCallback((customer: Customer) => {
     setPinnedCustomers((current) =>

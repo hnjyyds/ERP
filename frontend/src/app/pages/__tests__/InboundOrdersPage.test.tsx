@@ -106,7 +106,7 @@ describe('InboundOrdersPage', () => {
     avatar_type: 'preset',
     avatar_value: 'blue-orbit',
     roles: ['warehouse'],
-    permissions: [],
+    permissions: ['warehouse:inbound_plan:view'],
   }
 
   beforeEach(() => {
@@ -117,6 +117,16 @@ describe('InboundOrdersPage', () => {
       total: 0,
       summary: { planned_count: 0, scheduled_count: 0, total_quantity: '0', type_count: 0 },
     })
+  })
+
+  it('只有入库查看和审批权时仍可加载单据，不请求计划', async () => {
+    const reviewer = {
+      ...currentUser,
+      permissions: ['warehouse:inbound_order:view', 'warehouse:inbound_order:approve'],
+    }
+    render(<InboundOrdersPage currentUser={reviewer} detailId={null} onNavigate={onNavigate} />)
+    expect(await screen.findByText('IO-TEST-001')).toBeInTheDocument()
+    expect(listInboundPlans).not.toHaveBeenCalled()
   })
 
   it('renders without crashing', () => {
@@ -347,6 +357,15 @@ describe('InboundOrdersPage', () => {
 
     expect(purchaseOrderSelect.closest('.ant-select')?.textContent).toContain('PC-TEST-002')
     expect(modal.getByLabelText('入库日期')).toHaveValue('2026-09-05')
+    const operator = modal.getByRole('textbox', { name: '经办人' })
+    await user.clear(operator)
+    await user.click(modal.getByRole('button', { name: '生成入库单' }))
+    await user.tab()
+    expect(operator).toHaveAttribute('aria-invalid', 'true')
+    expect(operator).toHaveAccessibleDescription(/经办人/)
+    expect(generateInboundOrderFromPlan).not.toHaveBeenCalled()
+    await user.type(operator, '仓库主管')
+    expect(operator).toHaveAttribute('aria-invalid', 'false')
     await user.click(modal.getByRole('button', { name: '生成入库单' }))
 
     await waitFor(() => {

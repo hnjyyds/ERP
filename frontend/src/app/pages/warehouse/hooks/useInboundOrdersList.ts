@@ -25,6 +25,7 @@ type Filters = {
 }
 
 type Params = {
+  canViewPlans: boolean
   detailId: string | null
   onNavigate: (path: string) => void
   refreshAfterOrderChange: (query?: string) => Promise<void>
@@ -41,6 +42,7 @@ function filtersFromParams(params: URLSearchParams): Filters {
 }
 
 export function useInboundOrdersList({
+  canViewPlans,
   detailId,
   onNavigate,
   refreshAfterOrderChange,
@@ -178,7 +180,7 @@ export function useInboundOrdersList({
           setLoadError(true)
           throw caught
         }),
-        loadInboundOrderPlanOptions(),
+        canViewPlans ? loadInboundOrderPlanOptions() : [],
       ])
       setTotal(orderResult.total)
       setStatusSummary(orderResult.summary)

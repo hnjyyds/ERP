@@ -21,6 +21,8 @@ type InboundOrdersPageProps = RoutedDetailPageProps & {
 export function InboundOrdersPage({ currentUser, detailId, onNavigate }: InboundOrdersPageProps) {
   const inventory = useInboundInventory(detailId)
   const list = useInboundOrdersList({
+    canViewPlans: currentUser.permissions.includes('system:super_admin') ||
+      currentUser.permissions.includes('warehouse:inbound_plan:view'),
     detailId,
     onNavigate,
     refreshAfterOrderChange: inventory.refreshAfterOrderChange,

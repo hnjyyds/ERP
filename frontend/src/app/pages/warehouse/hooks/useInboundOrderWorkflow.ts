@@ -1,4 +1,5 @@
 import type { FormEvent } from 'react'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import { useEffect, useMemo, useState } from 'react'
 
 import {
@@ -54,6 +55,7 @@ export function useInboundOrderWorkflow({
   const [inboundOrderModalOpen, setInboundOrderModalOpen] = useState(false)
   const [loadingAssignableUsers, setLoadingAssignableUsers] = useState(false)
   const [assignableUsersLoaded, setAssignableUsersLoaded] = useState(false)
+  const [operatorValidationShown, setOperatorValidationShown] = useState(false)
   const [generateSubmitting, setGenerateSubmitting] = useState(false)
   const [submitSubmitting, setSubmitSubmitting] = useState(false)
   const [approveSubmitting, setApproveSubmitting] = useState(false)
@@ -117,6 +119,7 @@ export function useInboundOrderWorkflow({
   }
 
   function handleInboundOrderPlanChange(planId: string) {
+    setOperatorValidationShown(false)
     const plan = inboundPlans.find((item) => item.id === planId)
     setForm((current) => (plan ? inboundOrderFormForPlan(plan, current) : { ...current, plan_id: planId }))
   }
@@ -133,6 +136,7 @@ export function useInboundOrderWorkflow({
   }
 
   function openInboundOrderModal() {
+    setOperatorValidationShown(false)
     setForm(
       selectedOrder
         ? inboundOrderToForm(selectedOrder)
@@ -159,6 +163,11 @@ export function useInboundOrderWorkflow({
   async function generateInboundOrder(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (!canGenerateFromSelectedPlan) return
+    if (!form.operator_name.trim()) {
+      setOperatorValidationShown(true)
+      focusFormField('inbound-order-operator')
+      return
+    }
     setGenerateSubmitting(true)
     setMessage('')
     try {
@@ -274,6 +283,9 @@ export function useInboundOrderWorkflow({
     assignableUsers,
     loadingAssignableUsers,
     inboundOrderModalOpen,
+    setOperatorValidationShown,
+    operatorError: operatorValidationShown && !form.operator_name.trim()
+      ? t('common.fieldRequired', { field: t('warehouse.inboundOrder.field.operator') }) : undefined,
     generateSubmitting,
     submitSubmitting,
     approveSubmitting,

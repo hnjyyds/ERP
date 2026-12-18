@@ -21,6 +21,16 @@ describe('主数据下拉改服务端搜索', () => {
     apiMocks.listAssignableUsers.mockReset().mockResolvedValue({ users: [] })
   })
 
+  it('出口合同审批人无主数据权限时不发出客户或商品查询', async () => {
+    const { result } = renderHook(() => useExportContractOptions({ customers: false, products: false }))
+    await act(async () => {
+      await result.current.loadCustomers('test')
+      await result.current.loadProducts('test')
+    })
+    expect(apiMocks.listCustomers).not.toHaveBeenCalled()
+    expect(apiMocks.listProducts).not.toHaveBeenCalled()
+  })
+
   it('出口合同首次加载只请求启用客户与前 20 条商品', async () => {
     renderHook(() => useExportContractOptions())
 

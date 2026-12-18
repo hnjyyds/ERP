@@ -20,6 +20,8 @@ type Props = RoutedDetailPageProps & { currentUser: CurrentUser }
 export function OutboundOrdersPage({ currentUser, detailId, onNavigate }: Props) {
   const inventory = useOutboundInventory()
   const list = useOutboundOrdersList({
+    canViewPlans: currentUser.permissions.includes('system:super_admin') ||
+      currentUser.permissions.includes('warehouse:outbound_plan:view'),
     detailId,
     onNavigate,
     setInventorySearch: inventory.setInventorySearch,

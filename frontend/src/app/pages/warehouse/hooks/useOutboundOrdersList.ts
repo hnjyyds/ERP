@@ -25,6 +25,7 @@ type Filters = {
 }
 
 type Params = {
+  canViewPlans: boolean
   detailId: string | null
   onNavigate: (path: string) => void
   setInventorySearch: (value: string) => void
@@ -46,6 +47,7 @@ function filtersFromParams(params: URLSearchParams): Filters {
 }
 
 export function useOutboundOrdersList({
+  canViewPlans,
   detailId,
   onNavigate,
   setInventorySearch,
@@ -155,7 +157,7 @@ export function useOutboundOrdersList({
           setLoadError(true)
           throw caught
         }),
-        fetchOutboundPlans(),
+        canViewPlans ? fetchOutboundPlans() : [],
       ])
       setTotal(orderResult.total)
       setSummary(orderResult.summary)

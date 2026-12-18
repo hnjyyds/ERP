@@ -1,6 +1,8 @@
 import { Alert, Button, Input, Modal, Select } from 'antd'
 import { CheckCircle2, PackagePlus, Send, Warehouse } from 'lucide-react'
 
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { invalidFieldProps } from '@/shared/ui/fieldValidation'
 import { inboundOrderModeOptions } from '@/shared/formOptions'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
 import type { RemoteSelectOption } from '@/shared/ui/RemoteSelect'
@@ -173,13 +175,15 @@ export function InboundOrderWorkflowModal({
             </label>
           </div>
           <label htmlFor="inbound-order-operator">
-            {t('warehouse.inboundOrder.field.operator')}
+            <span>{t('warehouse.inboundOrder.field.operator')}<RequiredMark /></span>
             <Input
-              id="inbound-order-operator"
+              {...invalidFieldProps('inbound-order-operator', workflow.operatorError)}
+              onInvalid={() => workflow.setOperatorValidationShown(true)}
               required
               value={form.operator_name}
               onChange={(event) => setForm({ ...form, operator_name: event.target.value })}
             />
+            <FieldFeedback id="inbound-order-operator" error={workflow.operatorError} />
           </label>
           <Button
             disabled={!workflow.canGenerateFromSelectedPlan}

@@ -28,7 +28,12 @@ type Props = RoutedDetailPageProps & { currentUser: CurrentUser }
 export function ExportContractsPage({ currentUser, detailId, onNavigate }: Props) {
   const [message, setMessage] = useState('')
   const list = useExportContractsList({ detailId, onNavigate })
-  const options = useExportContractOptions()
+  const canRead = (permission: string) =>
+    currentUser.permissions.includes('system:super_admin') || currentUser.permissions.includes(permission)
+  const options = useExportContractOptions({
+    customers: canRead('masterdata:customer:view'),
+    products: canRead('masterdata:product:view'),
+  })
   const exportActions = useExportContractExport({
     contract: list.selectedContract,
     setMessage,
@@ -54,7 +59,7 @@ export function ExportContractsPage({ currentUser, detailId, onNavigate }: Props
     onSaved: list.applySavedContract,
   })
   const { history } = useExportContractHistory({
-    detailId,
+    detailId: canRead('sales:quotation:view') ? detailId : null,
     contract: list.selectedContract,
   })
   const cancelActions = useExportContractCancel({
