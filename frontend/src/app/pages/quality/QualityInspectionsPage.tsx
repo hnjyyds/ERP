@@ -54,33 +54,35 @@ export function QualityInspectionsPage({ currentUser, detailId, onNavigate }: Pr
 
   return (
     <section className="quality-inspection-page">
-      <div className="summary-strip" aria-label={t('quality.inspection.pageAria')}>
-        <Metric
-          label={t('quality.inspection.metric.myAction')}
-          value={summary.my_action_count}
-          intent={summary.my_action_count ? 'warning' : 'normal'}
-        />
-        <Metric
-          label={t('quality.inspection.metric.pending')}
-          value={summary.pending_count}
-          intent={summary.pending_count ? 'warning' : 'normal'}
-        />
-        <Metric
-          label={t('quality.inspection.metric.inProgress')}
-          value={summary.in_progress_count}
-          intent={summary.in_progress_count ? 'warning' : 'normal'}
-        />
-        <Metric
-          label={t('quality.inspection.metric.overdue')}
-          value={summary.overdue_count}
-          intent={summary.overdue_count ? 'danger' : 'normal'}
-        />
-        <Metric
-          label={t('quality.inspection.metric.openIssues')}
-          value={summary.open_issue_count}
-          intent={summary.open_issue_count ? 'danger' : 'normal'}
-        />
-      </div>
+      {!detailId ? (
+        <div className="summary-strip" aria-label={t('quality.inspection.pageAria')}>
+          <Metric
+            label={t('quality.inspection.metric.myAction')}
+            value={summary.my_action_count}
+            intent={summary.my_action_count ? 'warning' : 'normal'}
+          />
+          <Metric
+            label={t('quality.inspection.metric.pending')}
+            value={summary.pending_count}
+            intent={summary.pending_count ? 'warning' : 'normal'}
+          />
+          <Metric
+            label={t('quality.inspection.metric.inProgress')}
+            value={summary.in_progress_count}
+            intent={summary.in_progress_count ? 'warning' : 'normal'}
+          />
+          <Metric
+            label={t('quality.inspection.metric.overdue')}
+            value={summary.overdue_count}
+            intent={summary.overdue_count ? 'danger' : 'normal'}
+          />
+          <Metric
+            label={t('quality.inspection.metric.openIssues')}
+            value={summary.open_issue_count}
+            intent={summary.open_issue_count ? 'danger' : 'normal'}
+          />
+        </div>
+      ) : null}
 
       {message ? (
         <Alert className="workspace-alert" title={message} type="success" showIcon />

@@ -427,6 +427,7 @@ describe('QualityInspectionsPage', () => {
     vi.mocked(getQualityInboundEligibility).mockResolvedValueOnce(pendingDecision)
     render(<QualityInspectionsPage detailId={older.id} currentUser={currentUser} onNavigate={onNavigate} />)
     const current = await screen.findByText('当前任务 · QC-OLD')
+    expect(screen.queryAllByTestId('metric')).toHaveLength(0)
     expect(current.parentElement).toHaveTextContent('任务状态：已完成 / 查验结果：通过')
     expect(current.parentElement).not.toHaveTextContent('尚未完成')
     const other = await screen.findByText('同合同最新任务 · QC-NEW · 待查验')
