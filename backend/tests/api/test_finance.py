@@ -134,7 +134,9 @@ async def _purchase_invoice_notice(api_client: AsyncClient, token: str) -> dict[
     return send_response.json()["data"]
 
 
-async def _sample_fee(api_client: AsyncClient, token: str) -> dict[str, object]:
+async def _sample_fee(
+    api_client: AsyncClient, token: str, *, mixed: bool = False
+) -> dict[str, object]:
     request_response = await api_client.post(
         "/api/v1/sample/requests",
         headers={"Authorization": f"Bearer {token}"},
@@ -182,6 +184,20 @@ async def _sample_fee(api_client: AsyncClient, token: str) -> dict[str, object]:
     )
     assert fee_response.status_code == 201
     fee = fee_response.json()["data"]
+    if mixed:
+        for currency, amount in [("CNY", "10.25"), ("USD", "1.01")]:
+            added = await api_client.post(
+                f"/api/v1/sample/requests/{request_id}/fees",
+                headers={"Authorization": f"Bearer {token}"},
+                json={
+                    "fee_type": "sample_making",
+                    "amount": amount,
+                    "currency": currency,
+                    "payee_type": "supplier",
+                    "payee_name": "测试工厂",
+                },
+            )
+            assert added.status_code == 201
     payment_response = await api_client.post(
         f"/api/v1/sample/requests/{request_id}/fees/{fee['id']}/payment-request",
         headers={"Authorization": f"Bearer {token}"},
@@ -352,3 +368,17 @@ async def test_finance_overview_requires_login_and_finance_permission(
     assert forbidden_response.status_code == 403
 
 pytestmark = pytest.mark.usefixtures("reference_master_data")
+
+
+async def test_overview_does_not_add_sample_fees_in_different_currencies(
+    api_client: AsyncClient, seeded_system: None
+) -> None:
+    await _sample_fee(api_client, await _login_token(api_client), mixed=True)
+    token = await _login_token(api_client, "finance", "finance123")
+    response = await api_client.get(
+        "/api/v1/finance/overview", headers={"Authorization": f"Bearer {token}"}
+    )
+    assert response.status_code == 200
+    data = response.json()["data"]
+    assert data["summary"]["sample_fee_amount"] is None
+    assert data["sample_fee_totals"] == {"CNY": "10.25", "USD": "51.01"}

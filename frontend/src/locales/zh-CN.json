@@ -2934,6 +2934,7 @@
     "tax": {
       "title": "核销退税",
       "validation": {
+        "refundableRequired": "请输入大于 0 的可退税金额",
         "customsDeclarationNoRequired": "请填写报关单号",
         "customsReceiptNoRequired": "请填写报关收据号"
       },
@@ -3198,6 +3199,7 @@
         "loadSettlementsFailed": "财务结算加载失败",
         "loadProfitFailed": "利润核算加载失败",
         "settlementLocked": "已锁定财务结算 {code}",
+        "shipmentRequired": "请选择出运单",
         "settlementLockFailed": "财务结算锁定失败",
         "manualCostLinked": "已关联手工成本 {code}",
         "manualCostLinkFailed": "手工成本关联失败",
@@ -3523,6 +3525,7 @@
         "payableAmount": "应付成本",
         "profitAmount": "预计利润",
         "invoiceNoticeCount": "开票通知",
+        "multipleCurrencies": "多币种，详见经营总览",
         "sampleFeeAmount": "样品费用",
         "countLoading": "读取中",
         "countUnavailable": "数量暂不可用"
@@ -3899,6 +3902,8 @@
         "followupNode": "跟单节点",
         "actualDate": "实际日期",
         "purchaseContract": "采购合同",
+        "sampleCompleted": "样品已完成",
+        "unknownEvent": "其他样品事件",
         "event": "事件",
         "eventType": "事件类型",
         "date": "日期",

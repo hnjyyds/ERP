@@ -2934,6 +2934,7 @@
     "tax": {
       "title": "Tax Verification & Refund",
       "validation": {
+        "refundableRequired": "Enter a refundable amount greater than zero",
         "customsDeclarationNoRequired": "Enter the customs declaration number",
         "customsReceiptNoRequired": "Enter the customs receipt number"
       },
@@ -3198,6 +3199,7 @@
         "loadSettlementsFailed": "Failed to load financial settlements",
         "loadProfitFailed": "Failed to load profit calculations",
         "settlementLocked": "Locked financial settlement {code}",
+        "shipmentRequired": "Select a shipment",
         "settlementLockFailed": "Failed to lock financial settlement",
         "manualCostLinked": "Linked manual cost {code}",
         "manualCostLinkFailed": "Failed to link manual cost",
@@ -3523,6 +3525,7 @@
         "payableAmount": "Payable Costs",
         "profitAmount": "Estimated Profit",
         "invoiceNoticeCount": "Invoice Notices",
+        "multipleCurrencies": "Multiple currencies — see overview",
         "sampleFeeAmount": "Sample Fees",
         "countLoading": "Loading",
         "countUnavailable": "Count unavailable"
@@ -3899,6 +3902,8 @@
         "followupNode": "Follow-up Node",
         "actualDate": "Actual Date",
         "purchaseContract": "Purchase Contract",
+        "sampleCompleted": "Sample completed",
+        "unknownEvent": "Other sample event",
         "event": "Event",
         "eventType": "Event Type",
         "date": "Date",

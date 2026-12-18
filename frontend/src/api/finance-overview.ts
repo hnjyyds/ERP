@@ -11,7 +11,7 @@ export interface FinanceOverviewSummary {
   invoice_notice_count: number
   invoice_notice_amount: string
   sample_fee_count: number
-  sample_fee_amount: string
+  sample_fee_amount: string | null
   partner_count: number
   active_partner_count: number
 }
@@ -56,6 +56,7 @@ export interface FinanceOverview {
   currency_summaries: FinanceCurrencySummary[]
   invoice_notice_statuses: FinanceStatusAmount[]
   sample_fee_statuses: FinanceStatusAmount[]
+  sample_fee_totals?: Record<string, string>
   partner_type_summaries: FinancePartnerTypeSummary[]
   shipment_profit_items: FinanceShipmentProfit[]
 }

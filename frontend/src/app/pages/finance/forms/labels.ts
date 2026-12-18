@@ -5,7 +5,6 @@ import { getRuntimeSettings } from '@/app/pages/appHelpers'
 import {
   type LocalizedOption,
   purchaseInvoiceNoticeStatusOptions,
-  sampleFeeTypeOptions,
   shipmentStatusOptions,
 } from '@/shared/formOptions'
 
@@ -25,5 +24,9 @@ export function purchaseInvoiceNoticeStatusLabel(value: string): string {
 }
 
 export function samplePaymentStatusLabel(value: string): string {
-  return optionLabel(sampleFeeTypeOptions, value)
+  const { language } = getRuntimeSettings()
+  if (value === 'requested') return translate(language, 'sample.request.paymentStatus.requested')
+  if (value === 'paid') return translate(language, 'sample.request.paymentStatus.paid')
+  if (value === 'not_requested') return translate(language, 'sample.request.paymentStatus.notRequested')
+  return translate(language, 'common.notSet')
 }

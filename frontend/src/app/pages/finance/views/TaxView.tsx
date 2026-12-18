@@ -1,3 +1,6 @@
+import { useState } from 'react'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { Button, Input, Modal, Table } from 'antd'
 import {
   ArrowLeft,
@@ -33,6 +36,13 @@ type Props = {
 }
 
 export function TaxView({ model, shell }: Props) {
+  const [amountChecked, setAmountChecked] = useState(false)
+  const amount = model.verificationDocumentForm.refundable_amount.trim()
+  const validAmount =
+    /^\d+(?:\.\d+)?$/.test(amount) && Number(amount) > 0 && Number.isFinite(Number(amount))
+  const amountError = amountChecked && !validAmount
+    ? t('finance.tax.validation.refundableRequired')
+    : undefined
   const {
     applyVerificationUsageFilters,
     changeVerificationDocumentsPage,
@@ -185,7 +195,10 @@ export function TaxView({ model, shell }: Props) {
                   <Button
                     type="primary"
                     icon={<Plus size={16} />}
-                    onClick={() => setTaxDocumentModalOpen(true)}
+                    onClick={() => {
+                      setAmountChecked(false)
+                      setTaxDocumentModalOpen(true)
+                    }}
                   >
                     {t('finance.tax.action.issueDocument')}
                   </Button>
@@ -291,6 +304,12 @@ export function TaxView({ model, shell }: Props) {
             <form
               className="record-form"
               onSubmit={async (e) => {
+                if (!validAmount) {
+                  e.preventDefault()
+                  setAmountChecked(true)
+                  document.getElementById('verification-refundable')?.focus()
+                  return
+                }
                 const created = await submitVerificationDocument(e)
                 if (created) setTaxDocumentModalOpen(false)
               }}
@@ -305,8 +324,8 @@ export function TaxView({ model, shell }: Props) {
                   />
                 </label>
                 <label>
-                  {t('finance.tax.field.receivedAt')}
-                  <Input
+                  <span>{t('finance.tax.field.receivedAt')}<RequiredMark /></span>
+                  <RequiredInput
                     type="date"
                     value={verificationDocumentForm.received_at}
                     onChange={(event) =>
@@ -411,8 +430,14 @@ export function TaxView({ model, shell }: Props) {
               </div>
               <div className="form-pair two">
                 <label>
-                  {t('finance.tax.field.refundableAmount')}
+                  <span>{t('finance.tax.field.refundableAmount')}<RequiredMark /></span>
                   <Input
+                    id="verification-refundable"
+                    inputMode="decimal"
+                    aria-required="true"
+                    aria-invalid={Boolean(amountError)}
+                    aria-describedby={amountError ? 'verification-refundable-error' : undefined}
+                    status={amountError ? 'error' : undefined}
                     value={verificationDocumentForm.refundable_amount}
                     onChange={(event) =>
                       setVerificationDocumentForm({
@@ -421,10 +446,11 @@ export function TaxView({ model, shell }: Props) {
                       })
                     }
                   />
+                  <FieldFeedback id="verification-refundable" error={amountError} />
                 </label>
                 <label>
-                  {t('finance.field.currency')}
-                  <Input
+                  <span>{t('finance.field.currency')}<RequiredMark /></span>
+                  <RequiredInput
                     value={verificationDocumentForm.currency}
                     onChange={(event) =>
                       setVerificationDocumentForm({

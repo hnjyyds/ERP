@@ -204,7 +204,7 @@ export function useSettlementModule(env: FinanceModuleEnv) {
     event.preventDefault()
     setMessage('')
     setError('')
-    await settlementModal.runSubmit(
+    const saved = await settlementModal.runSubmit(
       async () => {
         const created = await createFinancialSettlement(
           financialSettlementPayload(settlementModal.form),
@@ -218,6 +218,7 @@ export function useSettlementModule(env: FinanceModuleEnv) {
       },
       (caught) => showError(caught, t('finance.settlement.message.settlementLockFailed')),
     )
+    if (saved) settlementModal.close()
   }
 
   async function submitManualProfitCost(event: FormEvent<HTMLFormElement>) {

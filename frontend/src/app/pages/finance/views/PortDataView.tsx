@@ -1,3 +1,5 @@
+import { useRef } from 'react'
+import type { TableRef } from 'antd/es/table'
 import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Table, Tag } from 'antd'
@@ -47,6 +49,19 @@ export function PortDataView({ model, shell }: Props) {
     submittingPortBatch,
   } = model
   const { moduleAlerts, moduleHeader } = shell
+  const records = useRef<TableRef>(null)
+  const batches = useRef<TableRef>(null)
+
+  async function turnPage(target: TableRef | null, load: Promise<void>) {
+    await load
+    requestAnimationFrame(() => {
+      const table = target?.nativeElement
+      if (!table?.isConnected) return
+      // 翻到短页时恢复当前表的首列与表头，不影响同页另一张表。
+      table.querySelector('.ant-table-content')?.scrollTo({ left: 0, behavior: 'instant' })
+      table.scrollIntoView({ block: 'start', behavior: 'instant' })
+    })
+  }
 
   return (
     <section className="finance-page">
@@ -105,6 +120,8 @@ export function PortDataView({ model, shell }: Props) {
           </div>
           <ListRefreshError error={customsRecordsLoadError} hasData={customsRecords.length > 0} onRetry={() => void loadCustomsRecords()} />
           <Table<CustomsDeclarationRecord>
+            ref={records}
+            className="port-list-start"
             scroll={{ x: 1100 }}
             locale={{
               emptyText: (
@@ -169,7 +186,7 @@ export function PortDataView({ model, shell }: Props) {
             pagination={{
               ...customsRecordsPagination,
               onChange: (nextPage, nextPageSize) => {
-                void changeCustomsRecordsPage(nextPage, nextPageSize)
+                void turnPage(records.current, changeCustomsRecordsPage(nextPage, nextPageSize))
               },
             }}
             rowKey="id"
@@ -187,6 +204,8 @@ export function PortDataView({ model, shell }: Props) {
           </div>
           <ListRefreshError error={portImportBatchesLoadError} hasData={portImportBatches.length > 0} onRetry={() => void loadPortImportBatches()} />
           <Table<PortImportBatch>
+            ref={batches}
+            className="port-list-start"
             scroll={{ x: 720 }}
             locale={{
               emptyText: (
@@ -215,7 +234,7 @@ export function PortDataView({ model, shell }: Props) {
             pagination={{
               ...portImportBatchesPagination,
               onChange: (nextPage, nextPageSize) => {
-                void changePortImportBatchesPage(nextPage, nextPageSize)
+                void turnPage(batches.current, changePortImportBatchesPage(nextPage, nextPageSize))
               },
             }}
             rowKey="id"

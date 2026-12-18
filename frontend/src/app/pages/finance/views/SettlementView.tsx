@@ -1,9 +1,9 @@
 import { restoreModalFocus } from '@/shared/ui/restoreModalFocus'
 import { RequiredInput } from '@/shared/ui/RequiredInput'
-import { RequiredMark } from '@/shared/ui/FieldFeedback'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Descriptions, Input, Modal, Table } from 'antd'
 import { ArrowLeft, Plus, Search, CheckCircle2, PackagePlus, Save, Wallet } from 'lucide-react'
-import { useMemo, useRef } from 'react'
+import { useMemo, useRef, useState } from 'react'
 
 import {
   listShipments,
@@ -30,6 +30,7 @@ type Props = {
 }
 
 export function SettlementView({ model, shell }: Props) {
+  const [shipmentError, setShipmentError] = useState(false)
   const createTrigger = useRef<HTMLButtonElement | null>(null)
   const shipmentCache = useRef(new Map<string, ShipmentPlan>())
   const fetchShipmentOptions = useMemo(
@@ -51,10 +52,11 @@ export function SettlementView({ model, shell }: Props) {
 
   function selectShipment(shipmentId: string) {
     const shipment = shipmentCache.current.get(shipmentId)
+    if (shipmentId) setShipmentError(false)
     model.setSettlementForm({
       ...model.settlementForm,
       shipment_plan_id: shipmentId,
-      shipment_no: shipment?.code ?? model.settlementForm.shipment_no,
+      shipment_no: shipment?.code ?? '',
     })
   }
 
@@ -160,6 +162,7 @@ export function SettlementView({ model, shell }: Props) {
                 icon={<Plus size={16} />}
                 onClick={(event) => {
                   createTrigger.current = event.currentTarget instanceof HTMLButtonElement ? event.currentTarget : null
+                  setShipmentError(false)
                   setSettlementModalOpen(true)
                 }}
               >
@@ -295,13 +298,20 @@ export function SettlementView({ model, shell }: Props) {
             open={settlementModalOpen}
             title={t('finance.settlement.modal.lockTitle')}
             width={640}
-            onCancel={() => setSettlementModalOpen(false)}
+            closable={!submittingSettlement}
+            keyboard={!submittingSettlement}
+            onCancel={() => { if (!submittingSettlement) setSettlementModalOpen(false) }}
           >
             <form
               className="record-form"
               onSubmit={(e) => {
-                submitFinancialSettlement(e)
-                setSettlementModalOpen(false)
+                if (!settlementForm.shipment_plan_id) {
+                  e.preventDefault()
+                  setShipmentError(true)
+                  document.getElementById('settlement-shipment')?.focus()
+                  return
+                }
+                void submitFinancialSettlement(e)
               }}
             >
               <label>
@@ -313,14 +323,22 @@ export function SettlementView({ model, shell }: Props) {
                 />
               </label>
               <label>
-                {t('finance.settlement.field.shipmentNo')}
+                <span>{t('finance.settlement.field.shipmentNo')}<RequiredMark /></span>
                 <RemoteSelect
+                  id="settlement-shipment"
+                  ariaInvalid={shipmentError}
+                  ariaDescribedBy={shipmentError ? 'settlement-shipment-error' : undefined}
+                  status={shipmentError ? 'error' : undefined}
                   ariaLabel={t('finance.settlement.field.shipmentNo')}
                   fetchOptions={fetchShipmentOptions}
                   onChange={selectShipment}
                   placeholder={t('finance.settlement.form.shipmentPlaceholder')}
                   required
                   value={settlementForm.shipment_plan_id}
+                />
+                <FieldFeedback
+                  id="settlement-shipment"
+                  error={shipmentError ? t('finance.settlement.message.shipmentRequired') : undefined}
                 />
               </label>
               <label>
@@ -348,6 +366,7 @@ export function SettlementView({ model, shell }: Props) {
                 <button
                   className="secondary-inline"
                   type="button"
+                  disabled={submittingSettlement}
                   onClick={() => setSettlementModalOpen(false)}
                 >
                   {t('finance.settlement.action.cancel')}

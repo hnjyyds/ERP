@@ -785,7 +785,13 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
                     { title: t('sample.record.table.followupNode'), dataIndex: 'node_label' },
                     { title: t('sample.record.table.actualDate'), dataIndex: 'actual_date', render: formatDate },
                     { title: t('sample.record.table.purchaseContract'), dataIndex: 'purchase_contract_no', render: nullableText },
-                    { title: t('sample.record.table.event'), dataIndex: 'event_type' },
+                    {
+                      title: t('sample.record.table.event'),
+                      dataIndex: 'event_type',
+                      render: (value: string) => t(value === 'sample_completed'
+                        ? 'sample.record.table.sampleCompleted'
+                        : 'sample.record.table.unknownEvent'),
+                    },
                   ]}
                   dataSource={selectedRecord.followup_events}
                   locale={{ emptyText: t('sample.record.panel.noFollowupEvents') }}

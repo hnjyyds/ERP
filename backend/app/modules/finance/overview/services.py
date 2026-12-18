@@ -34,6 +34,10 @@ class FinanceOverviewService:
         currency_summaries = await self._repository.list_currency_summaries()
         invoice_statuses = await self._repository.list_invoice_notice_statuses()
         sample_fee_statuses = await self._repository.list_sample_fee_statuses()
+        fee_totals: dict[str, Decimal] = {}
+        for fee in sample_fee_statuses:
+            code = fee.currency.strip().upper()
+            fee_totals[code] = fee_totals.get(code, Decimal(0)) + self._decimal(fee.amount)
         partner_summary = await self._repository.get_partner_summary()
         partner_type_summaries = await self._repository.list_partner_type_summaries()
         shipment_profit_items = await self._repository.list_recent_shipment_profits()
@@ -54,7 +58,12 @@ class FinanceOverviewService:
                     item.amount for item in invoice_statuses if item.status != "received"
                 ),
                 sample_fee_count=sum(item.count for item in sample_fee_statuses),
-                sample_fee_amount=self._money_sum(item.amount for item in sample_fee_statuses),
+                # 单币种兼容原字段；混合币种没有可加总的单一金额。
+                sample_fee_amount=(
+                    self._money(next(iter(fee_totals.values()), Decimal(0)))
+                    if len(fee_totals) <= 1
+                    else None
+                ),
                 partner_count=partner_summary.total_count,
                 active_partner_count=partner_summary.active_count,
             ),
@@ -72,6 +81,7 @@ class FinanceOverviewService:
             invoice_notice_statuses=[
                 self._status_amount_response(item) for item in invoice_statuses
             ],
+            sample_fee_totals={code: self._money(fee_totals[code]) for code in sorted(fee_totals)},
             sample_fee_statuses=[
                 self._status_amount_response(item) for item in sample_fee_statuses
             ],

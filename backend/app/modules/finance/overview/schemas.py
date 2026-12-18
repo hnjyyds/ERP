@@ -17,7 +17,7 @@ class FinanceOverviewSummaryResponse(BaseModel):
     invoice_notice_count: int
     invoice_notice_amount: str
     sample_fee_count: int
-    sample_fee_amount: str
+    sample_fee_amount: str | None
     partner_count: int
     active_partner_count: int
 
@@ -72,5 +72,6 @@ class FinanceOverviewResponse(BaseModel):
     currency_summaries: list[FinanceCurrencySummaryResponse]
     invoice_notice_statuses: list[FinanceStatusAmountResponse]
     sample_fee_statuses: list[FinanceStatusAmountResponse]
+    sample_fee_totals: dict[str, str]
     partner_type_summaries: list[FinancePartnerTypeSummaryResponse]
     shipment_profit_items: list[FinanceShipmentProfitResponse]

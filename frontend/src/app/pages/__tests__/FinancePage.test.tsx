@@ -3,6 +3,7 @@ import { fireEvent, render, screen, waitFor, within } from '@testing-library/rea
 import userEvent from '@testing-library/user-event'
 import { FinancePage } from '@/app/pages/finance/FinancePage'
 import * as api from '@/api'
+import { ConfigProvider } from 'antd'
 import type {
   BankReceipt,
   CurrentUser,
@@ -225,6 +226,86 @@ describe('FinancePage', () => {
   beforeEach(() => {
     vi.clearAllMocks()
     window.history.replaceState({}, '', '/finance/receipts')
+  })
+
+  it('样品费用按币种分列，付款状态使用业务文案', async () => {
+    vi.spyOn(api, 'getFinanceOverview').mockResolvedValue({
+      summary: {
+        shipment_count: 0, currency_label: '', receivable_amount: '0.00', payable_amount: '0.00',
+        profit_amount: '0.00', profit_rate: '0', invoice_notice_count: 0, invoice_notice_amount: '0.00',
+        sample_fee_count: 2, sample_fee_amount: null, partner_count: 0, active_partner_count: 0,
+      },
+      sample_fee_totals: { CNY: '10.25', USD: '1.01' },
+      sample_fee_statuses: [
+        { status: 'not_requested', currency: 'CNY', count: 1, amount: '10.25' },
+        { status: 'not_requested', currency: 'USD', count: 1, amount: '1.01' },
+      ],
+      currency_summaries: [], invoice_notice_statuses: [], partner_type_summaries: [], shipment_profit_items: [],
+    })
+    render(<FinancePage currentUser={currentUser} view={{ module: 'overview', id: null }} onNavigate={onNavigate} />)
+    expect(await screen.findAllByText('未申请')).toHaveLength(2)
+    const metric = screen.getByText('样品费用').closest('.metric-cell')
+    expect(metric).toHaveTextContent('CNY 10.25')
+    expect(metric).toHaveTextContent('USD 1.01')
+    expect(metric).not.toHaveTextContent('11.26')
+    expect(screen.queryByText('not_requested')).toBeNull()
+  })
+
+  it('核销单空金额和非正数均阻止提交，移焦后提示保留，补填后清除', async () => {
+    const issue = vi.spyOn(api, 'createVerificationDocument')
+    render(<FinancePage currentUser={currentUser} view={{ module: 'tax', id: null }} onNavigate={onNavigate} />)
+    fireEvent.click(await screen.findByText('领用核销单'))
+    const dialog = within(await screen.findByRole('dialog'))
+    const amount = dialog.getByLabelText('可退税金额')
+    fireEvent.click(dialog.getByText('领用核销单'))
+    expect(amount).toHaveFocus()
+    expect(amount).toHaveAttribute('aria-invalid', 'true')
+    fireEvent.blur(amount)
+    expect(dialog.getByRole('alert')).toHaveTextContent('请输入大于 0 的可退税金额')
+    for (const value of ['0', '-1', '1e9', 'abc']) {
+      fireEvent.change(amount, { target: { value } })
+      expect(amount).toHaveAttribute('aria-invalid', 'true')
+    }
+    fireEvent.change(amount, { target: { value: '1.23' } })
+    expect(amount).toHaveAttribute('aria-invalid', 'false')
+    expect(dialog.queryByText('请输入大于 0 的可退税金额')).toBeNull()
+    expect(issue).not.toHaveBeenCalled()
+  })
+
+  it('未选出运单不提交，选定后保存失败保留备注，重试成功才关闭', async () => {
+    const user = userEvent.setup()
+    vi.spyOn(api, 'listShipments').mockResolvedValue({
+      items: [{ id: 'sh-1', code: 'SP-01', customer_name: '测试客户' } as api.ShipmentPlan],
+      total: 1,
+      summary: { submitted_count: 0, approved_count: 1, receivable_amount: '0', profit_amount: '0', currency: 'USD' },
+    })
+    const submit = vi.spyOn(api, 'createFinancialSettlement')
+      .mockRejectedValueOnce(new TypeError('Failed to fetch'))
+      .mockResolvedValueOnce(financialSettlementFixture)
+    render(
+      <ConfigProvider theme={{ token: { motion: false } }}>
+        <FinancePage currentUser={currentUser} view={{ module: 'settlement', id: null }} onNavigate={onNavigate} />
+      </ConfigProvider>,
+    )
+    fireEvent.click(await screen.findByText('新增结算'))
+    const node = await screen.findByRole('dialog')
+    const dialog = within(node)
+    const note = dialog.getByLabelText('结算备注')
+    fireEvent.change(note, { target: { value: '保留本次备注' } })
+    const lock = dialog.getByText('锁定结算')
+    fireEvent.click(lock)
+    expect(dialog.getByText('请选择出运单')).toBeInTheDocument()
+    expect(submit).not.toHaveBeenCalled()
+    const input = dialog.getByRole('combobox')
+    fireEvent.keyDown(input, { key: 'ArrowDown', keyCode: 40 })
+    await user.click(await screen.findByText('SP-01 / 测试客户', { selector: '.ant-select-item-option-content *' }))
+    fireEvent.click(lock)
+    await waitFor(() => expect(submit).toHaveBeenCalledTimes(1))
+    await waitFor(() => expect(lock).toBeEnabled())
+    expect(note).toHaveValue('保留本次备注')
+    fireEvent.click(lock)
+    await waitFor(() => expect(submit).toHaveBeenCalledTimes(2))
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
   })
 
   it.each(['home', 'overview'] as const)('%s首次读取失败不显示零统计，重试恢复真实汇总', async (module) => {

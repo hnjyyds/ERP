@@ -189,6 +189,8 @@ function FinanceModulePage({ currentUser, view, onNavigate }: FinancePageProps) 
     }
   }, [activeModule, detailId])
 
+  const feeTotals = Object.entries(overviewModule.overview?.sample_fee_totals ?? {})
+  const feeCurrencies = new Set(overviewModule.overview?.sample_fee_statuses?.map((row) => row.currency))
   const summaryStrip = (
     <div className="summary-strip" aria-label={t('finance.page.summaryAria')}>
       <Metric label={t('finance.page.metric.shipmentCount')} value={summary?.shipment_count ?? 0} />
@@ -209,11 +211,18 @@ function FinanceModulePage({ currentUser, view, onNavigate }: FinancePageProps) 
         label={t('finance.page.metric.invoiceNoticeCount')}
         value={summary?.invoice_notice_count ?? 0}
       />
-      {/* 多币种：formatFinanceAmount 对空币种不显示前缀 */}
-      <Metric
-        label={t('finance.page.metric.sampleFeeAmount')}
-        value={formatFinanceAmount(summary?.sample_fee_amount, '')}
-      />
+      <div className="metric-cell normal sample-fee-totals">
+        <span className="metric-label">{t('finance.page.metric.sampleFeeAmount')}</span>
+        {feeTotals.length ? feeTotals.map(([currency, amount]) => (
+          <strong className="metric-value" key={currency}>{formatFinanceAmount(amount, currency)}</strong>
+        )) : (
+          <strong className="metric-value">
+            {feeCurrencies.size > 1
+              ? t('finance.page.metric.multipleCurrencies')
+              : formatFinanceAmount(summary?.sample_fee_amount, [...feeCurrencies][0])}
+          </strong>
+        )}
+      </div>
     </div>
   )
 
