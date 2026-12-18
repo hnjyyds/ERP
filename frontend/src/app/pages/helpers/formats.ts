@@ -15,6 +15,16 @@ export function formatMoney(value?: string | null, currency?: string | null): st
   return `${currency ?? 'USD'} ${amount}`
 }
 
+// 报价单价可精确到万分位，金额合计仍使用原有的两位小数口径。
+export function formatUnitPrice(value?: string | null, currency?: string | null): string {
+  if (!value || !Number.isFinite(Number(value))) return formatMoney(value, currency)
+  const price = Number(value).toLocaleString('en-US', {
+    minimumFractionDigits: value.includes('.') ? 2 : 0,
+    maximumFractionDigits: 4,
+  })
+  return `${currency ?? 'USD'} ${price}`
+}
+
 export function formatFinanceAmount(value?: string | null, currency?: string | null): string {
   if (!value) return '-'
   const numeric = Number(value)

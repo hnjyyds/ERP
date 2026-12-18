@@ -74,6 +74,16 @@ describe('TradingPartnerPage', () => {
     window.history.replaceState({}, '', '/masterdata/partners')
   })
 
+  it('停用档案仍可查看但不再允许重复停用', async () => {
+    const inactive = { ...partnerRow, status: 'inactive' } as PartnerEntity
+    listEntity.mockResolvedValueOnce({
+      items: [inactive], total: 1, summary: { active_count: 0, contact_count: 0, partner_type_count: 1 },
+    })
+    render(<TradingPartnerPage {...defaultProps} detailId={partnerRow.id} />)
+    expect(await screen.findByText(partnerRow.code)).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: '停用' })).toBeNull()
+  })
+
   it('renders without crashing', () => {
     const { container } = render(
       <TradingPartnerPage {...defaultProps} />,

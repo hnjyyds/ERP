@@ -1,8 +1,12 @@
 import { Button, Input, Modal } from 'antd'
 
+import { fetchSupplierSelectOptions } from '@/shared/entityOptions'
+import { RemoteSelect } from '@/shared/ui'
 import { t } from '@/app/appI18n'
 
 import type { usePurchaseInquiryWorkflow } from '../hooks/usePurchaseInquiryWorkflow'
+
+const activeSuppliers = (query: string) => fetchSupplierSelectOptions(query, 'active')
 
 type Props = {
   workflow: ReturnType<typeof usePurchaseInquiryWorkflow>
@@ -26,15 +30,24 @@ export function PurchaseQuotationModal({ workflow }: Props) {
           <div className="form-divider">{t('purchase.inquiry.form.quotationSection')}</div>
           <div className="form-pair two">
             <label>
-              {t('purchase.inquiry.field.supplierId')}
-              <Input
-                value={form.supplier_id}
-                onChange={(event) => setForm({ ...form, supplier_id: event.target.value })}
+              {t('purchase.inquiry.field.supplier')}
+              <RemoteSelect
+                ariaLabel={t('purchase.inquiry.field.supplier')}
+                fetchOptions={activeSuppliers}
+                placeholder={t('purchase.invoiceNotice.field.supplierPlaceholder')}
+                value={form.supplier_id || null}
+                initialOption={form.supplier_id
+                  ? { value: form.supplier_id, label: form.supplier_name }
+                  : undefined}
+                onChange={(value, option) =>
+                  setForm({ ...form, supplier_id: value, supplier_name: option?.label ?? '' })
+                }
               />
             </label>
             <label>
               {t('purchase.inquiry.field.supplierName')}
               <Input
+                readOnly={Boolean(form.supplier_id)}
                 value={form.supplier_name}
                 onChange={(event) => setForm({ ...form, supplier_name: event.target.value })}
               />

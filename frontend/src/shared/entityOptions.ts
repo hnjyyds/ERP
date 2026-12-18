@@ -24,8 +24,11 @@ import { qualityResultOptions, qualityTaskStatusOptions } from '@/shared/formOpt
 import type { RemoteSelectOption } from '@/shared/ui'
 
 /** 供应商搜索选项：提交 UUID，编号与名称均可命中。 */
-export async function fetchSupplierSelectOptions(query: string): Promise<RemoteSelectOption[]> {
-  const result = await listSuppliers({ q: query.trim() || undefined, limit: 20 })
+export async function fetchSupplierSelectOptions(
+  query: string,
+  status?: 'active',
+): Promise<RemoteSelectOption[]> {
+  const result = await listSuppliers({ q: query.trim() || undefined, limit: 20, status })
   return result.items.map((supplier) => ({
     value: supplier.id,
     label: supplier.cn_name || supplier.en_name || supplier.code,
@@ -149,7 +152,7 @@ export async function fetchExportContractSelectOptions(
 
 /** 合作伙伴选项：提交 UUID，展示名称与编号。 */
 export async function fetchPartnerSelectOptions(query: string): Promise<RemoteSelectOption[]> {
-  const result = await listPartners({ q: query.trim() || undefined, limit: 20 })
+  const result = await listPartners({ q: query.trim() || undefined, limit: 20, status: 'active' })
   return result.items.map((partner) => ({
     value: partner.id,
     label: partner.cn_name || partner.en_name || partner.code,

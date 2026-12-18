@@ -224,7 +224,7 @@ describe('PurchaseInquiriesPage', () => {
           product_code: 'P-001',
           product_name: '陶瓷杯',
           supplier_name: '供应商A',
-          reference_price: '0.72',
+          reference_price: '0.0001',
           currency: 'USD',
           quote_date: '2026-07-01',
           source_inquiry_no: 'PI-000',
@@ -243,6 +243,7 @@ describe('PurchaseInquiriesPage', () => {
     })
     expect(samplesSpy).toHaveBeenCalledWith({ product_id: 'p-1', supplier_id: 'sup-1' })
     expect(await screen.findByText('PI-000')).toBeTruthy()
+    expect(screen.getByText('USD 0.0001')).toBeInTheDocument()
   })
 
   it('新增询价提交明细后刷新列表并给出成功提示', async () => {
@@ -305,6 +306,32 @@ describe('PurchaseInquiriesPage', () => {
     })
     expect(await screen.findByText('已新增采购询价 PI-002')).toBeTruthy()
     await waitFor(() => expect(listSpy).toHaveBeenCalled())
+  })
+
+  it('按业务编号选择供应商，回填名称并提交内部关联值', async () => {
+    vi.spyOn(api, 'listPurchaseInquiries').mockResolvedValue({
+      items: [detailInquiry], total: 1, summary: emptySummary,
+    })
+    vi.spyOn(api, 'listPurchaseInquiryReferences').mockResolvedValue({ items: [], total: 0 })
+    vi.spyOn(api, 'listPurchaseInquirySupplierSamples').mockResolvedValue({ items: [], total: 0 })
+    const suppliers = vi.spyOn(api, 'listSuppliers').mockResolvedValue({
+      items: [{ id: 'sup-test', code: 'SUP-16', cn_name: '试验供应商' }], total: 1,
+    } as Awaited<ReturnType<typeof api.listSuppliers>>)
+    const add = vi.spyOn(api, 'addPurchaseInquiryQuotation').mockResolvedValue(detailInquiry)
+    render(<PurchaseInquiriesPage detailId="pi-1" onNavigate={onNavigate} />)
+    await userEvent.click(await screen.findByRole('button', { name: '登记供应商报价' }))
+    const modal = within(await screen.findByRole('dialog'))
+    const select = modal.getByRole('combobox', { name: '供应商' })
+    await userEvent.type(select, 'SUP-16')
+    await waitFor(() => expect(suppliers).toHaveBeenCalledWith(
+      expect.objectContaining({ q: 'SUP-16', status: 'active' }),
+    ))
+    await userEvent.click(await screen.findByText('SUP-16'))
+    expect(modal.getByLabelText('供应商名称')).toHaveValue('试验供应商')
+    await userEvent.click(modal.getByRole('button', { name: '登记供应商报价' }))
+    await waitFor(() => expect(add).toHaveBeenCalledWith('pi-1',
+      expect.objectContaining({ supplier_id: 'sup-test', supplier_name: '试验供应商' }),
+    ))
   })
 
   it('登记报价失败时保留弹窗与已填内容', async () => {

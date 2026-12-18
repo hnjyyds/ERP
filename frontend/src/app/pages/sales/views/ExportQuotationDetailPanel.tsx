@@ -2,7 +2,7 @@ import { Alert, Button, Input, Table } from 'antd'
 import { ArrowLeft, FileText, LayoutDashboard } from 'lucide-react'
 
 import { PanelTitle } from '@/shared/ui'
-import { formatDate, formatMoney, nullableText } from '@/app/pages/appHelpers'
+import { formatDate, formatMoney, formatUnitPrice, nullableText } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
 import type {
@@ -324,7 +324,7 @@ export function ExportQuotationDetailPanel({
               {purchaseReferences.map((item) => (
                 <tr key={`${item.source_quotation_no}-${item.supplier_name}`}>
                   <td>{item.supplier_name}</td>
-                  <td>{formatMoney(item.reference_price, item.currency)}</td>
+                  <td>{formatUnitPrice(item.reference_price, item.currency)}</td>
                   <td>{formatDate(item.quote_date)}</td>
                   <td>{item.source_quotation_no}</td>
                 </tr>

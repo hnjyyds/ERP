@@ -37,6 +37,7 @@ export {
 } from './helpers/dates'
 export {
   formatMoney,
+  formatUnitPrice,
   formatFinanceAmount,
   nullableText,
   formatQuantity,

@@ -621,7 +621,7 @@ export function TradingPartnerPage({
   }
 
   function confirmDeactivate() {
-    if (!selected) return
+    if (selected?.status !== 'active') return
     Modal.confirm({
       title: t('masterdata.tradingPartner.deactivateTitle', {
         entity: entityLabel,
@@ -890,9 +890,11 @@ export function TradingPartnerPage({
                 <Button icon={<FilePenLine size={16} />} onClick={openEdit}>
                   {t('masterdata.action.editProfile')}
                 </Button>
-                <Button danger icon={<Trash2 size={16} />} onClick={confirmDeactivate}>
-                  {t('masterdata.action.deactivate')}
-                </Button>
+                {selected.status === 'active' ? (
+                  <Button danger icon={<Trash2 size={16} />} onClick={confirmDeactivate}>
+                    {t('masterdata.action.deactivate')}
+                  </Button>
+                ) : null}
               </div>
             ) : null}
           </div>

@@ -1,5 +1,5 @@
 import type { PurchaseInquiry, PurchaseInquiryReference, SupplierSampleEvidence } from '@/api'
-import { formatDate, formatMoney } from '@/app/pages/appHelpers'
+import { formatDate, formatUnitPrice } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 
 import { sampleRecordStatusLabel } from '../purchaseInquiryHelpers'
@@ -72,7 +72,7 @@ export function PurchaseInquiryDetailTables({ inquiry, supplierSamples, referenc
                 {quote.product_code ?? t('purchase.inquiry.detail.notFilled')} /{' '}
                 {quote.product_name}
               </td>
-              <td>{formatMoney(quote.unit_price, quote.currency)}</td>
+              <td>{formatUnitPrice(quote.unit_price, quote.currency)}</td>
               <td>
                 {quote.lead_time_days != null
                   ? t('purchase.inquiry.detail.days', {
@@ -168,7 +168,7 @@ export function PurchaseInquiryDetailTables({ inquiry, supplierSamples, referenc
                 {reference.product_name}
               </td>
               <td>{reference.supplier_name}</td>
-              <td>{formatMoney(reference.reference_price, reference.currency)}</td>
+              <td>{formatUnitPrice(reference.reference_price, reference.currency)}</td>
               <td>{formatDate(reference.quote_date)}</td>
             </tr>
           ))}

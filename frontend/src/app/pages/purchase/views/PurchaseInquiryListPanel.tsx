@@ -5,7 +5,7 @@ import type { PurchaseInquiry } from '@/api'
 import { ListPageShell, FormSelect, RemoteSelect } from '@/shared/ui'
 import { fetchProductFilterOptions, fetchSupplierSelectOptions, resolveProductSelectOption, resolveSupplierSelectOption } from '@/shared/entityOptions'
 import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
-import { formatDate, formatMoney } from '@/app/pages/appHelpers'
+import { formatDate, formatUnitPrice } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import { purchaseInquiryStatusOptions } from '@/shared/formOptions'
 
@@ -134,7 +134,7 @@ export function PurchaseInquiryListPanel({ model, onCreate }: Props) {
             render: (_, inquiry) => {
               const lowest = lowestSupplierQuotation(inquiry.quotations)
               return lowest
-                ? formatMoney(lowest.unit_price, lowest.currency)
+                ? formatUnitPrice(lowest.unit_price, lowest.currency)
                 : t('purchase.inquiry.detail.notQuoted')
             },
           },
