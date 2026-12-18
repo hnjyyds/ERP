@@ -1,5 +1,4 @@
-import { useRef } from 'react'
-import type { TableRef } from 'antd/es/table'
+import { useFinanceTablePage } from '../hooks/useFinanceTablePage'
 import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Table, Tag } from 'antd'
@@ -18,6 +17,8 @@ type Props = {
 }
 
 export function PortDataView({ model, shell }: Props) {
+  const { ref: recordsRef, turnPage: turnRecordsPage } = useFinanceTablePage()
+  const { ref: batchesRef, turnPage: turnBatchesPage } = useFinanceTablePage()
   const {
     autoMatchPortCustomsReceipts,
     changeCustomsRecordsPage,
@@ -49,20 +50,6 @@ export function PortDataView({ model, shell }: Props) {
     submittingPortBatch,
   } = model
   const { moduleAlerts, moduleHeader } = shell
-  const records = useRef<TableRef>(null)
-  const batches = useRef<TableRef>(null)
-
-  async function turnPage(target: TableRef | null, load: Promise<void>) {
-    await load
-    requestAnimationFrame(() => {
-      const table = target?.nativeElement
-      if (!table?.isConnected) return
-      // 翻到短页时恢复当前表的首列与表头，不影响同页另一张表。
-      table.querySelector('.ant-table-content')?.scrollTo({ left: 0, behavior: 'instant' })
-      table.scrollIntoView({ block: 'start', behavior: 'instant' })
-    })
-  }
-
   return (
     <section className="finance-page">
       {moduleHeader}
@@ -120,8 +107,8 @@ export function PortDataView({ model, shell }: Props) {
           </div>
           <ListRefreshError error={customsRecordsLoadError} hasData={customsRecords.length > 0} onRetry={() => void loadCustomsRecords()} />
           <Table<CustomsDeclarationRecord>
-            ref={records}
-            className="port-list-start"
+            ref={recordsRef}
+            className="finance-list-start"
             scroll={{ x: 1100 }}
             locale={{
               emptyText: (
@@ -186,7 +173,7 @@ export function PortDataView({ model, shell }: Props) {
             pagination={{
               ...customsRecordsPagination,
               onChange: (nextPage, nextPageSize) => {
-                void turnPage(records.current, changeCustomsRecordsPage(nextPage, nextPageSize))
+                void turnRecordsPage(changeCustomsRecordsPage(nextPage, nextPageSize))
               },
             }}
             rowKey="id"
@@ -204,8 +191,8 @@ export function PortDataView({ model, shell }: Props) {
           </div>
           <ListRefreshError error={portImportBatchesLoadError} hasData={portImportBatches.length > 0} onRetry={() => void loadPortImportBatches()} />
           <Table<PortImportBatch>
-            ref={batches}
-            className="port-list-start"
+            ref={batchesRef}
+            className="finance-list-start"
             scroll={{ x: 720 }}
             locale={{
               emptyText: (
@@ -234,7 +221,7 @@ export function PortDataView({ model, shell }: Props) {
             pagination={{
               ...portImportBatchesPagination,
               onChange: (nextPage, nextPageSize) => {
-                void turnPage(batches.current, changePortImportBatchesPage(nextPage, nextPageSize))
+                void turnBatchesPage(changePortImportBatchesPage(nextPage, nextPageSize))
               },
             }}
             rowKey="id"

@@ -1,3 +1,4 @@
+import { useFinanceTablePage } from '../hooks/useFinanceTablePage'
 import { Alert, Button, Input, Modal, Table, Tag } from 'antd'
 import { ArrowLeft, Plus, Search, CheckCircle2, Save, ShieldCheck } from 'lucide-react'
 import { useCallback, useRef } from 'react'
@@ -37,6 +38,8 @@ type Props = {
 }
 
 export function ReceiptsView({ model, shell }: Props) {
+  const { ref: receiptsTableRef, turnPage: turnReceiptsTablePage } = useFinanceTablePage()
+  const { ref: receivablesTableRef, turnPage: turnReceivablesTablePage } = useFinanceTablePage()
   const {
     allocationForm,
     changeReceiptsPage,
@@ -213,6 +216,8 @@ export function ReceiptsView({ model, shell }: Props) {
 
             <ListRefreshError error={receiptsLoadError} hasData={receipts.length > 0} onRetry={() => void loadReceipts()} />
             <Table<BankReceipt>
+              ref={receiptsTableRef}
+              className="finance-list-start"
               scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
@@ -269,7 +274,7 @@ export function ReceiptsView({ model, shell }: Props) {
               pagination={{
                 ...receiptsPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changeReceiptsPage(nextPage, nextPageSize)
+                  void turnReceiptsTablePage(changeReceiptsPage(nextPage, nextPageSize))
                 },
               }}
               rowClassName={(record) => (record.id === selectedReceipt?.id ? 'selected-row' : '')}
@@ -735,6 +740,8 @@ export function ReceiptsView({ model, shell }: Props) {
             </div>
             <ListRefreshError error={receivablesLoadError} hasData={receivables.length > 0} onRetry={() => void loadReceivables()} />
             <Table<ReceivableItem>
+              ref={receivablesTableRef}
+              className="finance-list-start"
               scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
@@ -781,7 +788,7 @@ export function ReceiptsView({ model, shell }: Props) {
               pagination={{
                 ...receivablesPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changeReceivablesPage(nextPage, nextPageSize)
+                  void turnReceivablesTablePage(changeReceivablesPage(nextPage, nextPageSize))
                 },
               }}
               rowKey="contract_id"

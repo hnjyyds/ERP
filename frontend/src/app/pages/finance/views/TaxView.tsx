@@ -1,3 +1,4 @@
+import { useFinanceTablePage } from '../hooks/useFinanceTablePage'
 import { useState } from 'react'
 import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
 import { RequiredInput } from '@/shared/ui/RequiredInput'
@@ -36,6 +37,7 @@ type Props = {
 }
 
 export function TaxView({ model, shell }: Props) {
+  const { ref: documentsTableRef, turnPage: turnDocumentsTablePage } = useFinanceTablePage()
   const [amountChecked, setAmountChecked] = useState(false)
   const amount = model.verificationDocumentForm.refundable_amount.trim()
   const validAmount =
@@ -207,6 +209,8 @@ export function TaxView({ model, shell }: Props) {
             </div>
             <ListRefreshError error={verificationDocumentsLoadError} hasData={verificationDocuments.length > 0} onRetry={() => void loadVerificationDocuments()} />
             <Table<VerificationDocument>
+              ref={documentsTableRef}
+              className="finance-list-start"
               scroll={{ x: 760 }}
               locale={{
                 emptyText: (
@@ -273,7 +277,7 @@ export function TaxView({ model, shell }: Props) {
               pagination={{
                 ...verificationDocumentsPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changeVerificationDocumentsPage(nextPage, nextPageSize)
+                  void turnDocumentsTablePage(changeVerificationDocumentsPage(nextPage, nextPageSize))
                 },
               }}
               rowClassName={(record) =>

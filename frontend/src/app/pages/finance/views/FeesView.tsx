@@ -1,3 +1,4 @@
+import { useFinanceTablePage } from '../hooks/useFinanceTablePage'
 import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Alert, Button, Input, Modal, Table } from 'antd'
 import { ArrowLeft, Plus, Search, CheckCircle2, Save, ShieldCheck, Wallet } from 'lucide-react'
@@ -37,6 +38,8 @@ type Props = {
 }
 
 export function FeesView({ model, shell }: Props) {
+  const { ref: invoicesRef, turnPage: turnInvoicesPage } = useFinanceTablePage()
+  const { ref: payablesTableRef, turnPage: turnPayablesTablePage } = useFinanceTablePage()
   const {
     changeFeePayablesPage,
     changePartnerFeeInvoicesPage,
@@ -197,6 +200,8 @@ export function FeesView({ model, shell }: Props) {
             </div>
             <ListRefreshError error={partnerFeeInvoicesLoadError} hasData={partnerFeeInvoices.length > 0} onRetry={() => void loadPartnerFeeInvoices()} />
             <Table<PartnerFeeInvoice>
+              ref={invoicesRef}
+              className="finance-list-start"
               scroll={{ x: 1000 }}
               locale={{
                 emptyText: (
@@ -245,7 +250,7 @@ export function FeesView({ model, shell }: Props) {
               pagination={{
                 ...partnerFeeInvoicesPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changePartnerFeeInvoicesPage(nextPage, nextPageSize)
+                  void turnInvoicesPage(changePartnerFeeInvoicesPage(nextPage, nextPageSize))
                 },
               }}
               rowClassName={(record) =>
@@ -831,6 +836,8 @@ export function FeesView({ model, shell }: Props) {
             </div>
             <ListRefreshError error={feePayablesLoadError} hasData={feePayables.length > 0} onRetry={() => void loadFeePayables()} />
             <Table<FeePayableItem>
+              ref={payablesTableRef}
+              className="finance-list-start"
               scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
@@ -880,7 +887,7 @@ export function FeesView({ model, shell }: Props) {
               pagination={{
                 ...feePayablesPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changeFeePayablesPage(nextPage, nextPageSize)
+                  void turnPayablesTablePage(changeFeePayablesPage(nextPage, nextPageSize))
                 },
               }}
               rowKey="partner_fee_invoice_id"

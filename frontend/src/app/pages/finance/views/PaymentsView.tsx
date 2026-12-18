@@ -1,3 +1,4 @@
+import { useFinanceTablePage } from '../hooks/useFinanceTablePage'
 import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Alert, Button, Input, Modal, Table } from 'antd'
 import { ArrowLeft, Plus, Search, CheckCircle2, Save, ShieldCheck } from 'lucide-react'
@@ -33,6 +34,8 @@ type Props = {
 }
 
 export function PaymentsView({ model, shell }: Props) {
+  const { ref: invoicesRef, turnPage: turnInvoicesPage } = useFinanceTablePage()
+  const { ref: payablesTableRef, turnPage: turnPayablesTablePage } = useFinanceTablePage()
   const {
     changePayablesPage,
     changeSupplierInvoicesPage,
@@ -195,6 +198,8 @@ export function PaymentsView({ model, shell }: Props) {
               onRetry={() => void loadSupplierInvoices()}
             />
             <Table<SupplierInvoice>
+              ref={invoicesRef}
+              className="finance-list-start"
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -255,7 +260,7 @@ export function PaymentsView({ model, shell }: Props) {
               pagination={{
                 ...supplierInvoicesPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changeSupplierInvoicesPage(nextPage, nextPageSize)
+                  void turnInvoicesPage(changeSupplierInvoicesPage(nextPage, nextPageSize))
                 },
               }}
               rowClassName={(record) =>
@@ -781,6 +786,8 @@ export function PaymentsView({ model, shell }: Props) {
               onRetry={() => void loadPayables()}
             />
             <Table<PayableItem>
+              ref={payablesTableRef}
+              className="finance-list-start"
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -837,7 +844,7 @@ export function PaymentsView({ model, shell }: Props) {
               pagination={{
                 ...payablesPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changePayablesPage(nextPage, nextPageSize)
+                  void turnPayablesTablePage(changePayablesPage(nextPage, nextPageSize))
                 },
               }}
               rowKey="supplier_invoice_id"

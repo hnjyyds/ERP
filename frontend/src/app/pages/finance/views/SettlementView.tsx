@@ -1,3 +1,4 @@
+import { useFinanceTablePage } from '../hooks/useFinanceTablePage'
 import { restoreModalFocus } from '@/shared/ui/restoreModalFocus'
 import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
@@ -30,6 +31,8 @@ type Props = {
 }
 
 export function SettlementView({ model, shell }: Props) {
+  const { ref: settlementsTableRef, turnPage: turnSettlementsTablePage } = useFinanceTablePage()
+  const { ref: profitsTableRef, turnPage: turnProfitsTablePage } = useFinanceTablePage()
   const [shipmentError, setShipmentError] = useState(false)
   const createTrigger = useRef<HTMLButtonElement | null>(null)
   const shipmentCache = useRef(new Map<string, ShipmentPlan>())
@@ -189,6 +192,8 @@ export function SettlementView({ model, shell }: Props) {
             </div>
             <ListRefreshError error={financialSettlementsLoadError} hasData={financialSettlements.length > 0} onRetry={() => void loadFinancialSettlements()} />
             <Table<FinancialSettlement>
+              ref={settlementsTableRef}
+              className="finance-list-start"
               scroll={{ x: 1400 }}
               locale={{
                 emptyText: (
@@ -268,7 +273,7 @@ export function SettlementView({ model, shell }: Props) {
               pagination={{
                 ...financialSettlementsPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changeFinancialSettlementsPage(nextPage, nextPageSize)
+                  void turnSettlementsTablePage(changeFinancialSettlementsPage(nextPage, nextPageSize))
                 },
               }}
               rowClassName={(record) =>
@@ -657,6 +662,8 @@ export function SettlementView({ model, shell }: Props) {
                 columnWidth: 64,
                 expandedRowRender: (record) => (
                   <Table<ProfitCostItem>
+              ref={profitsTableRef}
+              className="finance-list-start"
                     scroll={{ x: 900 }}
                     columns={[
                       {
@@ -701,7 +708,7 @@ export function SettlementView({ model, shell }: Props) {
               pagination={{
                 ...profitCalculationsPagination,
                 onChange: (nextPage, nextPageSize) => {
-                  void changeProfitCalculationsPage(nextPage, nextPageSize)
+                  void turnProfitsTablePage(changeProfitCalculationsPage(nextPage, nextPageSize))
                 },
               }}
               rowKey="id"
