@@ -1,0 +1,851 @@
+[
+  {
+    "route": "/finance/receipts",
+    "id": "比对",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:20:31.872Z",
+    "current": {
+      "route": "/finance/receipts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n收款管理\n76\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "水单录入",
+          false
+        ],
+        [
+          "BR-MWYV53",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "水单号",
+            "状态",
+            "性质",
+            "收款日",
+            "付款人",
+            "客户",
+            "金额",
+            "未分摊"
+          ],
+          "rows": [
+            "BR-MWYV53 已分摊 普通收款 2026-11-12 QA261112 测试客户 QA261112 测试客户 USD 100.00 USD -20.00超额分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出口合同",
+            "客户",
+            "业务员",
+            "合同金额",
+            "已收款",
+            "应收余额",
+            "状态"
+          ],
+          "rows": [
+            "EC-F8D7RX QA261112 测试客户 系统管理员 USD 512.50 USD 120.00 USD 392.50 部分收款"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/check-finance-receipts-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/overview",
+    "id": "比对",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:20:32.569Z",
+    "current": {
+      "route": "/finance/overview",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n经营总览\n76\n出货单\n2\n应收金额\nUSD 215.25\n应付成本\nUSD 0.00\n预计利润\nUSD 220.25\n开票通知\n21\n样品费用\n0.00\n出运利润明细\n出货单\t客户\t状态\t出货日期\t计划出运\t应收\t应付\t利润\t利润率\n\n出货单\n\t\n客户\n\t\n状态\n\t\n出货日期\n\t\n计划出运\n\t\n应收\n\t\n应付\n\t\n利润\n\t\n利润率\n\nSP-66Y9HW\tQA261112 测试客户\t草稿\t2026-12-18\t2026-12-18\tUSD 10.25\tUSD 0.00\tUSD 10.25\t100.0%\nSP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%\n分币种汇总\n币种\t出货\t应收\t利润\t利润率\nUSD\t2\tUSD 215.25\tUSD 220.25\t102.3%\n开票和付款状态\n采购开票通知\n状态\t数量\t金额\n草稿\t20\tCNY 0.00\n已收票\t1\tCNY 0.01\n样品费用付款\n状态\t数量\t金额\n\n\n暂无数据\n\n合作伙伴费用入口\n合作伙伴\n21\n启用伙伴\n20\n待收税票金额\n0.00\n伙伴类型\t数量\n货代公司\t20",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单",
+            "客户",
+            "状态",
+            "出货日期",
+            "计划出运",
+            "应收",
+            "应付",
+            "利润",
+            "利润率"
+          ],
+          "rows": [
+            "SP-66Y9HW QA261112 测试客户 草稿 2026-12-18 2026-12-18 USD 10.25 USD 0.00 USD 10.25 100.0%",
+            "SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4%"
+          ],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "币种",
+            "出货",
+            "应收",
+            "利润",
+            "利润率"
+          ],
+          "rows": [
+            "USD 2 USD 215.25 USD 220.25 102.3%"
+          ],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "状态",
+            "数量",
+            "金额"
+          ],
+          "rows": [
+            "草稿 20 CNY 0.00",
+            "已收票 1 CNY 0.01"
+          ],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "状态",
+            "数量",
+            "金额"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "伙伴类型",
+            "数量"
+          ],
+          "rows": [
+            "货代公司 20"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/check-finance-overview-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "比对",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:20:33.271Z",
+    "current": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n76\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-PT3G9T SP-DAEPEG QA261112 测试客户 2026-11-12 USD 205.00 USD 0.00 USD 10.00 USD 5.00 USD 20.00 USD 2.00 USD 188.00 91.7% 已锁定"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-PT3G9T SP-DAEPEG QA261112 测试客户 USD 205.00 USD 27.00 USD 10.00 USD 188.00 91.7%"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/check-finance-settlement-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/reporting",
+    "id": "比对",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:20:34.064Z",
+    "current": {
+      "route": "/reporting",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n老板看板和经营分析\n76\n审批单据\n0\n待审批\n0\n已审批\n0\n单据类型\n0\n审批单据查询\n单据类型\n全部类型\n审批状态\n待审批\n申请人\n输入关键词搜索\n开始日期\n结束日期\n查询\n重 置\n单据编号\t类型\t状态\t客户/供应商\t申请人\t业务日期\t提交日期\t审批日期\t金额\t操作\n\n单据编号\n\t\n类型\n\t\n状态\n\t\n客户/供应商\n\t\n申请人\n\t\n业务日期\n\t\n提交日期\n\t\n审批日期\n\t\n金额\n\t\n操作\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n类型汇总\n单据类型\t待审批\t已审批\t合计\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n统计分析报表\n统计开始\n统计结束\n统计状态\n全部状态\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n业务员\n输入关键词搜索\n查询统计\n重置统计\n出口合同\n565.66\n采购合同\n253.17\n出货应收\n215.25\n出货利润\n220.25\n\n汇总涉及不同币种，未进行汇率折算；请按下方明细中的币种分别核对金额。\n\n客户\t出货单\t应收\t利润\t下钻\n\n客户\n\t\n出货单\n\t\n应收\n\t\n利润\n\t\n下钻\n\nQA261112 测试客户\t2\tUSD 215.25\tUSD 220.25\t\n查看出货明细\n业务员月度出货\n月份\t业务员\t出货单\t出货额\n\n月份\n\t\n业务员\n\t\n出货单\n\t\n出货额\n\n2026-11\t系统管理员\t1\tUSD 205.00\n2026-12\t系统管理员\t1\tUSD 10.25\n合同状态金额\n出口合同\n状态\t数量\t金额\n已审批\t1\tUSD 512.50\n草稿\t20\tUSD 53.16\n采购合同\n状态\t数量\t金额\n已审批\t1\tRMB 250.00\n草稿\t20\tRMB 3.17\n原始单据追溯\n出货单\t客户\t状态\t出货日\t应收\t利润\t下钻\n\n出货单\n\t\n客户\n\t\n状态\n\t\n出货日\n\t\n应收\n\t\n利润\n\t\n下钻\n\nSP-66Y9HW\tQA261112 测试客户\t草稿\t2026-12-18\tUSD 10.25\tUSD 10.25\t\n查看出货明细\n\nSP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\tUSD 205.00\tUSD 210.00\t\n查看出货明细\n出口合同\t客户\t业务员\t状态\t金额\t下钻\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n状态\n\t\n金额\n\t\n下钻\n\nEC-8R9MAX\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-A8TVHA\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-AHB3RQ\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-CHR2T8\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-E72Y2Y\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-ECXESV\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-EDWCTZ\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-FYHZRE\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-GSHXM2\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-JNKNP7\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-NEBMMZ\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-R985MP\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-S3E54J\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-VFQEFS\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-X2ZDUG\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-X7FJWW\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 0.01\t\n查看出口合同\n\nEC-9AVJXT\tUIQA517 分页测试客户 UIQA517-C-01\t系统管理员\t草稿\tUSD 1.00\t\n查看出口合同\n\nEC-MKA65Q\tUIQA517 分页测试客户 UIQA517-C-02\t系统管理员\t草稿\tUSD 1.00\t\n查看出口合同\n\nEC-PJ4ZHH\tUIQA517 分页测试客户 UIQA517-C-03\t系统管理员\t草稿\tUSD 1.00\t\n查看出口合同\n\nEC-5FW46R\tQA261112 测试客户\t-\t草稿\tUSD 50.00\t\n查看出口合同\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\t已审批\tUSD 512.50\t\n查看出口合同",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ],
+        [
+          "查询统计",
+          false
+        ],
+        [
+          "重置统计",
+          false
+        ],
+        [
+          "查看出货明细",
+          false
+        ],
+        [
+          "查看出货明细",
+          false
+        ],
+        [
+          "查看出货明细",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ],
+        [
+          "查看出口合同",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "单据编号",
+            "类型",
+            "状态",
+            "客户/供应商",
+            "申请人",
+            "业务日期",
+            "提交日期",
+            "审批日期",
+            "金额",
+            "操作"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "单据类型",
+            "待审批",
+            "已审批",
+            "合计"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "客户",
+            "出货单",
+            "应收",
+            "利润",
+            "下钻"
+          ],
+          "rows": [
+            "QA261112 测试客户 2 USD 215.25 USD 220.25 查看出货明细"
+          ],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "月份",
+            "业务员",
+            "出货单",
+            "出货额"
+          ],
+          "rows": [
+            "2026-11 系统管理员 1 USD 205.00",
+            "2026-12 系统管理员 1 USD 10.25"
+          ],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "状态",
+            "数量",
+            "金额"
+          ],
+          "rows": [
+            "已审批 1 USD 512.50",
+            "草稿 20 USD 53.16"
+          ],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "状态",
+            "数量",
+            "金额"
+          ],
+          "rows": [
+            "已审批 1 RMB 250.00",
+            "草稿 20 RMB 3.17"
+          ],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出货单",
+            "客户",
+            "状态",
+            "出货日",
+            "应收",
+            "利润",
+            "下钻"
+          ],
+          "rows": [
+            "SP-66Y9HW QA261112 测试客户 草稿 2026-12-18 USD 10.25 USD 10.25 查看出货明细",
+            "SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 USD 205.00 USD 210.00 查看出货明细"
+          ],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出口合同",
+            "客户",
+            "业务员",
+            "状态",
+            "金额",
+            "下钻"
+          ],
+          "rows": [
+            "EC-8R9MAX UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-A8TVHA UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-AHB3RQ UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-CHR2T8 UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-E72Y2Y UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-ECXESV UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-EDWCTZ UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-FYHZRE UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-GSHXM2 UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-JNKNP7 UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-NEBMMZ UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-R985MP UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-S3E54J UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-VFQEFS UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-X2ZDUG UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-X7FJWW UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 0.01 查看出口合同",
+            "EC-9AVJXT UIQA517 分页测试客户 UIQA517-C-01 系统管理员 草稿 USD 1.00 查看出口合同",
+            "EC-MKA65Q UIQA517 分页测试客户 UIQA517-C-02 系统管理员 草稿 USD 1.00 查看出口合同",
+            "EC-PJ4ZHH UIQA517 分页测试客户 UIQA517-C-03 系统管理员 草稿 USD 1.00 查看出口合同",
+            "EC-5FW46R QA261112 测试客户 - 草稿 USD 50.00 查看出口合同",
+            "EC-F8D7RX QA261112 测试客户 系统管理员 已审批 USD 512.50 查看出口合同"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/check-reporting-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "比对",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:20:34.738Z",
+    "current": {
+      "route": "/warehouse/outbound-plans",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n76\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-DAEPEG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-DAEPEG 已关闭 成品出库 SP-DAEPEG QA261112 测试客户 2026-11-12 20.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/check-warehouse-outbound-plans-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "比对",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:20:35.458Z",
+    "current": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-MVU9CU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-MVU9CU 已审批 正式入库 PC-HR36RU QA261112 测试供应商 2026-11-12 QA261112 测试仓库 / QA261112-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/check-warehouse-inbound-orders-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/",
+    "id": "比对",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:20:36.032Z",
+    "current": {
+      "route": "/",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n76\n待办\n16\n今日日程\n0\n未读消息\n76\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 4\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n已结束\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "待办 16",
+          false
+        ],
+        [
+          "今日日程 0",
+          false
+        ],
+        [
+          "未读消息 76",
+          false
+        ],
+        [
+          "公告 1",
+          false
+        ],
+        [
+          "管理快捷入口",
+          false
+        ],
+        [
+          "商品资料",
+          false
+        ],
+        [
+          "供应商资料",
+          false
+        ],
+        [
+          "客户资料",
+          false
+        ],
+        [
+          "出口合同",
+          false
+        ],
+        [
+          "新增待办",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "新增日程",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "12:00 2026-12-17 已结束 UIQA523-个人日程验收 UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          false
+        ],
+        [
+          "19:00 2026-12-15 已结束 UIQA517-SCHEDULE-1440 UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+          false
+        ],
+        [
+          "19:00 2026-12-15 已结束 UIQA517-SCHEDULE-1280 UIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "发布公告",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "shot": "screenshots/check-dashboard-1440.png",
+    "result": "已采证",
+    "done": true
+  }
+]

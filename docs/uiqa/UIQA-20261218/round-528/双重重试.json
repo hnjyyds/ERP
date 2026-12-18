@@ -1,0 +1,704 @@
+[
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "A05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:37:48.109Z",
+    "before": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-MVU9CU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-MVU9CU 已审批 正式入库 PC-HR36RU QA261112 测试供应商 2026-11-12 QA261112 测试仓库 / QA261112-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "failed": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n0\n草稿\n0\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n—\n待检库存（库存查询）\n—\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n库存快照加载失败\n重 试\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "failedShot": "screenshots/double-warehouse-inbound-orders-fail-1440.png",
+    "retry": 2,
+    "restored": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n0\n草稿\n0\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "restoredShot": "screenshots/double-warehouse-inbound-orders-recovered-1440.png",
+    "second": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-MVU9CU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-MVU9CU 已审批 正式入库 PC-HR36RU QA261112 测试供应商 2026-11-12 QA261112 测试仓库 / QA261112-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/second-retry-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "A05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:37:50.820Z",
+    "before": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-MVU9CU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-MVU9CU 已审批 正式入库 PC-HR36RU QA261112 测试供应商 2026-11-12 QA261112 测试仓库 / QA261112-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "failed": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n0\n草稿\n0\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n—\n待检库存（库存查询）\n—\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n库存快照加载失败\n重 试\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "failedShot": "screenshots/double-warehouse-inbound-orders-fail-1280.png",
+    "retry": 2,
+    "restored": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n0\n草稿\n0\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "restoredShot": "screenshots/double-warehouse-inbound-orders-recovered-1280.png",
+    "second": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-MVU9CU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-MVU9CU 已审批 正式入库 PC-HR36RU QA261112 测试供应商 2026-11-12 QA261112 测试仓库 / QA261112-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/second-retry-1280.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "A05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-18T03:37:53.502Z",
+    "before": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-MVU9CU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-MVU9CU 已审批 正式入库 PC-HR36RU QA261112 测试供应商 2026-11-12 QA261112 测试仓库 / QA261112-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "failed": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n0\n草稿\n0\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n—\n待检库存（库存查询）\n—\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n库存快照加载失败\n重 试\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "failedShot": "screenshots/double-warehouse-inbound-orders-fail-390.png",
+    "retry": 2,
+    "restored": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n0\n草稿\n0\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "restoredShot": "screenshots/double-warehouse-inbound-orders-recovered-390.png",
+    "second": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n76\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "76",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-MVU9CU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-MVU9CU 已审批 正式入库 PC-HR36RU QA261112 测试供应商 2026-11-12 QA261112 测试仓库 / QA261112-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/second-retry-390.png",
+    "result": "实测",
+    "done": true
+  }
+]
