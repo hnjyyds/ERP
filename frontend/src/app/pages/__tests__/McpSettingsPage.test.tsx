@@ -73,6 +73,28 @@ describe('McpSettingsPage', () => {
     expect(api.updateMcpSettings).not.toHaveBeenCalled()
   })
 
+  it('连接区各复制操作仅复制本行内容，无令牌时凭据复制保持禁用', async () => {
+    api.getMcpSettings.mockResolvedValueOnce({ ...disabledSettings, enabled: true })
+    render(<McpSettingsPage />)
+    await screen.findByText('连接与鉴权')
+
+    const values = [
+      ['MCP 服务地址', 'http://localhost:3000/mcp'],
+      ['传输协议', 'Streamable HTTP'],
+      ['服务名称', disabledSettings.server_name],
+      ['鉴权请求头', disabledSettings.token_parameter],
+    ]
+    for (const [label, expected] of values) {
+      const button = screen.getByRole('button', { name: '复制' + label })
+      expect(button).toBeEnabled()
+      fireEvent.click(button)
+      await waitFor(() => expect(navigator.clipboard.writeText).toHaveBeenLastCalledWith(expected))
+    }
+    expect(navigator.clipboard.writeText).toHaveBeenCalledTimes(4)
+    expect(screen.getByRole('button', { name: '复制MCP 连接令牌' })).toBeDisabled()
+    expect(api.createMcpCredential).not.toHaveBeenCalled()
+  })
+
   it('generates a dedicated MCP credential before copying connection information', async () => {
     render(<McpSettingsPage />)
     await waitFor(() => expect(api.getMcpSettings).toHaveBeenCalledTimes(1))

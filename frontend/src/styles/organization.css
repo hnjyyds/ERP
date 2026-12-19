@@ -476,9 +476,27 @@
     padding: 12px 0 0;
   }
 
+  .mcp-information-panel .mcp-panel-heading {
+    flex-wrap: wrap;
+  }
+
+  .mcp-information-panel .mcp-panel-heading > div:first-child {
+    flex: 1 1 180px;
+  }
+
+  .mcp-heading-actions {
+    flex-wrap: wrap;
+  }
+
   .mcp-connection-row {
-    grid-template-columns: 1fr 30px;
+    grid-template-columns: minmax(0, 1fr) var(--ui-touch-height);
     padding: 7px 0;
+    padding-inline-end: 10px;
+  }
+
+  .mcp-connection-row > .ant-btn {
+    min-width: var(--ui-touch-height);
+    min-height: var(--ui-touch-height);
   }
 
   .mcp-connection-row > span {
