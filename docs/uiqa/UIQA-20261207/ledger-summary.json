@@ -1,26 +1,26 @@
 {
   "date": "2026-12-19",
-  "status": "in_progress",
+  "status": "completed",
   "batches": 3,
   "sidebar_entries": 37,
   "pages_with_evidence": 42,
-  "pages_accepted": 41,
+  "pages_accepted": 42,
   "check_count": 2016,
   "results": {
-    "通过": 1512,
+    "通过": 1516,
     "不适用": 500,
-    "未测": 4,
-    "失败": 0
+    "失败": 0,
+    "未测": 0
   },
   "business_writes": 2,
-  "browser_blocker": "MCP 开关待授权，保持关闭。",
+  "browser_blocker": null,
   "note": "42模板：37叶级菜单、财务摘要父入口及4工作台子页；仍为3批。规范整项与局部场景分别记账。",
   "space": 5,
   "business_write_note": "累计误新增1条快捷入口，经用户明确授权删除1条；2026-12-09刷新确认该配置净变化0。保留事故记录，不能称无写入。",
   "login_verified_at": "2026-12-18",
-  "observed_bundle_after_login": "index-B09NfaqT.js",
-  "latest_report": "../UIQA-20261219/round-534/复验/复验报告.md",
-  "active_batch": "B01 至 B03 · UIQA534",
+  "observed_bundle_after_login": "index-BDMPv3sw.js",
+  "latest_report": "../UIQA-20261219/round-535/复验/复验报告.md",
+  "active_batch": "B03 · UIQA535",
   "page_templates": 42,
   "additional_entries": [
     {
@@ -66,53 +66,61 @@
     "business_submissions": 0
   },
   "ownership": "user",
-  "latest_standard_targets": 7,
-  "latest_standard_concluded": 3,
-  "latest_standard_unmeasured": 4,
-  "latest_standard_ledger": "../UIQA-20261219/round-534/逐项执行台账.md",
+  "latest_standard_targets": 4,
+  "latest_standard_concluded": 4,
+  "latest_standard_unmeasured": 0,
+  "latest_standard_ledger": "../UIQA-20261219/round-535/逐项执行台账.md",
   "latest_standard_results": {
-    "通过": 3,
+    "通过": 4,
     "失败": 0,
-    "未测": 4,
+    "未测": 0,
     "不适用": 0
   },
   "latest_standard_additional_failures": 0,
   "latest_defect_retest": {
     "ids": [
-      "Q1207-138"
+      "Q1207-139"
     ],
     "failure_points": 1,
-    "build": "index-B09NfaqT.js",
+    "build": "index-BDMPv3sw.js",
     "origin": "http://127.0.0.1:18530",
     "result": "通过",
-    "report": "../UIQA-20261219/round-534/复验/复验报告.md",
-    "business_writes": 0
+    "report": "../UIQA-20261219/round-535/复验/复验报告.md",
+    "business_writes": {
+      "mcp_on": 5,
+      "mcp_off": 5,
+      "mcp_final": false,
+      "credentials_issued": 0
+    }
   },
   "latest_first_time_results": {
-    "通过": 3,
+    "通过": 4,
     "失败": 0,
-    "未测": 4,
+    "未测": 0,
     "不适用": 0
   },
-  "latest_first_time_concluded": 3,
-  "latest_business_changes": "../UIQA-20261219/round-534/业务变更.md",
-  "latest_primary_targets": 7,
+  "latest_first_time_concluded": 4,
+  "latest_business_changes": "../UIQA-20261219/round-535/业务变更.md",
+  "latest_primary_targets": 4,
   "latest_supplemental_regressions": 1,
   "latest_reopened": 1,
   "latest_business_writes": {
     "origin": "http://127.0.0.1:18530",
-    "invoice_notice_drafts": 1
+    "mcp_on": 4,
+    "mcp_off": 4,
+    "mcp_final": false,
+    "credentials_issued": 0
   },
   "latest_standard_after_retest": {
-    "通过": 3,
+    "通过": 4,
     "失败": 0,
-    "未测": 4,
+    "未测": 0,
     "不适用": 0
   },
   "initial_standard_results": {
-    "通过": 3,
+    "通过": 4,
     "失败": 0,
-    "未测": 4,
+    "未测": 0,
     "不适用": 0
   }
 }

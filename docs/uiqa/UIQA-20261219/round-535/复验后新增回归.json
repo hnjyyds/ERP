@@ -1,0 +1,42 @@
+[
+  {
+    "route": "/system/mcp",
+    "batch": "B03",
+    "page": "MCP 接入",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "通过",
+    "defect_id": "Q1207-139",
+    "scope": "390×844，两个标签页复核",
+    "observed": "临时开启后进入连接与鉴权。分别悬停服务地址、传输协议、服务名称、鉴权请求头的复制图标，沿中心向四边测量实际命中范围。",
+    "reason": "手机连接区四个可用复制按钮的点击范围均至少 44×44 px，中心和四边命中，与文本相隔 10 px。窄屏标题正常换行，无横向溢出。",
+    "evidence": [
+      "screenshots/area-0-390.png",
+      "screenshots/area-check-0-390.png",
+      "screenshots/area-1-390.png",
+      "screenshots/area-check-1-390.png",
+      "复验/screenshots/header-a-390.png",
+      "复验/screenshots/controls-a-390.png",
+      "复验/screenshots/header-b-390.png",
+      "复验/screenshots/controls-b-390.png",
+      "复验/screenshots/header-a-1440.png",
+      "复验/screenshots/controls-a-1440.png",
+      "复验/screenshots/header-a-1280.png",
+      "复验/screenshots/controls-a-1280.png",
+      "复验/screenshots/header-a-720.png",
+      "复验/screenshots/controls-a-720.png",
+      "复验/screenshots/header-a-360.png",
+      "复验/screenshots/controls-a-360.png",
+      "复验/screenshots/header-a-320.png",
+      "复验/screenshots/controls-a-320.png"
+    ],
+    "records": [
+      "触控复核"
+    ],
+    "build": "index-B09NfaqT.js",
+    "initial_reason": "4 个可用复制按钮均只有 24 px 宽，高 44 至 45 px，中心可命中。开关命中 46×47 px，满足要求。未点击复制。",
+    "initial_result": "失败",
+    "retest_bundle": "index-BDMPv3sw.js"
+  }
+]

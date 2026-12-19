@@ -1,0 +1,111 @@
+[
+  {
+    "id": "D08",
+    "route": "/system/mcp",
+    "defect_id": null,
+    "result": "通过",
+    "reason": "启用和关闭都有成功提示，两页刷新后均一致，离页返回仍显示已启用。最后两页均恢复关闭。",
+    "evidence": [
+      "screenshots/enabled-1440.png",
+      "screenshots/read-back-1440.png",
+      "screenshots/disabled-1440.png",
+      "screenshots/final-b-1440.png",
+      "screenshots/enabled-1280.png",
+      "screenshots/read-back-1280.png",
+      "screenshots/disabled-1280.png",
+      "screenshots/final-b-1280.png",
+      "screenshots/enabled-390.png",
+      "screenshots/read-back-390.png",
+      "screenshots/disabled-390.png",
+      "screenshots/final-b-390.png"
+    ],
+    "bundle": "index-BDMPv3sw.js"
+  },
+  {
+    "id": "D09",
+    "route": "/system/mcp",
+    "defect_id": null,
+    "result": "通过",
+    "reason": "失败后提示网络连接异常，未误报成功。原状态仍为关闭，按钮可重试。两种方向的保存过程中均有加载指示、开关禁用，成功后才切换。",
+    "evidence": [
+      "screenshots/before-1440.png",
+      "screenshots/offline-1440.png",
+      "screenshots/other-off-1440.png",
+      "screenshots/before-1280.png",
+      "screenshots/offline-1280.png",
+      "screenshots/other-off-1280.png",
+      "screenshots/before-390.png",
+      "screenshots/offline-390.png",
+      "screenshots/other-off-390.png",
+      "screenshots/pending-on-1440.png",
+      "screenshots/pending-off-1440.png",
+      "screenshots/pending-on-1280.png",
+      "screenshots/pending-off-1280.png",
+      "screenshots/pending-on-390.png",
+      "screenshots/pending-off-390.png"
+    ],
+    "bundle": "index-BDMPv3sw.js"
+  },
+  {
+    "id": "D10",
+    "route": "/system/mcp",
+    "defect_id": null,
+    "result": "通过",
+    "reason": "共 6 次关闭，均退回原按钮，无残留遮罩或滚动锁。确认框无单独的关闭图标。未确认生成。",
+    "evidence": [
+      "screenshots/confirm-1440.png",
+      "screenshots/canceled-1440.png",
+      "screenshots/escape-1440.png",
+      "screenshots/escaped-1440.png",
+      "screenshots/confirm-1280.png",
+      "screenshots/canceled-1280.png",
+      "screenshots/escape-1280.png",
+      "screenshots/escaped-1280.png",
+      "screenshots/confirm-390.png",
+      "screenshots/canceled-390.png",
+      "screenshots/escape-390.png",
+      "screenshots/escaped-390.png"
+    ],
+    "bundle": "index-BDMPv3sw.js"
+  },
+  {
+    "id": "F05",
+    "route": "/system/mcp",
+    "defect_id": null,
+    "result": "通过",
+    "reason": "可查看连接说明、客户端配置和商品、客户、出口订单共 15 个工具的说明。未生成令牌时复制令牌、全部信息和配置均禁用。取消后开关仍开启，最后主动关闭。",
+    "evidence": [
+      "screenshots/tools-1440.png",
+      "screenshots/final-1440.png",
+      "screenshots/tools-1280.png",
+      "screenshots/final-1280.png",
+      "screenshots/tools-390.png",
+      "screenshots/final-390.png"
+    ],
+    "bundle": "index-BDMPv3sw.js"
+  },
+  {
+    "id": "G02",
+    "route": "/system/mcp",
+    "defect_id": "Q1207-139",
+    "result": "通过",
+    "reason": "手机连接区四个可用复制按钮的点击范围均至少 44×44 px，中心和四边命中，与文本相隔 10 px。窄屏标题正常换行，无横向溢出。",
+    "evidence": [
+      "screenshots/header-a-390.png",
+      "screenshots/controls-a-390.png",
+      "screenshots/header-b-390.png",
+      "screenshots/controls-b-390.png",
+      "screenshots/header-a-1440.png",
+      "screenshots/controls-a-1440.png",
+      "screenshots/header-a-1280.png",
+      "screenshots/controls-a-1280.png",
+      "screenshots/header-a-720.png",
+      "screenshots/controls-a-720.png",
+      "screenshots/header-a-360.png",
+      "screenshots/controls-a-360.png",
+      "screenshots/header-a-320.png",
+      "screenshots/controls-a-320.png"
+    ],
+    "bundle": "index-BDMPv3sw.js"
+  }
+]

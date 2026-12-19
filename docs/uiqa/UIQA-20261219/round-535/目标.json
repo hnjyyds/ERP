@@ -1,0 +1,102 @@
+[
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D08",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "previous_reason": "服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。",
+    "result": "未测",
+    "observed": "确认两个环境全局开关均为关闭，18530 三档只读检查聚焦与退出。",
+    "reason": "没有开关变更授权。关闭页无凭据确认框，未启用、未签发令牌。当前无法核实保存后的持久性。",
+    "scope": "三档只读前置",
+    "records": [
+      "开关基线",
+      "服务检查"
+    ],
+    "evidence": [
+      "screenshots/mcp-initial-1440.png",
+      "screenshots/mcp-pre-1440.png",
+      "screenshots/mcp-pre-1280.png",
+      "screenshots/mcp-pre-390.png",
+      "screenshots/mcp-history.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D09",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "previous_reason": "服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。",
+    "result": "未测",
+    "observed": "确认两个环境全局开关均为关闭，18530 三档只读检查聚焦与退出。",
+    "reason": "没有开关变更授权。关闭页无凭据确认框，未启用、未签发令牌。当前无法核实开关保存中、断网与重试。",
+    "scope": "三档只读前置",
+    "records": [
+      "开关基线",
+      "服务检查"
+    ],
+    "evidence": [
+      "screenshots/mcp-initial-1440.png",
+      "screenshots/mcp-pre-1440.png",
+      "screenshots/mcp-pre-1280.png",
+      "screenshots/mcp-pre-390.png",
+      "screenshots/mcp-history.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "previous_reason": "服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。",
+    "result": "未测",
+    "observed": "确认两个环境全局开关均为关闭，18530 三档只读检查聚焦与退出。",
+    "reason": "没有开关变更授权。关闭页无凭据确认框，未启用、未签发令牌。当前无法核实取消确认和焦点返回。",
+    "scope": "三档只读前置",
+    "records": [
+      "开关基线",
+      "服务检查"
+    ],
+    "evidence": [
+      "screenshots/mcp-initial-1440.png",
+      "screenshots/mcp-pre-1440.png",
+      "screenshots/mcp-pre-1280.png",
+      "screenshots/mcp-pre-390.png",
+      "screenshots/mcp-history.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "F05",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "previous_reason": "服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。",
+    "result": "未测",
+    "observed": "确认两个环境全局开关均为关闭，18530 三档只读检查聚焦与退出。",
+    "reason": "没有开关变更授权。关闭页无凭据确认框，未启用、未签发令牌。当前无法核实服务启用和恢复关闭的业务流程。",
+    "scope": "三档只读前置",
+    "records": [
+      "开关基线",
+      "服务检查"
+    ],
+    "evidence": [
+      "screenshots/mcp-initial-1440.png",
+      "screenshots/mcp-pre-1440.png",
+      "screenshots/mcp-pre-1280.png",
+      "screenshots/mcp-pre-390.png",
+      "screenshots/mcp-history.png"
+    ]
+  }
+]

@@ -1,0 +1,1070 @@
+{
+  "d": [
+    390,
+    844
+  ],
+  "build": "index-B09NfaqT.js",
+  "route": "/system/mcp",
+  "rounds": [
+    {
+      "screen": {
+        "url": "http://127.0.0.1:18530/system/mcp",
+        "time": "2026-12-19T06:49:57.543Z",
+        "view": [
+          390,
+          844
+        ],
+        "width": 390,
+        "y": 0,
+        "scroll": "",
+        "checked": "true",
+        "disabled": false,
+        "loading": false,
+        "status": "MCP 服务已启用\n运行中\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP",
+        "focus": {
+          "name": "新裴贸易业务管理系统导航业务模块MCP与AI数据接入70MCP服务已启用运行中允许受信任的AI客户端通过标准MCP协议查询和维护ERP数据。关闭后不会影响现有业务页面和API。是否启用MCP请先生成MCP专用连接令牌，再复制AI客户端配置。连接与鉴权AI客户端建立连接所需的全部参数生成令牌复制全部MCP服务地址http://127.0.0.1:18530/mcp传输协议StreamableHTTP服务名称XinpeiTradeERP鉴权请求头AuthorizationMCP连接令牌尚未在当前页面生成鉴权规则AI客户端通过Authorization请求头发送BearerMCP_ACCESS_TOKEN。该令牌只能访问MCP已开放的工具，不能用于普通ERPAPI。AI客户端配置可直接复制给支持StreamableHTTP的客户端复制配置{\"name\":\"XinpeiTradeERP\",\"transport\":\"streamable-http\",\"url\":\"http://127.0.0.1:18530/mcp\",\"headers\":{\"Authorization\":\"Bearer<MCP_ACCESS_TOKEN>\"}}AI可用能力当前共开放15个工具，沿用ERP账号权限和数据范围权限隔离商品5个工具list_productsget_productcreate_productupdate_productdelete_product客户5个工具list_customersget_customercreate_customerupdate_customerdelete_customer出口订单5个工具list_export_ordersget_export_ordercreate_export_orderupdate_export_orderdelete_export_order",
+          "box": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "hit": true
+        },
+        "hints": [],
+        "mask": 0,
+        "buttons": [
+          {
+            "name": "通知",
+            "disabled": false,
+            "box": [
+              288,
+              78.6953125,
+              44,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "系统设置",
+            "disabled": false,
+            "box": [
+              332,
+              78.6953125,
+              44,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "是否启用 MCP",
+            "disabled": false,
+            "box": [
+              307,
+              262.9296875,
+              46,
+              22
+            ],
+            "hit": true
+          },
+          {
+            "name": "生成连接令牌",
+            "disabled": false,
+            "box": [
+              149.90625,
+              426.984375,
+              87.046875,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制全部连接信息",
+            "disabled": true,
+            "box": [
+              244.953125,
+              426.984375,
+              110.046875,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制MCP 服务地址",
+            "disabled": false,
+            "box": [
+              325,
+              526.7578125,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制传输协议",
+            "disabled": false,
+            "box": [
+              325,
+              606.96875,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制服务名称",
+            "disabled": false,
+            "box": [
+              325,
+              687.1796875,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制鉴权请求头",
+            "disabled": false,
+            "box": [
+              325,
+              767.390625,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制MCP 连接令牌",
+            "disabled": true,
+            "box": [
+              325,
+              847.6015625,
+              24,
+              44
+            ],
+            "hit": false
+          },
+          {
+            "name": "复制配置",
+            "disabled": true,
+            "box": [
+              244.953125,
+              1036.4453125,
+              110.046875,
+              44
+            ],
+            "hit": false
+          }
+        ],
+        "panels": [
+          "连接与鉴权",
+          "AI 客户端配置",
+          "AI 可用能力"
+        ],
+        "tools": "AI 可用能力\n\n当前共开放 15 个工具，沿用 ERP 账号权限和数据范围\n\n权限隔离\n商品\n5 个工具\nlist_products\nget_product\ncreate_product\nupdate_product\ndelete_product\n客户\n5 个工具\nlist_customers\nget_customer\ncreate_customer\nupdate_customer\ndelete_customer\n出口订单\n5 个工具\nlist_export_orders\nget_export_order\ncreate_export_order\nupdate_export_order\ndelete_export_order",
+        "dialog": null,
+        "shot": "screenshots/area-0-390.png"
+      },
+      "areas": [
+        {
+          "name": "复制MCP 服务地址",
+          "center": [
+            337,
+            548
+          ],
+          "box": [
+            24,
+            44
+          ],
+          "hit": true,
+          "range": [
+            24,
+            45
+          ]
+        },
+        {
+          "name": "复制传输协议",
+          "center": [
+            337,
+            628
+          ],
+          "box": [
+            24,
+            44
+          ],
+          "hit": true,
+          "range": [
+            24,
+            45
+          ]
+        },
+        {
+          "name": "复制服务名称",
+          "center": [
+            337,
+            709
+          ],
+          "box": [
+            24,
+            44
+          ],
+          "hit": true,
+          "range": [
+            24,
+            44
+          ]
+        },
+        {
+          "name": "复制鉴权请求头",
+          "center": [
+            337,
+            789
+          ],
+          "box": [
+            24,
+            44
+          ],
+          "hit": true,
+          "range": [
+            24,
+            44
+          ]
+        }
+      ],
+      "after": {
+        "url": "http://127.0.0.1:18530/system/mcp",
+        "time": "2026-12-19T06:49:59.269Z",
+        "view": [
+          390,
+          844
+        ],
+        "width": 390,
+        "y": 0,
+        "scroll": "",
+        "checked": "true",
+        "disabled": false,
+        "loading": false,
+        "status": "MCP 服务已启用\n运行中\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP",
+        "focus": {
+          "name": "新裴贸易业务管理系统导航业务模块MCP与AI数据接入70MCP服务已启用运行中允许受信任的AI客户端通过标准MCP协议查询和维护ERP数据。关闭后不会影响现有业务页面和API。是否启用MCP请先生成MCP专用连接令牌，再复制AI客户端配置。连接与鉴权AI客户端建立连接所需的全部参数生成令牌复制全部MCP服务地址http://127.0.0.1:18530/mcp传输协议StreamableHTTP服务名称XinpeiTradeERP鉴权请求头AuthorizationMCP连接令牌尚未在当前页面生成鉴权规则AI客户端通过Authorization请求头发送BearerMCP_ACCESS_TOKEN。该令牌只能访问MCP已开放的工具，不能用于普通ERPAPI。AI客户端配置可直接复制给支持StreamableHTTP的客户端复制配置{\"name\":\"XinpeiTradeERP\",\"transport\":\"streamable-http\",\"url\":\"http://127.0.0.1:18530/mcp\",\"headers\":{\"Authorization\":\"Bearer<MCP_ACCESS_TOKEN>\"}}AI可用能力当前共开放15个工具，沿用ERP账号权限和数据范围权限隔离商品5个工具list_productsget_productcreate_productupdate_productdelete_product客户5个工具list_customersget_customercreate_customerupdate_customerdelete_customer出口订单5个工具list_export_ordersget_export_ordercreate_export_orderupdate_export_orderdelete_export_order复制鉴权请求头",
+          "box": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "hit": true
+        },
+        "hints": [],
+        "mask": 0,
+        "buttons": [
+          {
+            "name": "通知",
+            "disabled": false,
+            "box": [
+              288,
+              78.6953125,
+              44,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "系统设置",
+            "disabled": false,
+            "box": [
+              332,
+              78.6953125,
+              44,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "是否启用 MCP",
+            "disabled": false,
+            "box": [
+              307,
+              262.9296875,
+              46,
+              22
+            ],
+            "hit": true
+          },
+          {
+            "name": "生成连接令牌",
+            "disabled": false,
+            "box": [
+              149.90625,
+              426.984375,
+              87.046875,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制全部连接信息",
+            "disabled": true,
+            "box": [
+              244.953125,
+              426.984375,
+              110.046875,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制MCP 服务地址",
+            "disabled": false,
+            "box": [
+              325,
+              526.7578125,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制传输协议",
+            "disabled": false,
+            "box": [
+              325,
+              606.96875,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制服务名称",
+            "disabled": false,
+            "box": [
+              325,
+              687.1796875,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制鉴权请求头",
+            "disabled": false,
+            "box": [
+              325,
+              767.390625,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制MCP 连接令牌",
+            "disabled": true,
+            "box": [
+              325,
+              847.6015625,
+              24,
+              44
+            ],
+            "hit": false
+          },
+          {
+            "name": "复制配置",
+            "disabled": true,
+            "box": [
+              244.953125,
+              1036.4453125,
+              110.046875,
+              44
+            ],
+            "hit": false
+          }
+        ],
+        "panels": [
+          "连接与鉴权",
+          "AI 客户端配置",
+          "AI 可用能力"
+        ],
+        "tools": "AI 可用能力\n\n当前共开放 15 个工具，沿用 ERP 账号权限和数据范围\n\n权限隔离\n商品\n5 个工具\nlist_products\nget_product\ncreate_product\nupdate_product\ndelete_product\n客户\n5 个工具\nlist_customers\nget_customer\ncreate_customer\nupdate_customer\ndelete_customer\n出口订单\n5 个工具\nlist_export_orders\nget_export_order\ncreate_export_order\nupdate_export_order\ndelete_export_order",
+        "dialog": null,
+        "shot": "screenshots/area-check-0-390.png"
+      }
+    },
+    {
+      "screen": {
+        "url": "http://127.0.0.1:18530/system/mcp",
+        "time": "2026-12-19T06:49:59.978Z",
+        "view": [
+          390,
+          844
+        ],
+        "width": 390,
+        "y": 0,
+        "scroll": "",
+        "checked": "true",
+        "disabled": false,
+        "loading": false,
+        "status": "MCP 服务已启用\n运行中\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP",
+        "focus": {
+          "name": "新裴贸易业务管理系统导航业务模块MCP与AI数据接入70MCP服务已启用运行中允许受信任的AI客户端通过标准MCP协议查询和维护ERP数据。关闭后不会影响现有业务页面和API。是否启用MCP请先生成MCP专用连接令牌，再复制AI客户端配置。连接与鉴权AI客户端建立连接所需的全部参数生成令牌复制全部MCP服务地址http://127.0.0.1:18530/mcp传输协议StreamableHTTP服务名称XinpeiTradeERP鉴权请求头AuthorizationMCP连接令牌尚未在当前页面生成鉴权规则AI客户端通过Authorization请求头发送BearerMCP_ACCESS_TOKEN。该令牌只能访问MCP已开放的工具，不能用于普通ERPAPI。AI客户端配置可直接复制给支持StreamableHTTP的客户端复制配置{\"name\":\"XinpeiTradeERP\",\"transport\":\"streamable-http\",\"url\":\"http://127.0.0.1:18530/mcp\",\"headers\":{\"Authorization\":\"Bearer<MCP_ACCESS_TOKEN>\"}}AI可用能力当前共开放15个工具，沿用ERP账号权限和数据范围权限隔离商品5个工具list_productsget_productcreate_productupdate_productdelete_product客户5个工具list_customersget_customercreate_customerupdate_customerdelete_customer出口订单5个工具list_export_ordersget_export_ordercreate_export_orderupdate_export_orderdelete_export_order",
+          "box": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "hit": true
+        },
+        "hints": [],
+        "mask": 0,
+        "buttons": [
+          {
+            "name": "通知",
+            "disabled": false,
+            "box": [
+              288,
+              78.6953125,
+              44,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "系统设置",
+            "disabled": false,
+            "box": [
+              332,
+              78.6953125,
+              44,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "是否启用 MCP",
+            "disabled": false,
+            "box": [
+              307,
+              262.9296875,
+              46,
+              22
+            ],
+            "hit": true
+          },
+          {
+            "name": "生成连接令牌",
+            "disabled": false,
+            "box": [
+              149.90625,
+              426.984375,
+              87.046875,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制全部连接信息",
+            "disabled": true,
+            "box": [
+              244.953125,
+              426.984375,
+              110.046875,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制MCP 服务地址",
+            "disabled": false,
+            "box": [
+              325,
+              526.7578125,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制传输协议",
+            "disabled": false,
+            "box": [
+              325,
+              606.96875,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制服务名称",
+            "disabled": false,
+            "box": [
+              325,
+              687.1796875,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制鉴权请求头",
+            "disabled": false,
+            "box": [
+              325,
+              767.390625,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制MCP 连接令牌",
+            "disabled": true,
+            "box": [
+              325,
+              847.6015625,
+              24,
+              44
+            ],
+            "hit": false
+          },
+          {
+            "name": "复制配置",
+            "disabled": true,
+            "box": [
+              244.953125,
+              1036.4453125,
+              110.046875,
+              44
+            ],
+            "hit": false
+          }
+        ],
+        "panels": [
+          "连接与鉴权",
+          "AI 客户端配置",
+          "AI 可用能力"
+        ],
+        "tools": "AI 可用能力\n\n当前共开放 15 个工具，沿用 ERP 账号权限和数据范围\n\n权限隔离\n商品\n5 个工具\nlist_products\nget_product\ncreate_product\nupdate_product\ndelete_product\n客户\n5 个工具\nlist_customers\nget_customer\ncreate_customer\nupdate_customer\ndelete_customer\n出口订单\n5 个工具\nlist_export_orders\nget_export_order\ncreate_export_order\nupdate_export_order\ndelete_export_order",
+        "dialog": null,
+        "shot": "screenshots/area-1-390.png"
+      },
+      "areas": [
+        {
+          "name": "复制MCP 服务地址",
+          "center": [
+            337,
+            548
+          ],
+          "box": [
+            24,
+            44
+          ],
+          "hit": true,
+          "range": [
+            24,
+            45
+          ]
+        },
+        {
+          "name": "复制传输协议",
+          "center": [
+            337,
+            628
+          ],
+          "box": [
+            24,
+            44
+          ],
+          "hit": true,
+          "range": [
+            24,
+            45
+          ]
+        },
+        {
+          "name": "复制服务名称",
+          "center": [
+            337,
+            709
+          ],
+          "box": [
+            24,
+            44
+          ],
+          "hit": true,
+          "range": [
+            24,
+            44
+          ]
+        },
+        {
+          "name": "复制鉴权请求头",
+          "center": [
+            337,
+            789
+          ],
+          "box": [
+            24,
+            44
+          ],
+          "hit": true,
+          "range": [
+            24,
+            44
+          ]
+        }
+      ],
+      "after": {
+        "url": "http://127.0.0.1:18530/system/mcp",
+        "time": "2026-12-19T06:50:01.865Z",
+        "view": [
+          390,
+          844
+        ],
+        "width": 390,
+        "y": 0,
+        "scroll": "",
+        "checked": "true",
+        "disabled": false,
+        "loading": false,
+        "status": "MCP 服务已启用\n运行中\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP",
+        "focus": {
+          "name": "新裴贸易业务管理系统导航业务模块MCP与AI数据接入70MCP服务已启用运行中允许受信任的AI客户端通过标准MCP协议查询和维护ERP数据。关闭后不会影响现有业务页面和API。是否启用MCP请先生成MCP专用连接令牌，再复制AI客户端配置。连接与鉴权AI客户端建立连接所需的全部参数生成令牌复制全部MCP服务地址http://127.0.0.1:18530/mcp传输协议StreamableHTTP服务名称XinpeiTradeERP鉴权请求头AuthorizationMCP连接令牌尚未在当前页面生成鉴权规则AI客户端通过Authorization请求头发送BearerMCP_ACCESS_TOKEN。该令牌只能访问MCP已开放的工具，不能用于普通ERPAPI。AI客户端配置可直接复制给支持StreamableHTTP的客户端复制配置{\"name\":\"XinpeiTradeERP\",\"transport\":\"streamable-http\",\"url\":\"http://127.0.0.1:18530/mcp\",\"headers\":{\"Authorization\":\"Bearer<MCP_ACCESS_TOKEN>\"}}AI可用能力当前共开放15个工具，沿用ERP账号权限和数据范围权限隔离商品5个工具list_productsget_productcreate_productupdate_productdelete_product客户5个工具list_customersget_customercreate_customerupdate_customerdelete_customer出口订单5个工具list_export_ordersget_export_ordercreate_export_orderupdate_export_orderdelete_export_order复制鉴权请求头",
+          "box": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "hit": true
+        },
+        "hints": [],
+        "mask": 0,
+        "buttons": [
+          {
+            "name": "通知",
+            "disabled": false,
+            "box": [
+              288,
+              78.6953125,
+              44,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "系统设置",
+            "disabled": false,
+            "box": [
+              332,
+              78.6953125,
+              44,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "是否启用 MCP",
+            "disabled": false,
+            "box": [
+              307,
+              262.9296875,
+              46,
+              22
+            ],
+            "hit": true
+          },
+          {
+            "name": "生成连接令牌",
+            "disabled": false,
+            "box": [
+              149.90625,
+              426.984375,
+              87.046875,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制全部连接信息",
+            "disabled": true,
+            "box": [
+              244.953125,
+              426.984375,
+              110.046875,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制MCP 服务地址",
+            "disabled": false,
+            "box": [
+              325,
+              526.7578125,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制传输协议",
+            "disabled": false,
+            "box": [
+              325,
+              606.96875,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制服务名称",
+            "disabled": false,
+            "box": [
+              325,
+              687.1796875,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制鉴权请求头",
+            "disabled": false,
+            "box": [
+              325,
+              767.390625,
+              24,
+              44
+            ],
+            "hit": true
+          },
+          {
+            "name": "复制MCP 连接令牌",
+            "disabled": true,
+            "box": [
+              325,
+              847.6015625,
+              24,
+              44
+            ],
+            "hit": false
+          },
+          {
+            "name": "复制配置",
+            "disabled": true,
+            "box": [
+              244.953125,
+              1036.4453125,
+              110.046875,
+              44
+            ],
+            "hit": false
+          }
+        ],
+        "panels": [
+          "连接与鉴权",
+          "AI 客户端配置",
+          "AI 可用能力"
+        ],
+        "tools": "AI 可用能力\n\n当前共开放 15 个工具，沿用 ERP 账号权限和数据范围\n\n权限隔离\n商品\n5 个工具\nlist_products\nget_product\ncreate_product\nupdate_product\ndelete_product\n客户\n5 个工具\nlist_customers\nget_customer\ncreate_customer\nupdate_customer\ndelete_customer\n出口订单\n5 个工具\nlist_export_orders\nget_export_order\ncreate_export_order\nupdate_export_order\ndelete_export_order",
+        "dialog": null,
+        "shot": "screenshots/area-check-1-390.png"
+      }
+    }
+  ],
+  "reenter": {
+    "url": "http://127.0.0.1:18530/system/mcp",
+    "time": "2026-12-19T06:50:04.425Z",
+    "view": [
+      1440,
+      900
+    ],
+    "width": 1440,
+    "y": 0,
+    "scroll": "",
+    "checked": "true",
+    "disabled": false,
+    "loading": false,
+    "status": "MCP 服务已启用\n运行中\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP",
+    "focus": {
+      "name": "MCP接入",
+      "box": [
+        21,
+        405.6953125,
+        195,
+        36
+      ],
+      "hit": true
+    },
+    "hints": [],
+    "mask": 0,
+    "buttons": [
+      {
+        "name": "通知",
+        "disabled": false,
+        "box": [
+          1340,
+          16.3203125,
+          38,
+          38
+        ],
+        "hit": true
+      },
+      {
+        "name": "系统设置",
+        "disabled": false,
+        "box": [
+          1378,
+          16.3203125,
+          38,
+          38
+        ],
+        "hit": true
+      },
+      {
+        "name": "是否启用 MCP",
+        "disabled": false,
+        "box": [
+          1347,
+          122.6484375,
+          46,
+          22
+        ],
+        "hit": true
+      },
+      {
+        "name": "生成连接令牌",
+        "disabled": false,
+        "box": [
+          655.34375,
+          258.6484375,
+          87.046875,
+          36
+        ],
+        "hit": true
+      },
+      {
+        "name": "复制全部连接信息",
+        "disabled": true,
+        "box": [
+          750.390625,
+          258.6484375,
+          110.046875,
+          36
+        ],
+        "hit": true
+      },
+      {
+        "name": "复制MCP 服务地址",
+        "disabled": false,
+        "box": [
+          830.4375,
+          317.1484375,
+          24,
+          28
+        ],
+        "hit": true
+      },
+      {
+        "name": "复制传输协议",
+        "disabled": false,
+        "box": [
+          830.4375,
+          359.1484375,
+          24,
+          28
+        ],
+        "hit": true
+      },
+      {
+        "name": "复制服务名称",
+        "disabled": false,
+        "box": [
+          830.4375,
+          401.1484375,
+          24,
+          28
+        ],
+        "hit": true
+      },
+      {
+        "name": "复制鉴权请求头",
+        "disabled": false,
+        "box": [
+          830.4375,
+          443.1484375,
+          24,
+          28
+        ],
+        "hit": true
+      },
+      {
+        "name": "复制MCP 连接令牌",
+        "disabled": true,
+        "box": [
+          830.4375,
+          485.1484375,
+          24,
+          28
+        ],
+        "hit": true
+      },
+      {
+        "name": "复制配置",
+        "disabled": true,
+        "box": [
+          1284.953125,
+          258.6484375,
+          110.046875,
+          36
+        ],
+        "hit": true
+      }
+    ],
+    "panels": [
+      "连接与鉴权",
+      "AI 客户端配置",
+      "AI 可用能力"
+    ],
+    "tools": "AI 可用能力\n\n当前共开放 15 个工具，沿用 ERP 账号权限和数据范围\n\n权限隔离\n商品\n5 个工具\nlist_products\nget_product\ncreate_product\nupdate_product\ndelete_product\n客户\n5 个工具\nlist_customers\nget_customer\ncreate_customer\nupdate_customer\ndelete_customer\n出口订单\n5 个工具\nlist_export_orders\nget_export_order\ncreate_export_order\nupdate_export_order\ndelete_export_order",
+    "dialog": null,
+    "shot": "screenshots/via-menu-1440.png"
+  },
+  "finalB": {
+    "url": "http://127.0.0.1:18530/system/mcp",
+    "time": "2026-12-19T06:50:08.725Z",
+    "view": [
+      390,
+      844
+    ],
+    "width": 390,
+    "y": 0,
+    "scroll": "",
+    "checked": "false",
+    "disabled": false,
+    "loading": false,
+    "status": "MCP 服务未启用\n已关闭\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP",
+    "focus": {
+      "name": "新裴贸易业务管理系统导航业务模块MCP与AI数据接入70MCP服务未启用已关闭允许受信任的AI客户端通过标准MCP协议查询和维护ERP数据。关闭后不会影响现有业务页面和API。是否启用MCP启用后即可查看AI连接信息连接地址、鉴权令牌、客户端配置和全部可用工具只在MCP开启时展示。",
+      "box": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "hit": true
+    },
+    "hints": [],
+    "mask": 0,
+    "buttons": [
+      {
+        "name": "通知",
+        "disabled": false,
+        "box": [
+          288,
+          78.6953125,
+          44,
+          44
+        ],
+        "hit": true
+      },
+      {
+        "name": "系统设置",
+        "disabled": false,
+        "box": [
+          332,
+          78.6953125,
+          44,
+          44
+        ],
+        "hit": true
+      },
+      {
+        "name": "是否启用 MCP",
+        "disabled": false,
+        "box": [
+          307,
+          262.9296875,
+          46,
+          22
+        ],
+        "hit": true
+      }
+    ],
+    "panels": [
+      "启用后即可查看 AI 连接信息"
+    ],
+    "dialog": null,
+    "shot": "screenshots/restored-final-390.png"
+  },
+  "finalA": {
+    "url": "http://127.0.0.1:18530/system/mcp",
+    "time": "2026-12-19T06:50:09.401Z",
+    "view": [
+      1440,
+      900
+    ],
+    "width": 1440,
+    "y": 0,
+    "scroll": "",
+    "checked": "false",
+    "disabled": false,
+    "loading": false,
+    "status": "MCP 服务未启用\n已关闭\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP",
+    "focus": {
+      "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程QC/跟单仓库财务经营系统设置组织管理MCP接入审计日志采购单据业务模块MCP与AI数据接入70MCP服务未启用已关闭允许受信任的AI客户端通过标准MCP协议查询和维护ERP数据。关闭后不会影响现有业务页面和API。是否启用MCP启用后即可查看AI连接信息连接地址、鉴权令牌、客户端配置和全部可用工具只在MCP开启时展示。",
+      "box": [
+        0,
+        0,
+        1440,
+        900
+      ],
+      "hit": true
+    },
+    "hints": [],
+    "mask": 0,
+    "buttons": [
+      {
+        "name": "通知",
+        "disabled": false,
+        "box": [
+          1340,
+          16.3203125,
+          38,
+          38
+        ],
+        "hit": true
+      },
+      {
+        "name": "系统设置",
+        "disabled": false,
+        "box": [
+          1378,
+          16.3203125,
+          38,
+          38
+        ],
+        "hit": true
+      },
+      {
+        "name": "是否启用 MCP",
+        "disabled": false,
+        "box": [
+          1347,
+          122.6484375,
+          46,
+          22
+        ],
+        "hit": true
+      }
+    ],
+    "panels": [
+      "启用后即可查看 AI 连接信息"
+    ],
+    "dialog": null,
+    "shot": "screenshots/restored-final-1440.png"
+  }
+}

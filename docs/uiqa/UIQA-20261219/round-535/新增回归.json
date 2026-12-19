@@ -1,0 +1,25 @@
+[
+  {
+    "route": "/system/mcp",
+    "batch": "B03",
+    "page": "MCP 接入",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "失败",
+    "defect_id": "Q1207-139",
+    "scope": "390×844，两个标签页复核",
+    "observed": "临时开启后进入连接与鉴权。分别悬停服务地址、传输协议、服务名称、鉴权请求头的复制图标，沿中心向四边测量实际命中范围。",
+    "reason": "4 个可用复制按钮均只有 24 px 宽，高 44 至 45 px，中心可命中。开关命中 46×47 px，满足要求。未点击复制。",
+    "evidence": [
+      "screenshots/area-0-390.png",
+      "screenshots/area-check-0-390.png",
+      "screenshots/area-1-390.png",
+      "screenshots/area-check-1-390.png"
+    ],
+    "records": [
+      "触控复核"
+    ],
+    "build": "index-B09NfaqT.js"
+  }
+]
