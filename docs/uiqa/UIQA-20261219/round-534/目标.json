@@ -1,0 +1,196 @@
+[
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "previous_reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "用 PC-BAG2EA 两行生成 PIN-UIQA533-CD-01-01，双页对照合同。",
+    "reason": "12+18=30，2+3=5。该页收票没有实收金额字段，缺历史超收票数据，未发送或登记虚假税票。",
+    "scope": "三档，部分核验",
+    "result": "未测",
+    "evidence": [
+      "screenshots/invoice-form-1440.png",
+      "screenshots/invoice-saved-1440.png",
+      "screenshots/开票与采购-a-1440.png",
+      "screenshots/开票与采购-b-1440.png",
+      "screenshots/开票与采购-end-a-1440.png",
+      "screenshots/开票与采购-end-b-1440.png",
+      "screenshots/开票与采购-a-1280.png",
+      "screenshots/开票与采购-b-1280.png",
+      "screenshots/开票与采购-end-a-1280.png",
+      "screenshots/开票与采购-end-b-1280.png",
+      "screenshots/开票与采购-a-390.png",
+      "screenshots/开票与采购-b-390.png",
+      "screenshots/开票与采购-end-a-390.png",
+      "screenshots/开票与采购-end-b-390.png"
+    ],
+    "records": [
+      "开票登记",
+      "开票与采购"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "previous_reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "打开 UIQA532-FEE-01 和对应货代，核实已付、未付和付款申请。",
+    "reason": "实际支付 4.50，未付 0。21 张费用发票未发现历史超付。供应商发票与货代费用发票是不同业务，未混用。",
+    "scope": "三档，部分核验",
+    "result": "未测",
+    "evidence": [
+      "screenshots/货代与付款-a-1440.png",
+      "screenshots/货代与付款-b-1440.png",
+      "screenshots/货代与付款-end-a-1440.png",
+      "screenshots/货代与付款-end-b-1440.png",
+      "screenshots/货代与付款-a-1280.png",
+      "screenshots/货代与付款-b-1280.png",
+      "screenshots/货代与付款-end-a-1280.png",
+      "screenshots/货代与付款-end-b-1280.png",
+      "screenshots/货代与付款-a-390.png",
+      "screenshots/货代与付款-b-390.png",
+      "screenshots/货代与付款-end-a-390.png",
+      "screenshots/货代与付款-end-b-390.png",
+      "screenshots/start-finance-fees-1440.png"
+    ],
+    "records": [
+      "货代与付款",
+      "业务盘点"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reports",
+    "page": "财务报表",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "last_observation": "四个业务下拉均实测末项和还原。点击原生日期图标和 Alt+方向键后，页面截图及无障碍树未捕获日历定位，无法核实边缘日期可点击。",
+    "previous_reason": "原生日历面板未被浏览器截图和页面树捕获，无法核对边缘日期是否可点。",
+    "observed": "原生日历图标、键盘选择月初月末、状态下拉及边缘末项的实际点击。",
+    "reason": "状态选项全在视口并可点击，键盘日期正确。日历本体没有出现在网页截图和可访问树中，无法核实日历边缘命中。",
+    "scope": "三档，部分核验",
+    "result": "未测",
+    "evidence": [
+      "screenshots/date-open-0-1440.png",
+      "screenshots/date-open-1-1440.png",
+      "screenshots/rpt-open-1440.png",
+      "screenshots/rpt-selected-1440.png",
+      "screenshots/date-open-0-1280.png",
+      "screenshots/date-open-1-1280.png",
+      "screenshots/rpt-open-1280.png",
+      "screenshots/rpt-selected-1280.png",
+      "screenshots/date-open-0-390.png",
+      "screenshots/date-open-1-390.png",
+      "screenshots/rpt-open-390.png",
+      "screenshots/rpt-selected-390.png"
+    ],
+    "records": [
+      "日历对照"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D08",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "previous_reason": "独立业务审批授权未包含开启 MCP 服务或修改接入配置。保持关闭。",
+    "observed": "三档查看服务状态与开关，聚焦、Tab 和 Escape，未变更配置。",
+    "reason": "服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。",
+    "scope": "三档，部分核验",
+    "result": "未测",
+    "evidence": [
+      "screenshots/mcp-initial-1440.png",
+      "screenshots/gate-1440.png",
+      "screenshots/gate-1280.png",
+      "screenshots/gate-390.png"
+    ],
+    "records": [
+      "MCP初态",
+      "接入状态"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D09",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "previous_reason": "独立业务审批授权未包含开启 MCP 服务或修改接入配置。保持关闭。",
+    "observed": "三档查看服务状态与开关，聚焦、Tab 和 Escape，未变更配置。",
+    "reason": "服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。",
+    "scope": "三档，部分核验",
+    "result": "未测",
+    "evidence": [
+      "screenshots/mcp-initial-1440.png",
+      "screenshots/gate-1440.png",
+      "screenshots/gate-1280.png",
+      "screenshots/gate-390.png"
+    ],
+    "records": [
+      "MCP初态",
+      "接入状态"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "previous_reason": "独立业务审批授权未包含开启 MCP 服务或修改接入配置。保持关闭。",
+    "observed": "三档查看服务状态与开关，聚焦、Tab 和 Escape，未变更配置。",
+    "reason": "服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。",
+    "scope": "三档，部分核验",
+    "result": "未测",
+    "evidence": [
+      "screenshots/mcp-initial-1440.png",
+      "screenshots/gate-1440.png",
+      "screenshots/gate-1280.png",
+      "screenshots/gate-390.png"
+    ],
+    "records": [
+      "MCP初态",
+      "接入状态"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "F05",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "previous_reason": "独立业务审批授权未包含开启 MCP 服务或修改接入配置。保持关闭。",
+    "observed": "三档查看服务状态与开关，聚焦、Tab 和 Escape，未变更配置。",
+    "reason": "服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。",
+    "scope": "三档，部分核验",
+    "result": "未测",
+    "evidence": [
+      "screenshots/mcp-initial-1440.png",
+      "screenshots/gate-1440.png",
+      "screenshots/gate-1280.png",
+      "screenshots/gate-390.png"
+    ],
+    "records": [
+      "MCP初态",
+      "接入状态"
+    ]
+  }
+]

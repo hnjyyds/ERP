@@ -1,0 +1,39 @@
+[
+  {
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "batch": "B03",
+    "id": "F01",
+    "action": "跨页核对当前发票、付费申请和审批区",
+    "expected": "申请、金额和状态应属于当前发票，不能串用另一张。",
+    "result": "失败",
+    "observed": "两个标签打开 01 与 02 号发票，刷新。点击 02 号详情下的 FPR-A4CTXH，再刷新。",
+    "reason": "02 号未付 5.50，列表却展示 01 号已审批申请。点选后当前发票仍是 02，审批金额从 5.50 变成 4.50，刷新回到 5.50。审批按钮禁用，未发生资金操作。",
+    "scope": "三档双页",
+    "records": [
+      "发票并排",
+      "申请串单"
+    ],
+    "evidence": [
+      "screenshots/fee-pair-a-1440.png",
+      "screenshots/fee-pair-b-1440.png",
+      "screenshots/fee-records-a-1440.png",
+      "screenshots/fee-records-b-1440.png",
+      "screenshots/fee-pair-a-1280.png",
+      "screenshots/fee-pair-b-1280.png",
+      "screenshots/fee-records-a-1280.png",
+      "screenshots/fee-records-b-1280.png",
+      "screenshots/fee-pair-a-390.png",
+      "screenshots/fee-pair-b-390.png",
+      "screenshots/fee-records-a-390.png",
+      "screenshots/fee-records-b-390.png",
+      "screenshots/fee-wrong-1440.png",
+      "screenshots/fee-correct-1440.png",
+      "screenshots/fee-wrong-1280.png",
+      "screenshots/fee-correct-1280.png",
+      "screenshots/fee-wrong-390.png",
+      "screenshots/fee-correct-390.png"
+    ],
+    "defect_id": "Q1207-138"
+  }
+]

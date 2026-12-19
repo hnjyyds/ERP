@@ -1,0 +1,401 @@
+[
+  {
+    "left": {
+      "url": "http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993?returnTo=%2Ffinance%2Ffees",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-19T03:10:40.357Z",
+      "text": "业务模块\n\n付费管理\n80\n付费管理\n付费申请和审批\n当前费用发票\nQA261112-FEE01\n费用类型\n货代费\n已付\nUSD 20.00\n未付\nUSD 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+      "links": [
+        [
+          "BUTTON",
+          "80",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "付费管理",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增付费申请",
+          true
+        ],
+        [
+          "BUTTON",
+          "审批付费",
+          true
+        ],
+        [
+          "BUTTON",
+          "FPR-G7WTAX",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+        "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+        "FPR-G7WTAX 已审批 货代费 QA261112 测试货代 SP-DAEPEG USD 20.00 USD 20.00"
+      ],
+      "shot": "screenshots/历史费用-a-1440.png"
+    },
+    "right": {
+      "url": "http://localhost:8080/finance/fees",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-19T03:10:40.738Z",
+      "text": "业务模块\n\n付费管理\n80\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+      "links": [
+        [
+          "BUTTON",
+          "80",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "发票登记",
+          false
+        ],
+        [
+          "BUTTON",
+          "QA261112-FEE01",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "费用发票 状态 合作伙伴 出运单 费用类型 发票金额 未付",
+        "费用发票 状态 合作伙伴 出运单 费用类型 发票金额 未付",
+        "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00",
+        "费用发票 合作伙伴 出运单 费用类型 发票金额 已付费 应付余额 状态",
+        "费用发票 合作伙伴 出运单 费用类型 发票金额 已付费 应付余额 状态",
+        "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+      ],
+      "shot": "screenshots/历史费用-b-1440.png"
+    }
+  },
+  {
+    "left": {
+      "url": "http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993?returnTo=%2Ffinance%2Ffees",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-19T03:10:41.365Z",
+      "text": "业务模块\n\n付费管理\n80\n付费管理\n付费申请和审批\n当前费用发票\nQA261112-FEE01\n费用类型\n货代费\n已付\nUSD 20.00\n未付\nUSD 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+      "links": [
+        [
+          "BUTTON",
+          "80",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "付费管理",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增付费申请",
+          true
+        ],
+        [
+          "BUTTON",
+          "审批付费",
+          true
+        ],
+        [
+          "BUTTON",
+          "FPR-G7WTAX",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+        "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+        "FPR-G7WTAX 已审批 货代费 QA261112 测试货代 SP-DAEPEG USD 20.00 USD 20.00"
+      ],
+      "shot": "screenshots/历史费用-a-1280.png"
+    },
+    "right": {
+      "url": "http://localhost:8080/finance/fees",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-19T03:10:41.906Z",
+      "text": "业务模块\n\n付费管理\n80\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+      "links": [
+        [
+          "BUTTON",
+          "80",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "发票登记",
+          false
+        ],
+        [
+          "BUTTON",
+          "QA261112-FEE01",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "费用发票 状态 合作伙伴 出运单 费用类型 发票金额 未付",
+        "费用发票 状态 合作伙伴 出运单 费用类型 发票金额 未付",
+        "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00",
+        "费用发票 合作伙伴 出运单 费用类型 发票金额 已付费 应付余额 状态",
+        "费用发票 合作伙伴 出运单 费用类型 发票金额 已付费 应付余额 状态",
+        "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+      ],
+      "shot": "screenshots/历史费用-b-1280.png"
+    }
+  },
+  {
+    "left": {
+      "url": "http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993?returnTo=%2Ffinance%2Ffees",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-19T03:10:42.489Z",
+      "text": "业务模块\n\n付费管理\n80\n付费管理\n付费申请和审批\n当前费用发票\nQA261112-FEE01\n费用类型\n货代费\n已付\nUSD 20.00\n未付\nUSD 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+      "links": [
+        [
+          "BUTTON",
+          "80",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "付费管理",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增付费申请",
+          true
+        ],
+        [
+          "BUTTON",
+          "审批付费",
+          true
+        ],
+        [
+          "BUTTON",
+          "FPR-G7WTAX",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+        "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+        "FPR-G7WTAX 已审批 货代费 QA261112 测试货代 SP-DAEPEG USD 20.00 USD 20.00"
+      ],
+      "shot": "screenshots/历史费用-a-390.png"
+    },
+    "right": {
+      "url": "http://localhost:8080/finance/fees",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-19T03:10:42.955Z",
+      "text": "业务模块\n\n付费管理\n80\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1",
+      "links": [
+        [
+          "BUTTON",
+          "80",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "发票登记",
+          false
+        ],
+        [
+          "BUTTON",
+          "QA261112-FEE01",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "费用发票 状态 合作伙伴 出运单 费用类型 发票金额 未付",
+        "费用发票 状态 合作伙伴 出运单 费用类型 发票金额 未付",
+        "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00",
+        "费用发票 合作伙伴 出运单 费用类型 发票金额 已付费 应付余额 状态",
+        "费用发票 合作伙伴 出运单 费用类型 发票金额 已付费 应付余额 状态",
+        "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+      ],
+      "shot": "screenshots/历史费用-b-390.png"
+    }
+  }
+]

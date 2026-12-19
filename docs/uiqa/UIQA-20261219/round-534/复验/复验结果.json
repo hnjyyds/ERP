@@ -1,0 +1,1820 @@
+[
+  {
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-B09NfaqT.js",
+    "time": "2026-12-19T03:49:09.836Z",
+    "before": {
+      "left": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1440,
+          900
+        ],
+        "time": "2026-12-19T03:49:10.002Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ],
+        "shot": "screenshots/two-invoices-a-1440.png"
+      },
+      "right": {
+        "url": "http://127.0.0.1:18530/finance/fees/baf6510a-6f3c-49a7-9d3a-bb7242477c4d?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1440,
+          900
+        ],
+        "time": "2026-12-19T03:49:10.330Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-01\n费用类型\n货代费\n已付\nCNY 4.50\n未付\nCNY 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-A4CTXH\t已审批\t货代费\tUIQA530 测试货代 01\tSP-E3S5WZ\tCNY 4.50\tCNY 4.50",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ],
+          [
+            "BUTTON",
+            "FPR-A4CTXH",
+            false
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "FPR-A4CTXH 已审批 货代费 UIQA530 测试货代 01 SP-E3S5WZ CNY 4.50 CNY 4.50"
+        ],
+        "shot": "screenshots/two-invoices-b-1440.png"
+      }
+    },
+    "paid": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "0.00",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "4.50",
+          true
+        ],
+        [
+          "审批日期",
+          "2026-12-18",
+          true
+        ],
+        [
+          "审批人",
+          "验收审批员",
+          true
+        ],
+        [
+          "付款账号",
+          "TEST-ACCOUNT-532",
+          true
+        ],
+        [
+          "审批备注",
+          "UIQA532 FPR-A4CTXH 模拟，无实际扣款",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/baf6510a-6f3c-49a7-9d3a-bb7242477c4d?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1440,
+          900
+        ],
+        "time": "2026-12-19T03:49:11.178Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-01\n费用类型\n货代费\n已付\nCNY 4.50\n未付\nCNY 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-A4CTXH\t已审批\t货代费\tUIQA530 测试货代 01\tSP-E3S5WZ\tCNY 4.50\tCNY 4.50",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ],
+          [
+            "BUTTON",
+            "FPR-A4CTXH",
+            false
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "FPR-A4CTXH 已审批 货代费 UIQA530 测试货代 01 SP-E3S5WZ CNY 4.50 CNY 4.50"
+        ]
+      },
+      "approval": "screenshots/paid-approval-1440.png",
+      "foot": "screenshots/paid-list-1440.png"
+    },
+    "empty": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1440,
+          900
+        ],
+        "time": "2026-12-19T03:49:12.242Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/empty-approval-1440.png",
+      "foot": "screenshots/empty-list-1440.png"
+    },
+    "reload": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1440,
+          900
+        ],
+        "time": "2026-12-19T03:49:20.376Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/refresh-approval-1440.png",
+      "foot": "screenshots/refresh-list-1440.png"
+    },
+    "returned": [
+      [
+        "付费申请号",
+        "",
+        false
+      ],
+      [
+        "费用发票号",
+        "UIQA532-FEE-01",
+        false
+      ],
+      [
+        "申请日期",
+        "2026-12-19",
+        false
+      ],
+      [
+        "申请金额",
+        "0.00",
+        false
+      ],
+      [
+        "币种",
+        "CNY",
+        false
+      ],
+      [
+        "申请备注",
+        "",
+        false
+      ],
+      [
+        "审批人",
+        "",
+        false
+      ],
+      [
+        "审批金额",
+        "4.50",
+        true
+      ],
+      [
+        "审批日期",
+        "2026-12-18",
+        true
+      ],
+      [
+        "审批人",
+        "验收审批员",
+        true
+      ],
+      [
+        "付款账号",
+        "TEST-ACCOUNT-532",
+        true
+      ],
+      [
+        "审批备注",
+        "UIQA532 FPR-A4CTXH 模拟，无实际扣款",
+        true
+      ]
+    ],
+    "switch": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1440,
+          900
+        ],
+        "time": "2026-12-19T03:49:25.492Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/switch-approval-1440.png",
+      "foot": "screenshots/switch-list-1440.png"
+    }
+  },
+  {
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-B09NfaqT.js",
+    "time": "2026-12-19T03:49:44.798Z",
+    "before": {
+      "left": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1280,
+          720
+        ],
+        "time": "2026-12-19T03:49:44.977Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ],
+        "shot": "screenshots/two-invoices-a-1280.png"
+      },
+      "right": {
+        "url": "http://127.0.0.1:18530/finance/fees/baf6510a-6f3c-49a7-9d3a-bb7242477c4d?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1280,
+          720
+        ],
+        "time": "2026-12-19T03:49:45.228Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-01\n费用类型\n货代费\n已付\nCNY 4.50\n未付\nCNY 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-A4CTXH\t已审批\t货代费\tUIQA530 测试货代 01\tSP-E3S5WZ\tCNY 4.50\tCNY 4.50",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ],
+          [
+            "BUTTON",
+            "FPR-A4CTXH",
+            false
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "FPR-A4CTXH 已审批 货代费 UIQA530 测试货代 01 SP-E3S5WZ CNY 4.50 CNY 4.50"
+        ],
+        "shot": "screenshots/two-invoices-b-1280.png"
+      }
+    },
+    "paid": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "0.00",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "4.50",
+          true
+        ],
+        [
+          "审批日期",
+          "2026-12-18",
+          true
+        ],
+        [
+          "审批人",
+          "验收审批员",
+          true
+        ],
+        [
+          "付款账号",
+          "TEST-ACCOUNT-532",
+          true
+        ],
+        [
+          "审批备注",
+          "UIQA532 FPR-A4CTXH 模拟，无实际扣款",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/baf6510a-6f3c-49a7-9d3a-bb7242477c4d?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1280,
+          720
+        ],
+        "time": "2026-12-19T03:49:46.080Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-01\n费用类型\n货代费\n已付\nCNY 4.50\n未付\nCNY 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-A4CTXH\t已审批\t货代费\tUIQA530 测试货代 01\tSP-E3S5WZ\tCNY 4.50\tCNY 4.50",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ],
+          [
+            "BUTTON",
+            "FPR-A4CTXH",
+            false
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "FPR-A4CTXH 已审批 货代费 UIQA530 测试货代 01 SP-E3S5WZ CNY 4.50 CNY 4.50"
+        ]
+      },
+      "approval": "screenshots/paid-approval-1280.png",
+      "foot": "screenshots/paid-list-1280.png"
+    },
+    "empty": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1280,
+          720
+        ],
+        "time": "2026-12-19T03:49:47.128Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/empty-approval-1280.png",
+      "foot": "screenshots/empty-list-1280.png"
+    },
+    "reload": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1280,
+          720
+        ],
+        "time": "2026-12-19T03:49:51.096Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/refresh-approval-1280.png",
+      "foot": "screenshots/refresh-list-1280.png"
+    },
+    "returned": [
+      [
+        "付费申请号",
+        "",
+        false
+      ],
+      [
+        "费用发票号",
+        "UIQA532-FEE-01",
+        false
+      ],
+      [
+        "申请日期",
+        "2026-12-19",
+        false
+      ],
+      [
+        "申请金额",
+        "0.00",
+        false
+      ],
+      [
+        "币种",
+        "CNY",
+        false
+      ],
+      [
+        "申请备注",
+        "",
+        false
+      ],
+      [
+        "审批人",
+        "",
+        false
+      ],
+      [
+        "审批金额",
+        "4.50",
+        true
+      ],
+      [
+        "审批日期",
+        "2026-12-18",
+        true
+      ],
+      [
+        "审批人",
+        "验收审批员",
+        true
+      ],
+      [
+        "付款账号",
+        "TEST-ACCOUNT-532",
+        true
+      ],
+      [
+        "审批备注",
+        "UIQA532 FPR-A4CTXH 模拟，无实际扣款",
+        true
+      ]
+    ],
+    "switch": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          1280,
+          720
+        ],
+        "time": "2026-12-19T03:49:56.559Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/switch-approval-1280.png",
+      "foot": "screenshots/switch-list-1280.png"
+    }
+  },
+  {
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-B09NfaqT.js",
+    "time": "2026-12-19T03:50:06.723Z",
+    "before": {
+      "left": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          390,
+          844
+        ],
+        "time": "2026-12-19T03:50:06.898Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ],
+        "shot": "screenshots/two-invoices-a-390.png"
+      },
+      "right": {
+        "url": "http://127.0.0.1:18530/finance/fees/baf6510a-6f3c-49a7-9d3a-bb7242477c4d?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          390,
+          844
+        ],
+        "time": "2026-12-19T03:50:07.192Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-01\n费用类型\n货代费\n已付\nCNY 4.50\n未付\nCNY 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-A4CTXH\t已审批\t货代费\tUIQA530 测试货代 01\tSP-E3S5WZ\tCNY 4.50\tCNY 4.50",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ],
+          [
+            "BUTTON",
+            "FPR-A4CTXH",
+            false
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "FPR-A4CTXH 已审批 货代费 UIQA530 测试货代 01 SP-E3S5WZ CNY 4.50 CNY 4.50"
+        ],
+        "shot": "screenshots/two-invoices-b-390.png"
+      }
+    },
+    "paid": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "0.00",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "4.50",
+          true
+        ],
+        [
+          "审批日期",
+          "2026-12-18",
+          true
+        ],
+        [
+          "审批人",
+          "验收审批员",
+          true
+        ],
+        [
+          "付款账号",
+          "TEST-ACCOUNT-532",
+          true
+        ],
+        [
+          "审批备注",
+          "UIQA532 FPR-A4CTXH 模拟，无实际扣款",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/baf6510a-6f3c-49a7-9d3a-bb7242477c4d?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          390,
+          844
+        ],
+        "time": "2026-12-19T03:50:08.152Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-01\n费用类型\n货代费\n已付\nCNY 4.50\n未付\nCNY 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-A4CTXH\t已审批\t货代费\tUIQA530 测试货代 01\tSP-E3S5WZ\tCNY 4.50\tCNY 4.50",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ],
+          [
+            "BUTTON",
+            "FPR-A4CTXH",
+            false
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "FPR-A4CTXH 已审批 货代费 UIQA530 测试货代 01 SP-E3S5WZ CNY 4.50 CNY 4.50"
+        ]
+      },
+      "approval": "screenshots/paid-approval-390.png",
+      "foot": "screenshots/paid-list-390.png"
+    },
+    "empty": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          390,
+          844
+        ],
+        "time": "2026-12-19T03:50:09.156Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/empty-approval-390.png",
+      "foot": "screenshots/empty-list-390.png"
+    },
+    "reload": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          390,
+          844
+        ],
+        "time": "2026-12-19T03:50:13.140Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/refresh-approval-390.png",
+      "foot": "screenshots/refresh-list-390.png"
+    },
+    "returned": [
+      [
+        "付费申请号",
+        "",
+        false
+      ],
+      [
+        "费用发票号",
+        "UIQA532-FEE-01",
+        false
+      ],
+      [
+        "申请日期",
+        "2026-12-19",
+        false
+      ],
+      [
+        "申请金额",
+        "0.00",
+        false
+      ],
+      [
+        "币种",
+        "CNY",
+        false
+      ],
+      [
+        "申请备注",
+        "",
+        false
+      ],
+      [
+        "审批人",
+        "",
+        false
+      ],
+      [
+        "审批金额",
+        "4.50",
+        true
+      ],
+      [
+        "审批日期",
+        "2026-12-18",
+        true
+      ],
+      [
+        "审批人",
+        "验收审批员",
+        true
+      ],
+      [
+        "付款账号",
+        "TEST-ACCOUNT-532",
+        true
+      ],
+      [
+        "审批备注",
+        "UIQA532 FPR-A4CTXH 模拟，无实际扣款",
+        true
+      ]
+    ],
+    "switch": {
+      "fields": [
+        [
+          "付费申请号",
+          "",
+          false
+        ],
+        [
+          "费用发票号",
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "申请日期",
+          "2026-12-19",
+          false
+        ],
+        [
+          "申请金额",
+          "5.50",
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          false
+        ],
+        [
+          "申请备注",
+          "",
+          false
+        ],
+        [
+          "审批人",
+          "",
+          false
+        ],
+        [
+          "审批金额",
+          "",
+          true
+        ],
+        [
+          "审批日期",
+          "",
+          true
+        ],
+        [
+          "审批人",
+          "",
+          true
+        ],
+        [
+          "付款账号",
+          "",
+          true
+        ],
+        [
+          "审批备注",
+          "",
+          true
+        ]
+      ],
+      "info": {
+        "url": "http://127.0.0.1:18530/finance/fees/06ae0f3d-89ce-4a60-a4a8-cd636371aa10?returnTo=%2Ffinance%2Ffees",
+        "view": [
+          390,
+          844
+        ],
+        "time": "2026-12-19T03:50:22.200Z",
+        "text": "业务模块\n\n付费管理\n70\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-02\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 5.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n当前费用发票暂无付费申请\n\n完成首次录入后，这里会显示对应记录",
+        "links": [
+          [
+            "BUTTON",
+            "70",
+            false
+          ],
+          [
+            "BUTTON",
+            "系统设置",
+            false
+          ],
+          [
+            "BUTTON",
+            "付费管理",
+            false
+          ],
+          [
+            "BUTTON",
+            "新增付费申请",
+            true
+          ],
+          [
+            "BUTTON",
+            "审批付费",
+            true
+          ]
+        ],
+        "files": [],
+        "dialog": [],
+        "rows": [
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "申请号 状态 费用类型 合作伙伴 出运单 申请金额 已付",
+          "当前费用发票暂无付费申请 完成首次录入后，这里会显示对应记录"
+        ]
+      },
+      "approval": "screenshots/switch-approval-390.png",
+      "foot": "screenshots/switch-list-390.png"
+    }
+  }
+]

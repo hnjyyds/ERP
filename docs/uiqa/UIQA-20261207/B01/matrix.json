@@ -12640,7 +12640,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/purchase-invoice-notices-list-1440.png",
@@ -12700,9 +12700,32 @@
           "../../UIQA-20261218/round-533/screenshots/开票与采购-a-390.png",
           "../../UIQA-20261218/round-533/screenshots/开票与采购-b-390.png",
           "../../UIQA-20261218/round-533/screenshots/开票与采购-end-a-390.png",
-          "../../UIQA-20261218/round-533/screenshots/开票与采购-end-b-390.png"
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-end-b-390.png",
+          "../../UIQA-20261219/round-534/逐项执行台账.md",
+          "../../UIQA-20261219/round-534/screenshots/notice-reject-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/notice-zero-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/notice-receipt-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/notice-receive-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/零金额回查-a-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/零金额回查-b-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/零金额回查-a-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/零金额回查-b-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/零金额回查-a-390.png",
+          "../../UIQA-20261219/round-534/screenshots/零金额回查-b-390.png",
+          "../../UIQA-20261219/round-534/screenshots/历史零额-a-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/历史零额-b-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/历史零额-a-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/历史零额-b-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/历史零额-a-390.png",
+          "../../UIQA-20261219/round-534/screenshots/历史零额-b-390.png",
+          "../../UIQA-20261219/round-534/screenshots/历史已收票-a-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/历史已收票-b-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/历史已收票-a-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/历史已收票-b-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/历史已收票-a-390.png",
+          "../../UIQA-20261219/round-534/screenshots/历史已收票-b-390.png"
         ],
-        "reason": "UIQA533 2026-12-18。12+18=30，2+3=5。该页收票没有实收金额字段，缺历史超收票数据，未发送或登记虚假税票。"
+        "reason": "UIQA534 2026-12-19。原生校验明确要求大于等于零，未将负数截成零提交。PIN-UIQA534-ZERO-01 单行、明细和列表均 0.00，全部通知合计仍为 30.00。登记税票仅有税票号和日期，未验证历史超收票。"
       },
       {
         "id": "F05",

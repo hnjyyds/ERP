@@ -1,0 +1,616 @@
+{
+  "before": {
+    "url": "http://127.0.0.1:18530/purchase/invoice-notices",
+    "view": [
+      1440,
+      900
+    ],
+    "time": "2026-12-19T03:14:13.554Z",
+    "text": "业务模块\n\n开票通知\n70\n开票通知\n1\n已发送\n0\n已收票\n0\n通知金额\nCNY 30.00\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA533-CD-01-01\t草稿\tUIQA530 测试供应商 01\tUIQA533-CD-01\tCNY 30.00\t0 个\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "links": [
+      [
+        "BUTTON",
+        "70",
+        false
+      ],
+      [
+        "BUTTON",
+        "系统设置",
+        false
+      ],
+      [
+        "BUTTON",
+        "查询",
+        false
+      ],
+      [
+        "BUTTON",
+        "生成开票通知",
+        false
+      ],
+      [
+        "BUTTON",
+        "PIN-UIQA533-CD-01-01",
+        false
+      ],
+      [
+        "BUTTON",
+        "查看详情",
+        false
+      ],
+      [
+        "BUTTON",
+        null,
+        true
+      ],
+      [
+        "A",
+        "1",
+        false
+      ],
+      [
+        "BUTTON",
+        null,
+        true
+      ]
+    ],
+    "files": [],
+    "dialog": [],
+    "rows": [
+      "开票通知 状态 供应商 报关单 金额 提醒 入口",
+      "开票通知 状态 供应商 报关单 金额 提醒 入口",
+      "PIN-UIQA533-CD-01-01 草稿 UIQA530 测试供应商 01 UIQA533-CD-01 CNY 30.00 0 个 查看详情"
+    ]
+  },
+  "negative": {
+    "min": "0",
+    "under": true,
+    "noValidate": false,
+    "focus": true,
+    "raw": "-0.01",
+    "error": "值必须大于或等于 0。",
+    "aria": null,
+    "inline": "金额"
+  },
+  "rejected": {
+    "min": "0",
+    "under": true,
+    "noValidate": false,
+    "focus": true,
+    "raw": "-0.01",
+    "error": "值必须大于或等于 0。",
+    "aria": null,
+    "inline": "金额"
+  },
+  "invalid": {
+    "text": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\nUIQA530 测试供应商 01\n采购合同号\nPC-BAG2EA\n商品\nUIQA530 验收围巾 01\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知",
+    "fields": [
+      [
+        "报关单证 ID",
+        "报关单证 ID",
+        "purchase-invoice-customs-id",
+        "text",
+        false,
+        "2173f8c8-1954-4e8c-8f2d-7ee15a8d7ceb"
+      ],
+      [
+        "报关单号",
+        null,
+        "purchase-invoice-customs-no",
+        "text",
+        false,
+        "UIQA534-ZERO"
+      ],
+      [
+        "报关日期",
+        null,
+        "purchase-invoice-declaration-date",
+        "date",
+        false,
+        "2026-12-19"
+      ],
+      [
+        "通知日期",
+        null,
+        "purchase-invoice-notice-date",
+        "date",
+        false,
+        "2026-12-19"
+      ],
+      [
+        "币种",
+        null,
+        "purchase-invoice-currency",
+        "text",
+        false,
+        "CNY"
+      ],
+      [
+        "生成备注",
+        null,
+        "purchase-invoice-remarks",
+        "text",
+        false,
+        "UIQA534 模拟零金额样品，仅留草稿，不发送不登记收票"
+      ],
+      [
+        "供应商",
+        "供应商",
+        "_r_n_",
+        "search",
+        false,
+        "UIQA530 测试供应商 01"
+      ],
+      [
+        "采购合同号",
+        "采购合同号",
+        "_r_p_",
+        "search",
+        false,
+        "PC-BAG2EA"
+      ],
+      [
+        "商品",
+        "商品",
+        "_r_r_",
+        "search",
+        false,
+        "UIQA530 验收围巾 01"
+      ],
+      [
+        "报关品名",
+        null,
+        "purchase-invoice-customs-name-a",
+        "text",
+        false,
+        "模拟围巾样品"
+      ],
+      [
+        "开票品名",
+        null,
+        "purchase-invoice-name-a",
+        "text",
+        false,
+        "模拟赠样"
+      ],
+      [
+        "开票数量",
+        null,
+        "purchase-invoice-quantity-a",
+        "number",
+        false,
+        "1"
+      ],
+      [
+        "单位",
+        null,
+        "purchase-invoice-unit-a",
+        "text",
+        false,
+        "pcs"
+      ],
+      [
+        "金额",
+        null,
+        "purchase-invoice-amount-a",
+        "number",
+        false,
+        "-0.01"
+      ],
+      [
+        "行备注",
+        null,
+        "purchase-invoice-remark-a",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "供应商",
+        "供应商",
+        "_r_t_",
+        "search",
+        false,
+        "按供应商编号或名称搜索"
+      ],
+      [
+        "采购合同号",
+        "采购合同号",
+        "_r_v_",
+        "search",
+        false,
+        "按合同号或供应商搜索"
+      ],
+      [
+        "商品",
+        "商品",
+        "_r_11_",
+        "search",
+        false,
+        "按商品编号或名称搜索"
+      ],
+      [
+        "报关品名",
+        null,
+        "purchase-invoice-customs-name-b",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "开票品名",
+        null,
+        "purchase-invoice-name-b",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "开票数量",
+        null,
+        "purchase-invoice-quantity-b",
+        "number",
+        false,
+        ""
+      ],
+      [
+        "单位",
+        null,
+        "purchase-invoice-unit-b",
+        "text",
+        false,
+        "pcs"
+      ],
+      [
+        "金额",
+        null,
+        "purchase-invoice-amount-b",
+        "number",
+        false,
+        ""
+      ],
+      [
+        "行备注",
+        null,
+        "purchase-invoice-remark-b",
+        "text",
+        false,
+        ""
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "生成开票通知",
+        false,
+        "submit"
+      ]
+    ]
+  },
+  "errShot": "screenshots/notice-reject-1440.png",
+  "zero": {
+    "min": "0",
+    "under": false,
+    "noValidate": false,
+    "focus": true,
+    "raw": "0.00",
+    "error": "",
+    "aria": null,
+    "inline": "金额"
+  },
+  "form": {
+    "text": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\nUIQA530 测试供应商 01\n采购合同号\nPC-BAG2EA\n商品\nUIQA530 验收围巾 01\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知",
+    "fields": [
+      [
+        "报关单证 ID",
+        "报关单证 ID",
+        "purchase-invoice-customs-id",
+        "text",
+        false,
+        "2173f8c8-1954-4e8c-8f2d-7ee15a8d7ceb"
+      ],
+      [
+        "报关单号",
+        null,
+        "purchase-invoice-customs-no",
+        "text",
+        false,
+        "UIQA534-ZERO"
+      ],
+      [
+        "报关日期",
+        null,
+        "purchase-invoice-declaration-date",
+        "date",
+        false,
+        "2026-12-19"
+      ],
+      [
+        "通知日期",
+        null,
+        "purchase-invoice-notice-date",
+        "date",
+        false,
+        "2026-12-19"
+      ],
+      [
+        "币种",
+        null,
+        "purchase-invoice-currency",
+        "text",
+        false,
+        "CNY"
+      ],
+      [
+        "生成备注",
+        null,
+        "purchase-invoice-remarks",
+        "text",
+        false,
+        "UIQA534 模拟零金额样品，仅留草稿，不发送不登记收票"
+      ],
+      [
+        "供应商",
+        "供应商",
+        "_r_n_",
+        "search",
+        false,
+        "UIQA530 测试供应商 01"
+      ],
+      [
+        "采购合同号",
+        "采购合同号",
+        "_r_p_",
+        "search",
+        false,
+        "PC-BAG2EA"
+      ],
+      [
+        "商品",
+        "商品",
+        "_r_r_",
+        "search",
+        false,
+        "UIQA530 验收围巾 01"
+      ],
+      [
+        "报关品名",
+        null,
+        "purchase-invoice-customs-name-a",
+        "text",
+        false,
+        "模拟围巾样品"
+      ],
+      [
+        "开票品名",
+        null,
+        "purchase-invoice-name-a",
+        "text",
+        false,
+        "模拟赠样"
+      ],
+      [
+        "开票数量",
+        null,
+        "purchase-invoice-quantity-a",
+        "number",
+        false,
+        "1"
+      ],
+      [
+        "单位",
+        null,
+        "purchase-invoice-unit-a",
+        "text",
+        false,
+        "pcs"
+      ],
+      [
+        "金额",
+        null,
+        "purchase-invoice-amount-a",
+        "number",
+        false,
+        "0.00"
+      ],
+      [
+        "行备注",
+        null,
+        "purchase-invoice-remark-a",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "供应商",
+        "供应商",
+        "_r_t_",
+        "search",
+        false,
+        "按供应商编号或名称搜索"
+      ],
+      [
+        "采购合同号",
+        "采购合同号",
+        "_r_v_",
+        "search",
+        false,
+        "按合同号或供应商搜索"
+      ],
+      [
+        "商品",
+        "商品",
+        "_r_11_",
+        "search",
+        false,
+        "按商品编号或名称搜索"
+      ],
+      [
+        "报关品名",
+        null,
+        "purchase-invoice-customs-name-b",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "开票品名",
+        null,
+        "purchase-invoice-name-b",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "开票数量",
+        null,
+        "purchase-invoice-quantity-b",
+        "number",
+        false,
+        ""
+      ],
+      [
+        "单位",
+        null,
+        "purchase-invoice-unit-b",
+        "text",
+        false,
+        "pcs"
+      ],
+      [
+        "金额",
+        null,
+        "purchase-invoice-amount-b",
+        "number",
+        false,
+        ""
+      ],
+      [
+        "行备注",
+        null,
+        "purchase-invoice-remark-b",
+        "text",
+        false,
+        ""
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "生成开票通知",
+        false,
+        "submit"
+      ]
+    ]
+  },
+  "shot": "screenshots/notice-zero-1440.png",
+  "msg": [
+    "已生成 1 条供应商开票通知"
+  ],
+  "after": {
+    "url": "http://127.0.0.1:18530/purchase/invoice-notices",
+    "view": [
+      1440,
+      900
+    ],
+    "time": "2026-12-19T03:14:36.404Z",
+    "text": "业务模块\n\n开票通知\n70\n开票通知\n1\n已发送\n0\n已收票\n0\n通知金额\nCNY 0.00\n待催收\n0\n已生成 1 条供应商开票通知\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA534-ZERO-01\t草稿\tUIQA530 测试供应商 01\tUIQA534-ZERO\tCNY 0.00\t0 个\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "links": [
+      [
+        "BUTTON",
+        "70",
+        false
+      ],
+      [
+        "BUTTON",
+        "系统设置",
+        false
+      ],
+      [
+        "BUTTON",
+        "查询",
+        false
+      ],
+      [
+        "BUTTON",
+        "生成开票通知",
+        false
+      ],
+      [
+        "BUTTON",
+        "PIN-UIQA534-ZERO-01",
+        false
+      ],
+      [
+        "BUTTON",
+        "查看详情",
+        false
+      ],
+      [
+        "BUTTON",
+        null,
+        true
+      ],
+      [
+        "A",
+        "1",
+        false
+      ],
+      [
+        "BUTTON",
+        null,
+        true
+      ]
+    ],
+    "files": [],
+    "dialog": [],
+    "rows": [
+      "开票通知 状态 供应商 报关单 金额 提醒 入口",
+      "开票通知 状态 供应商 报关单 金额 提醒 入口",
+      "PIN-UIQA534-ZERO-01 草稿 UIQA530 测试供应商 01 UIQA534-ZERO CNY 0.00 0 个 查看详情"
+    ]
+  },
+  "result": "screenshots/notice-receipt-1440.png",
+  "fields": {
+    "text": "登记供应商税票\n登记供应商税票\n税票号\n收票日期\n登记税票",
+    "fields": [
+      [
+        "税票号",
+        null,
+        "purchase-invoice-tax-no",
+        "text",
+        false,
+        "VAT-2026-001"
+      ],
+      [
+        "收票日期",
+        null,
+        "purchase-invoice-received-at",
+        "date",
+        false,
+        "2026-12-19"
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "登记税票",
+        false,
+        "submit"
+      ]
+    ]
+  },
+  "receiveShot": "screenshots/notice-receive-1440.png"
+}

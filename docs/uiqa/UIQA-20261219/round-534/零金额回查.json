@@ -1,0 +1,374 @@
+[
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/purchase/invoice-notices/973c13a9-3480-4d05-b335-7ee78e3a4f84?returnTo=%2Fpurchase%2Finvoice-notices",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-19T03:14:41.446Z",
+      "text": "业务模块\n\n开票通知\n70\n开票通知\n2\n已发送\n0\n已收票\n0\n通知金额\nCNY 30.00\n待催收\n0\n开票通知明细\n返回列表\n开票通知\nPIN-UIQA534-ZERO-01\n状态/通知日\n草稿 / 2026-12-19\n供应商\nUIQA530 测试供应商 01\n报关单号\nUIQA534-ZERO\n报关日期\n2026-12-19\n开票数量\n1\n通知金额\nCNY 0.00\n发送人\n未发送\n税票号\n未收票\n开票通知备注\n\nUIQA534 模拟零金额样品，仅留草稿，不发送不登记收票\n\n发送开票通知\n登记税票\n开票品名和数量\n1 行\n采购合同\t报关品名\t开票品名\t数量\t金额\nPC-BAG2EA\t模拟围巾样品\t模拟赠样\t1 pcs\tCNY 0.00\n税票催收提醒\n0 条\n标题\t到期日\t状态\n发送后自动生成税票催收提醒\n全局税票催收\n0 条\n标题\t到期日\t状态\n暂无税票催收提醒",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "发送开票通知",
+          false
+        ],
+        [
+          "BUTTON",
+          "登记税票",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "采购合同 报关品名 开票品名 数量 金额",
+        "PC-BAG2EA 模拟围巾样品 模拟赠样 1 pcs CNY 0.00",
+        "标题 到期日 状态",
+        "发送后自动生成税票催收提醒",
+        "标题 到期日 状态",
+        "暂无税票催收提醒"
+      ],
+      "shot": "screenshots/零金额回查-a-1440.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/purchase/invoice-notices",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-19T03:14:41.825Z",
+      "text": "业务模块\n\n开票通知\n70\n开票通知\n2\n已发送\n0\n已收票\n0\n通知金额\nCNY 30.00\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA534-ZERO-01\t草稿\tUIQA530 测试供应商 01\tUIQA534-ZERO\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA533-CD-01-01\t草稿\tUIQA530 测试供应商 01\tUIQA533-CD-01\tCNY 30.00\t0 个\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "生成开票通知",
+          false
+        ],
+        [
+          "BUTTON",
+          "PIN-UIQA534-ZERO-01",
+          false
+        ],
+        [
+          "BUTTON",
+          "查看详情",
+          false
+        ],
+        [
+          "BUTTON",
+          "PIN-UIQA533-CD-01-01",
+          false
+        ],
+        [
+          "BUTTON",
+          "查看详情",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "开票通知 状态 供应商 报关单 金额 提醒 入口",
+        "开票通知 状态 供应商 报关单 金额 提醒 入口",
+        "PIN-UIQA534-ZERO-01 草稿 UIQA530 测试供应商 01 UIQA534-ZERO CNY 0.00 0 个 查看详情",
+        "PIN-UIQA533-CD-01-01 草稿 UIQA530 测试供应商 01 UIQA533-CD-01 CNY 30.00 0 个 查看详情"
+      ],
+      "shot": "screenshots/零金额回查-b-1440.png"
+    }
+  },
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/purchase/invoice-notices/973c13a9-3480-4d05-b335-7ee78e3a4f84?returnTo=%2Fpurchase%2Finvoice-notices",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-19T03:14:42.150Z",
+      "text": "业务模块\n\n开票通知\n70\n开票通知\n2\n已发送\n0\n已收票\n0\n通知金额\nCNY 30.00\n待催收\n0\n开票通知明细\n返回列表\n开票通知\nPIN-UIQA534-ZERO-01\n状态/通知日\n草稿 / 2026-12-19\n供应商\nUIQA530 测试供应商 01\n报关单号\nUIQA534-ZERO\n报关日期\n2026-12-19\n开票数量\n1\n通知金额\nCNY 0.00\n发送人\n未发送\n税票号\n未收票\n开票通知备注\n\nUIQA534 模拟零金额样品，仅留草稿，不发送不登记收票\n\n发送开票通知\n登记税票\n开票品名和数量\n1 行\n采购合同\t报关品名\t开票品名\t数量\t金额\nPC-BAG2EA\t模拟围巾样品\t模拟赠样\t1 pcs\tCNY 0.00\n税票催收提醒\n0 条\n标题\t到期日\t状态\n发送后自动生成税票催收提醒\n全局税票催收\n0 条\n标题\t到期日\t状态\n暂无税票催收提醒",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "发送开票通知",
+          false
+        ],
+        [
+          "BUTTON",
+          "登记税票",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "采购合同 报关品名 开票品名 数量 金额",
+        "PC-BAG2EA 模拟围巾样品 模拟赠样 1 pcs CNY 0.00",
+        "标题 到期日 状态",
+        "发送后自动生成税票催收提醒",
+        "标题 到期日 状态",
+        "暂无税票催收提醒"
+      ],
+      "shot": "screenshots/零金额回查-a-1280.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/purchase/invoice-notices",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-19T03:14:42.485Z",
+      "text": "业务模块\n\n开票通知\n70\n开票通知\n2\n已发送\n0\n已收票\n0\n通知金额\nCNY 30.00\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA534-ZERO-01\t草稿\tUIQA530 测试供应商 01\tUIQA534-ZERO\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA533-CD-01-01\t草稿\tUIQA530 测试供应商 01\tUIQA533-CD-01\tCNY 30.00\t0 个\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "生成开票通知",
+          false
+        ],
+        [
+          "BUTTON",
+          "PIN-UIQA534-ZERO-01",
+          false
+        ],
+        [
+          "BUTTON",
+          "查看详情",
+          false
+        ],
+        [
+          "BUTTON",
+          "PIN-UIQA533-CD-01-01",
+          false
+        ],
+        [
+          "BUTTON",
+          "查看详情",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "开票通知 状态 供应商 报关单 金额 提醒 入口",
+        "开票通知 状态 供应商 报关单 金额 提醒 入口",
+        "PIN-UIQA534-ZERO-01 草稿 UIQA530 测试供应商 01 UIQA534-ZERO CNY 0.00 0 个 查看详情",
+        "PIN-UIQA533-CD-01-01 草稿 UIQA530 测试供应商 01 UIQA533-CD-01 CNY 30.00 0 个 查看详情"
+      ],
+      "shot": "screenshots/零金额回查-b-1280.png"
+    }
+  },
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/purchase/invoice-notices/973c13a9-3480-4d05-b335-7ee78e3a4f84?returnTo=%2Fpurchase%2Finvoice-notices",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-19T03:14:42.945Z",
+      "text": "业务模块\n\n开票通知\n70\n开票通知\n2\n已发送\n0\n已收票\n0\n通知金额\nCNY 30.00\n待催收\n0\n开票通知明细\n返回列表\n开票通知\nPIN-UIQA534-ZERO-01\n状态/通知日\n草稿 / 2026-12-19\n供应商\nUIQA530 测试供应商 01\n报关单号\nUIQA534-ZERO\n报关日期\n2026-12-19\n开票数量\n1\n通知金额\nCNY 0.00\n发送人\n未发送\n税票号\n未收票\n开票通知备注\n\nUIQA534 模拟零金额样品，仅留草稿，不发送不登记收票\n\n发送开票通知\n登记税票\n开票品名和数量\n1 行\n采购合同\t报关品名\t开票品名\t数量\t金额\nPC-BAG2EA\t模拟围巾样品\t模拟赠样\t1 pcs\tCNY 0.00\n税票催收提醒\n0 条\n标题\t到期日\t状态\n发送后自动生成税票催收提醒\n全局税票催收\n0 条\n标题\t到期日\t状态\n暂无税票催收提醒",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "发送开票通知",
+          false
+        ],
+        [
+          "BUTTON",
+          "登记税票",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "采购合同 报关品名 开票品名 数量 金额",
+        "PC-BAG2EA 模拟围巾样品 模拟赠样 1 pcs CNY 0.00",
+        "标题 到期日 状态",
+        "发送后自动生成税票催收提醒",
+        "标题 到期日 状态",
+        "暂无税票催收提醒"
+      ],
+      "shot": "screenshots/零金额回查-a-390.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/purchase/invoice-notices",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-19T03:14:43.454Z",
+      "text": "业务模块\n\n开票通知\n70\n开票通知\n2\n已发送\n0\n已收票\n0\n通知金额\nCNY 30.00\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA534-ZERO-01\t草稿\tUIQA530 测试供应商 01\tUIQA534-ZERO\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA533-CD-01-01\t草稿\tUIQA530 测试供应商 01\tUIQA533-CD-01\tCNY 30.00\t0 个\t\n查看详情\n共 2 条\n1",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "生成开票通知",
+          false
+        ],
+        [
+          "BUTTON",
+          "PIN-UIQA534-ZERO-01",
+          false
+        ],
+        [
+          "BUTTON",
+          "查看详情",
+          false
+        ],
+        [
+          "BUTTON",
+          "PIN-UIQA533-CD-01-01",
+          false
+        ],
+        [
+          "BUTTON",
+          "查看详情",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "开票通知 状态 供应商 报关单 金额 提醒 入口",
+        "开票通知 状态 供应商 报关单 金额 提醒 入口",
+        "PIN-UIQA534-ZERO-01 草稿 UIQA530 测试供应商 01 UIQA534-ZERO CNY 0.00 0 个 查看详情",
+        "PIN-UIQA533-CD-01-01 草稿 UIQA530 测试供应商 01 UIQA533-CD-01 CNY 30.00 0 个 查看详情"
+      ],
+      "shot": "screenshots/零金额回查-b-390.png"
+    }
+  }
+]

@@ -7067,9 +7067,68 @@
           "../../UIQA-20261218/round-530/screenshots/pair-14-1280-end.png",
           "../../UIQA-20261218/round-530/screenshots/pair-14-390-A.png",
           "../../UIQA-20261218/round-530/screenshots/pair-14-390-B.png",
-          "../../UIQA-20261218/round-530/screenshots/pair-14-390-end.png"
+          "../../UIQA-20261218/round-530/screenshots/pair-14-390-end.png",
+          "../../UIQA-20261219/round-534/统一缺陷清单.md",
+          "../../UIQA-20261219/round-534/screenshots/fee-pair-a-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-pair-b-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-records-a-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-records-b-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-pair-a-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-pair-b-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-records-a-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-records-b-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-pair-a-390.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-pair-b-390.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-records-a-390.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-records-b-390.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-wrong-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-correct-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-wrong-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-correct-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-wrong-390.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-correct-390.png",
+          "../../UIQA-20261219/round-534/复验/复验报告.md",
+          "../../UIQA-20261219/round-534/复验/screenshots/empty-approval-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/empty-approval-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/empty-approval-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/empty-list-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/empty-list-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/empty-list-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/failed-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/paid-approval-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/paid-approval-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/paid-approval-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/paid-list-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/paid-list-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/paid-list-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/recovered-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/refresh-approval-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/refresh-approval-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/refresh-approval-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/refresh-list-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/refresh-list-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/refresh-list-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/switch-approval-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/switch-approval-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/switch-approval-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/switch-list-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/switch-list-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/switch-list-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/two-invoices-a-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/two-invoices-a-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/two-invoices-a-390.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/two-invoices-b-1280.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/two-invoices-b-1440.png",
+          "../../UIQA-20261219/round-534/复验/screenshots/two-invoices-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /finance/fees，右侧 /finance/fees，对照 QA261112-FEE01。发票已付清，对应详情已付 USD 20.00、未付 USD 0.00，费用类型相符。"
+        "reason": "2026-12-19 UIQA534 复验。01 号发票仅展示本票 FPR-A4CTXH，金额 4.50 且已审批。02 号未付 5.50，没有申请；审批区清空并禁用。刷新、往返和加载失败重试均未带入外票信息。",
+        "defect_id": "Q1207-138",
+        "defect_retest": {
+          "date": "2026-12-19",
+          "bundle": "index-B09NfaqT.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261219/round-534/复验/复验报告.md"
+        }
       },
       {
         "id": "F02",
@@ -7101,7 +7160,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-fees-list-1440.png",
@@ -7165,9 +7224,24 @@
           "../../UIQA-20261218/round-533/screenshots/货代与付款-b-390.png",
           "../../UIQA-20261218/round-533/screenshots/货代与付款-end-a-390.png",
           "../../UIQA-20261218/round-533/screenshots/货代与付款-end-b-390.png",
-          "../../UIQA-20261218/round-533/screenshots/start-finance-fees-1440.png"
+          "../../UIQA-20261218/round-533/screenshots/start-finance-fees-1440.png",
+          "../../UIQA-20261219/round-534/逐项执行台账.md",
+          "../../UIQA-20261219/round-534/screenshots/fee-extra-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/fee-rejected-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/付费重查-a-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/付费重查-b-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/付费重查-a-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/付费重查-b-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/付费重查-a-390.png",
+          "../../UIQA-20261219/round-534/screenshots/付费重查-b-390.png",
+          "../../UIQA-20261219/round-534/screenshots/历史费用-a-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/历史费用-b-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/历史费用-a-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/历史费用-b-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/历史费用-a-390.png",
+          "../../UIQA-20261219/round-534/screenshots/历史费用-b-390.png"
         ],
-        "reason": "UIQA533 2026-12-18。实际支付 4.50，未付 0。21 张费用发票未发现历史超付。供应商发票与货代费用发票是不同业务，未混用。"
+        "reason": "UIQA534 2026-12-19。明确拦截超过未付余额的申请，保留 5.51。刷新后原票已付 0、未付 5.50，未增加申请。8080 的货代票实付为 USD 20.00，未取得历史超付款。另见 F01 的申请归属问题。"
       },
       {
         "id": "F05",
@@ -14899,7 +14973,7 @@
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reports.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
@@ -15118,9 +15192,23 @@
           "../../UIQA-20261218/round-533/screenshots/date-open-0-390.png",
           "../../UIQA-20261218/round-533/screenshots/date-open-1-390.png",
           "../../UIQA-20261218/round-533/screenshots/rpt-open-390.png",
-          "../../UIQA-20261218/round-533/screenshots/rpt-selected-390.png"
+          "../../UIQA-20261218/round-533/screenshots/rpt-selected-390.png",
+          "../../UIQA-20261219/round-534/逐项执行台账.md",
+          "../../UIQA-20261219/round-534/screenshots/real-dates-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/date-options-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/date-selection-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/real-dates-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/date-options-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/date-selection-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/real-dates-390.png",
+          "../../UIQA-20261219/round-534/screenshots/date-options-390.png",
+          "../../UIQA-20261219/round-534/screenshots/date-selection-390.png",
+          "../../UIQA-20261219/round-534/screenshots/date-boundary-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/date-boundary-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/date-boundary-390.png",
+          "../../UIQA-20261219/round-534/screenshots/date-manual.png"
         ],
-        "reason": "UIQA533 2026-12-18。状态选项全在视口并可点击，键盘日期正确。日历本体没有出现在网页截图和可访问树中，无法核实日历边缘命中。",
+        "reason": "UIQA534 2026-12-19。每个面板读取 42 个日期格，月初和月末在可用网格内，选择后关闭并回填。用户确认两端均可点击无遮挡，接回窗口为 1500×801，值正确。状态末项在手机下缘 y=729 可点击。原生日历不在网页截图中，浮层位置文件含日期格几何与状态。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -19744,9 +19832,15 @@
           "../../UIQA-20261218/round-533/screenshots/mcp-initial-1440.png",
           "../../UIQA-20261218/round-533/screenshots/gate-1440.png",
           "../../UIQA-20261218/round-533/screenshots/gate-1280.png",
-          "../../UIQA-20261218/round-533/screenshots/gate-390.png"
+          "../../UIQA-20261218/round-533/screenshots/gate-390.png",
+          "../../UIQA-20261219/round-534/逐项执行台账.md",
+          "../../UIQA-20261219/round-534/screenshots/mcp-initial-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-390.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-history.png"
         ],
-        "reason": "UIQA533 2026-12-18。服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。"
+        "reason": "UIQA534 2026-12-19。没有开关变更授权。关闭页无凭据确认框，未启用、未签发令牌。当前无法核实保存后的持久性。"
       },
       {
         "id": "D09",
@@ -19791,9 +19885,15 @@
           "../../UIQA-20261218/round-533/screenshots/mcp-initial-1440.png",
           "../../UIQA-20261218/round-533/screenshots/gate-1440.png",
           "../../UIQA-20261218/round-533/screenshots/gate-1280.png",
-          "../../UIQA-20261218/round-533/screenshots/gate-390.png"
+          "../../UIQA-20261218/round-533/screenshots/gate-390.png",
+          "../../UIQA-20261219/round-534/逐项执行台账.md",
+          "../../UIQA-20261219/round-534/screenshots/mcp-initial-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-390.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-history.png"
         ],
-        "reason": "UIQA533 2026-12-18。服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。"
+        "reason": "UIQA534 2026-12-19。没有开关变更授权。关闭页无凭据确认框，未启用、未签发令牌。当前无法核实开关保存中、断网与重试。"
       },
       {
         "id": "D10",
@@ -19838,9 +19938,15 @@
           "../../UIQA-20261218/round-533/screenshots/mcp-initial-1440.png",
           "../../UIQA-20261218/round-533/screenshots/gate-1440.png",
           "../../UIQA-20261218/round-533/screenshots/gate-1280.png",
-          "../../UIQA-20261218/round-533/screenshots/gate-390.png"
+          "../../UIQA-20261218/round-533/screenshots/gate-390.png",
+          "../../UIQA-20261219/round-534/逐项执行台账.md",
+          "../../UIQA-20261219/round-534/screenshots/mcp-initial-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-390.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-history.png"
         ],
-        "reason": "UIQA533 2026-12-18。服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。"
+        "reason": "UIQA534 2026-12-19。没有开关变更授权。关闭页无凭据确认框，未启用、未签发令牌。当前无法核实取消确认和焦点返回。"
       },
       {
         "id": "E01",
@@ -20029,9 +20135,15 @@
           "../../UIQA-20261218/round-533/screenshots/mcp-initial-1440.png",
           "../../UIQA-20261218/round-533/screenshots/gate-1440.png",
           "../../UIQA-20261218/round-533/screenshots/gate-1280.png",
-          "../../UIQA-20261218/round-533/screenshots/gate-390.png"
+          "../../UIQA-20261218/round-533/screenshots/gate-390.png",
+          "../../UIQA-20261219/round-534/逐项执行台账.md",
+          "../../UIQA-20261219/round-534/screenshots/mcp-initial-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-1440.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-1280.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-pre-390.png",
+          "../../UIQA-20261219/round-534/screenshots/mcp-history.png"
         ],
-        "reason": "UIQA533 2026-12-18。服务关闭，未获得全局开关操作授权。未签发令牌，未进入启用后的操作或确认弹窗。"
+        "reason": "UIQA534 2026-12-19。没有开关变更授权。关闭页无凭据确认框，未启用、未签发令牌。当前无法核实服务启用和恢复关闭的业务流程。"
       },
       {
         "id": "G01",

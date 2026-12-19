@@ -1,0 +1,136 @@
+{
+  "left": {
+    "url": "http://localhost:8080/purchase/invoice-notices/d4abb9be-0518-42d9-91e0-d4b431f67728?returnTo=%2Fpurchase%2Finvoice-notices",
+    "view": [
+      1440,
+      900
+    ],
+    "time": "2026-12-19T03:10:09.762Z",
+    "text": "业务模块\n\n开票通知\n80\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知明细\n返回列表\n开票通知\nPIN-UIQA-20261117-04-01\n状态/通知日\n已收票 / 2026-11-17\n供应商\nQA261112 测试供应商\n报关单号\nUIQA-20261117-04\n报关日期\n2026-11-17\n开票数量\n1\n通知金额\nCNY 0.01\n发送人\n未发送\n税票号\nUIQA-20261117-04-TAX01\n开票通知备注\n\nUIQA持久化验收专用，0.01元测试通知；非真实交易。\n\n发送开票通知\n登记税票\n开票品名和数量\n1 行\n采购合同\t报关品名\t开票品名\t数量\t金额\n未关联\tUIQA测试品名\tUIQA测试开票品名\t1 pcs\tCNY 0.01\n税票催收提醒\n0 条\n标题\t到期日\t状态\n发送后自动生成税票催收提醒\n全局税票催收\n0 条\n标题\t到期日\t状态\n暂无税票催收提醒",
+    "links": [
+      [
+        "BUTTON",
+        "80",
+        false
+      ],
+      [
+        "BUTTON",
+        "系统设置",
+        false
+      ],
+      [
+        "BUTTON",
+        "返回列表",
+        false
+      ],
+      [
+        "BUTTON",
+        "发送开票通知",
+        true
+      ],
+      [
+        "BUTTON",
+        "登记税票",
+        true
+      ]
+    ],
+    "files": [],
+    "dialog": [],
+    "rows": [
+      "采购合同 报关品名 开票品名 数量 金额",
+      "未关联 UIQA测试品名 UIQA测试开票品名 1 pcs CNY 0.01",
+      "标题 到期日 状态",
+      "发送后自动生成税票催收提醒",
+      "标题 到期日 状态",
+      "暂无税票催收提醒"
+    ],
+    "shot": "screenshots/historical-paid-a-1440.png"
+  },
+  "right": {
+    "url": "http://localhost:8080/finance/payments",
+    "view": [
+      1440,
+      900
+    ],
+    "time": "2026-12-19T03:10:09.921Z",
+    "text": "业务模块\n\n付款管理\n80\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+    "links": [
+      [
+        "BUTTON",
+        "80",
+        false
+      ],
+      [
+        "BUTTON",
+        "系统设置",
+        false
+      ],
+      [
+        "BUTTON",
+        "查询",
+        false
+      ],
+      [
+        "BUTTON",
+        "发票登记",
+        false
+      ],
+      [
+        "BUTTON",
+        "UIQA-20261117-04-INV01",
+        false
+      ],
+      [
+        "BUTTON",
+        "QA261112-INV01",
+        false
+      ],
+      [
+        "BUTTON",
+        null,
+        true
+      ],
+      [
+        "A",
+        "1",
+        false
+      ],
+      [
+        "BUTTON",
+        null,
+        true
+      ],
+      [
+        "BUTTON",
+        "查询",
+        false
+      ],
+      [
+        "BUTTON",
+        null,
+        true
+      ],
+      [
+        "A",
+        "1",
+        false
+      ],
+      [
+        "BUTTON",
+        null,
+        true
+      ]
+    ],
+    "files": [],
+    "dialog": [],
+    "rows": [
+      "供应商发票 状态 供应商 采购合同 发票金额 已付 未付 超付",
+      "UIQA-20261117-04-INV01 已付清 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 -",
+      "QA261112-INV01 已付清 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00",
+      "供应商发票 供应商 采购合同 发票金额 已付款 应付余额 超付 状态",
+      "QA261112-INV01 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00 已付清",
+      "UIQA-20261117-04-INV01 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 - 已付清"
+    ],
+    "shot": "screenshots/historical-paid-b-1440.png"
+  }
+}
