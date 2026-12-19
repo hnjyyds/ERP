@@ -6,10 +6,8 @@ import {
   createFeePaymentRequest,
   createPartnerFeeInvoice,
   listFeePayables,
-  listFeePaymentRequests,
   listPartnerFeeInvoices,
   type FeePayableItem,
-  type FeePaymentRequest,
   type PartnerFeeInvoice,
 } from '@/api'
 import { showError } from '@/shared/errors'
@@ -91,19 +89,12 @@ export function useFeesModule(env: FinanceModuleEnv) {
     parsePageParam(urlQuery.params, 'fee_invoices_page'),
   )
 
-  const feePaymentRequestsPager = useTablePagination(
-    undefined,
-    parsePageParam(urlQuery.params, 'fee_requests_page'),
-  )
-
   const feePayablesPager = useTablePagination(
     undefined,
     parsePageParam(urlQuery.params, 'fee_payables_page'),
   )
 
   const [partnerFeeInvoices, setPartnerFeeInvoices] = useState<PartnerFeeInvoice[]>([])
-
-  const [feePaymentRequests, setFeePaymentRequests] = useState<FeePaymentRequest[]>([])
 
   const [feePayables, setFeePayables] = useState<FeePayableItem[]>([])
 
@@ -114,10 +105,6 @@ export function useFeesModule(env: FinanceModuleEnv) {
   )
 
   const appliedFeeInvoiceSignatureRef = useRef(feeInvoiceSignature(urlQuery.params))
-
-  const feePaymentRequestsUrlPage = urlQuery.params.get('fee_requests_page') ?? ''
-
-  const appliedFeePaymentRequestsPageRef = useRef(feePaymentRequestsUrlPage)
 
   const [feePayableFilters, setFeePayableFilters] = useState(() =>
     feePayableFiltersFromParams(urlQuery.params),
@@ -147,10 +134,6 @@ export function useFeesModule(env: FinanceModuleEnv) {
 
   const [partnerFeeInvoicesLoadError, setPartnerFeeInvoicesLoadError] = useState(false)
 
-  const [loadingFeePaymentRequests, setLoadingFeePaymentRequests] = useState(false)
-
-  const [feePaymentRequestsLoadError, setFeePaymentRequestsLoadError] = useState(false)
-
   const [loadingFeePayables, setLoadingFeePayables] = useState(false)
 
   const [feePayablesLoadError, setFeePayablesLoadError] = useState(false)
@@ -161,47 +144,47 @@ export function useFeesModule(env: FinanceModuleEnv) {
 
   const [submittingFeePaymentApproval, setSubmittingFeePaymentApproval] = useState(false)
 
-  const selectedPartnerFeeInvoice = useMemo(
-    () =>
-      partnerFeeInvoices.find((item) => item.id === selectedPartnerFeeInvoiceId) ??
-      partnerFeeInvoices[0] ??
-      null,
-    [partnerFeeInvoices, selectedPartnerFeeInvoiceId],
-  )
+  // 详情必须对应路由中的发票，未命中时不能回退到其他发票。
+  const invoiceId = activeModule === 'fees' ? detailId : null
+  const selectedPartnerFeeInvoice = useMemo(() => {
+    if (invoiceId) return partnerFeeInvoices.find((item) => item.id === invoiceId) ?? null
+    return partnerFeeInvoices.find((item) => item.id === selectedPartnerFeeInvoiceId) ?? null
+  }, [partnerFeeInvoices, selectedPartnerFeeInvoiceId, invoiceId])
 
-  const selectedFeePaymentRequest = useMemo(
-    () =>
-      feePaymentRequests.find((item) => item.id === selectedFeePaymentRequestId) ??
-      feePaymentRequests[0] ??
-      null,
-    [feePaymentRequests, selectedFeePaymentRequestId],
+  // 发票接口已按发票 ID 返回完整的申请明细，不能用跨发票的全局申请列表回填。
+  const invoiceVersion = useRef(0)
+  const activeInvoiceRef = useRef(invoiceId)
+  const feePaymentRequests = useMemo(
+    () => selectedPartnerFeeInvoice?.fee_payment_requests.filter(
+      (item) => item.partner_fee_invoice_id === invoiceId,
+    ) ?? [],
+    [invoiceId, selectedPartnerFeeInvoice],
   )
+  const selectedFeePaymentRequest =
+    feePaymentRequests.find((item) => item.id === selectedFeePaymentRequestId) ??
+    feePaymentRequests.find((item) => item.status === 'submitted') ??
+    feePaymentRequests[0] ?? null
 
   useEffect(() => {
-    if (!selectedPartnerFeeInvoice) return
-    const requestForInvoice =
-      selectedFeePaymentRequest?.partner_fee_invoice_id === selectedPartnerFeeInvoice.id
-        ? selectedFeePaymentRequest
-        : null
-    setFeePaymentRequestForm((current) => ({
-      ...current,
-      partner_fee_invoice_id: selectedPartnerFeeInvoice.id,
-      requested_amount: selectedPartnerFeeInvoice.unpaid_amount,
-      currency: selectedPartnerFeeInvoice.currency,
-    }))
-    setFeePaymentApprovalForm((current) => ({
-      ...current,
-      approved_amount:
-        requestForInvoice?.requested_amount ?? selectedPartnerFeeInvoice.unpaid_amount,
-    }))
-  }, [
-    selectedPartnerFeeInvoice?.id,
-    selectedPartnerFeeInvoice?.unpaid_amount,
-    selectedPartnerFeeInvoice?.currency,
-    selectedFeePaymentRequest?.id,
-    selectedFeePaymentRequest?.partner_fee_invoice_id,
-    selectedFeePaymentRequest?.requested_amount,
-  ])
+    activeInvoiceRef.current = invoiceId
+    setSelectedFeePaymentRequestId(env.itemId ?? null)
+  }, [invoiceId, env.itemId])
+
+  useEffect(() => {
+    setFeePaymentRequestForm(initialFeePaymentRequestForm(selectedPartnerFeeInvoice ?? undefined))
+  }, [selectedPartnerFeeInvoice?.id, selectedPartnerFeeInvoice?.unpaid_amount, selectedPartnerFeeInvoice?.currency])
+
+  useEffect(() => {
+    const request = selectedFeePaymentRequest
+    const form = initialFeePaymentApprovalForm(request?.requested_amount ?? '', currentUser.display_name)
+    if (request && request.status !== 'submitted') {
+      form.approved_amount = request.approved_amount
+      form.approved_at = request.approved_at ?? ''
+      form.payment_account = request.payment_account ?? ''
+      form.remark = request.remark ?? ''
+    }
+    setFeePaymentApprovalForm(form)
+  }, [invoiceId, selectedFeePaymentRequest, currentUser.display_name])
 
   async function loadPartnerFeeInvoices(
     preferredId?: string,
@@ -209,6 +192,7 @@ export function useFeesModule(env: FinanceModuleEnv) {
     pageSizeOverride?: number,
     filtersOverride?: FeeInvoiceFilters,
   ) {
+    const version = ++invoiceVersion.current
     setLoadingPartnerFeeInvoices(true)
     setPartnerFeeInvoicesLoadError(false)
     setError('')
@@ -225,6 +209,7 @@ export function useFeesModule(env: FinanceModuleEnv) {
         limit: pageSize,
         offset: (page - 1) * pageSize,
       })
+      if (version !== invoiceVersion.current) return
       setPartnerFeeInvoices(result.items)
       partnerFeeInvoicesPager.setTotal(result.total)
       const nextInvoiceId =
@@ -239,45 +224,11 @@ export function useFeesModule(env: FinanceModuleEnv) {
         null
       setSelectedPartnerFeeInvoiceId(nextInvoiceId)
     } catch (caught) {
+      if (version !== invoiceVersion.current) return
       setPartnerFeeInvoicesLoadError(true)
       showError(caught, t('finance.fee.message.loadInvoicesFailed'))
     } finally {
-      setLoadingPartnerFeeInvoices(false)
-    }
-  }
-
-  async function loadFeePaymentRequests(
-    preferredId?: string,
-    pageOverride?: number,
-    pageSizeOverride?: number,
-  ) {
-    setLoadingFeePaymentRequests(true)
-    setFeePaymentRequestsLoadError(false)
-    setError('')
-    try {
-      const page = pageOverride ?? feePaymentRequestsPager.page
-      const pageSize = pageSizeOverride ?? feePaymentRequestsPager.pageSize
-      const result = await listFeePaymentRequests({
-        partner_id: feeInvoiceFilters.partner.trim() || undefined,
-        shipment_no: feeInvoiceFilters.shipment.trim() || undefined,
-        limit: pageSize,
-        offset: (page - 1) * pageSize,
-      })
-      setFeePaymentRequests(result.items)
-      feePaymentRequestsPager.setTotal(result.total)
-      const nextRequestId =
-        preferredId ??
-        (result.items.some((item) => item.id === selectedFeePaymentRequestId)
-          ? selectedFeePaymentRequestId
-          : null) ??
-        result.items[0]?.id ??
-        null
-      setSelectedFeePaymentRequestId(nextRequestId)
-    } catch (caught) {
-      setFeePaymentRequestsLoadError(true)
-      showError(caught, t('finance.fee.message.loadPaymentRequestsFailed'))
-    } finally {
-      setLoadingFeePaymentRequests(false)
+      if (version === invoiceVersion.current) setLoadingPartnerFeeInvoices(false)
     }
   }
 
@@ -339,6 +290,9 @@ export function useFeesModule(env: FinanceModuleEnv) {
 
   async function submitFeePaymentRequest(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (!invoiceId || !selectedPartnerFeeInvoice ||
+      feePaymentRequestForm.partner_fee_invoice_id !== invoiceId || submittingFeePaymentRequest ||
+      loadingPartnerFeeInvoices || partnerFeeInvoicesLoadError) return
     if (!feePaymentRequestForm.reviewer_id) {
       showError(new Error(t('finance.fee.validation.reviewerRequired')))
       return
@@ -348,9 +302,11 @@ export function useFeesModule(env: FinanceModuleEnv) {
     setError('')
     try {
       const created = await createFeePaymentRequest(feePaymentRequestPayload(feePaymentRequestForm))
+      if (activeInvoiceRef.current !== invoiceId) return
       setMessage(t('finance.fee.message.paymentRequestCreated', { code: created.request_no }))
       setFeePaymentRequestForm(initialFeePaymentRequestForm(selectedPartnerFeeInvoice ?? undefined))
-      await loadFeePaymentRequests(created.id)
+      setSelectedFeePaymentRequestId(created.id)
+      await loadPartnerFeeInvoices(invoiceId)
     } catch (caught) {
       showError(caught, t('finance.fee.message.paymentRequestCreateFailed'))
     } finally {
@@ -360,7 +316,10 @@ export function useFeesModule(env: FinanceModuleEnv) {
 
   async function submitFeePaymentApproval(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (!selectedFeePaymentRequest) return
+    if (!selectedFeePaymentRequest || !selectedPartnerFeeInvoice ||
+      selectedFeePaymentRequest.partner_fee_invoice_id !== selectedPartnerFeeInvoice.id ||
+      selectedFeePaymentRequest.status !== 'submitted' || submittingFeePaymentApproval ||
+      loadingPartnerFeeInvoices || partnerFeeInvoicesLoadError) return
     if (
       !canApproveAssignedRecord(
         currentUser,
@@ -388,9 +347,9 @@ export function useFeesModule(env: FinanceModuleEnv) {
         selectedFeePaymentRequest.id,
         feePaymentApprovalPayload(feePaymentApprovalForm),
       )
+      if (activeInvoiceRef.current !== invoiceId) return
       setMessage(t('finance.fee.message.paymentRequestApproved', { code: approved.request_no }))
       setFeePaymentApprovalForm(initialFeePaymentApprovalForm('', currentUser.display_name))
-      await loadFeePaymentRequests(approved.id)
       await loadPartnerFeeInvoices(selectedPartnerFeeInvoice?.id)
       await loadFeePayables()
     } catch (caught) {
@@ -412,13 +371,6 @@ export function useFeesModule(env: FinanceModuleEnv) {
     })
     appliedFeeInvoiceSignatureRef.current = feeInvoiceSignature(new URLSearchParams(nextSearch))
     await loadPartnerFeeInvoices(undefined, next.page, next.pageSize, feeInvoiceFilters)
-  }
-
-  async function changeFeePaymentRequestsPage(nextPage: number, nextPageSize: number) {
-    const next = feePaymentRequestsPager.changePage(nextPage, nextPageSize)
-    appliedFeePaymentRequestsPageRef.current = next.page === 1 ? '' : String(next.page)
-    urlQuery.update({ fee_requests_page: next.page === 1 ? null : next.page })
-    await loadFeePaymentRequests(undefined, next.page, next.pageSize)
   }
 
   async function changeFeePayablesPage(nextPage: number, nextPageSize: number) {
@@ -491,14 +443,6 @@ export function useFeesModule(env: FinanceModuleEnv) {
   }, [urlQuery.search])
 
   useEffect(() => {
-    if (appliedFeePaymentRequestsPageRef.current === feePaymentRequestsUrlPage) return
-    appliedFeePaymentRequestsPageRef.current = feePaymentRequestsUrlPage
-    const nextPage = parsePageParam(urlQuery.params, 'fee_requests_page')
-    feePaymentRequestsPager.setPage(nextPage)
-    void loadFeePaymentRequests(undefined, nextPage, feePaymentRequestsPager.pageSize)
-  }, [feePaymentRequestsUrlPage])
-
-  useEffect(() => {
     const signature = feePayableSignature(urlQuery.params)
     if (appliedFeePayableSignatureRef.current === signature) return
     appliedFeePayableSignatureRef.current = signature
@@ -510,13 +454,15 @@ export function useFeesModule(env: FinanceModuleEnv) {
   }, [urlQuery.search])
 
   const selectedFeePaymentRequestCanApprove =
+    !loadingPartnerFeeInvoices && !partnerFeeInvoicesLoadError &&
+    selectedPartnerFeeInvoice != null &&
+    selectedFeePaymentRequest?.partner_fee_invoice_id === selectedPartnerFeeInvoice.id &&
     selectedFeePaymentRequest?.status === 'submitted' &&
     canApproveAssignedRecord(currentUser, selectedFeePaymentRequest.reviewer_id, 'finance:view') &&
     selectedFeePaymentRequest.requester_user_id !== currentUser.id
 
   return {
     changeFeePayablesPage,
-    changeFeePaymentRequestsPage,
     changePartnerFeeInvoicesPage,
     clearFeeInvoiceFilters,
     clearFeePayableFilters,
@@ -539,14 +485,9 @@ export function useFeesModule(env: FinanceModuleEnv) {
     feePaymentApprovalForm,
     feePaymentRequestForm,
     feePaymentRequests,
-    feePaymentRequestsLoadError,
-    feePaymentRequestsPagination: feePaymentRequestsPager.pagination,
-    feePaymentRequestsTotal: feePaymentRequestsPager.total,
     loadFeePayables,
-    loadFeePaymentRequests,
     loadPartnerFeeInvoices,
     loadingFeePayables,
-    loadingFeePaymentRequests,
     loadingPartnerFeeInvoices,
     partnerFeeInvoiceForm: feeInvoiceModal.form,
     partnerFeeInvoiceNoError,

@@ -1,8 +1,9 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { act, fireEvent, render, renderHook, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { FinancePage } from '@/app/pages/finance/FinancePage'
 import * as api from '@/api'
+import { useFeesModule } from '@/app/pages/finance/hooks/useFeesModule'
 import { ConfigProvider } from 'antd'
 import type {
   BankReceipt,
@@ -226,6 +227,84 @@ describe('FinancePage', () => {
   beforeEach(() => {
     vi.clearAllMocks()
     window.history.replaceState({}, '', '/finance/receipts')
+  })
+
+  it('后返回的旧发票查询不能覆盖已切换的发票', async () => {
+    let resolveOld!: (result: api.PartnerFeeInvoiceList) => void
+    const old = new Promise<api.PartnerFeeInvoiceList>((resolve) => { resolveOld = resolve })
+    const next = { ...partnerFeeInvoiceFixture, id: 'new', invoice_no: 'PFI-NEW' }
+    vi.spyOn(api, 'listPartnerFeeInvoices')
+      .mockReturnValueOnce(old)
+      .mockResolvedValueOnce({ items: [next], total: 1 })
+    const { result, rerender } = renderHook((id: string) => useFeesModule({
+      activeModule: 'fees', detailId: id, itemId: null, currentUser,
+      setMessage: vi.fn(), setError: vi.fn(), loadOverview: vi.fn(),
+    }), { initialProps: partnerFeeInvoiceFixture.id })
+    let previous!: Promise<void>
+    act(() => { previous = result.current.loadPartnerFeeInvoices() })
+    rerender(next.id)
+    await act(async () => { await result.current.loadPartnerFeeInvoices() })
+    expect(result.current.selectedPartnerFeeInvoice?.invoice_no).toBe('PFI-NEW')
+    await act(async () => {
+      resolveOld({ items: [partnerFeeInvoiceFixture], total: 1 })
+      await previous
+    })
+    expect(result.current.selectedPartnerFeeInvoice?.invoice_no).toBe('PFI-NEW')
+    expect(result.current.feePaymentRequestForm.partner_fee_invoice_id).toBe(next.id)
+    expect(result.current.loadingPartnerFeeInvoices).toBe(false)
+  })
+
+  it('切换费用发票只显示本票申请，清空其他发票的审批金额、账号与备注', async () => {
+    const first = partnerFeeInvoiceFixture
+    const request: api.FeePaymentRequest = {
+      id: 'req-a', request_no: 'FPR-A', partner_fee_invoice_id: first.id,
+      partner_fee_invoice_no: first.invoice_no, partner_id: null, partner_name: first.partner_name,
+      partner_type: null, shipment_plan_id: null, shipment_no: null, sales_user_id: null,
+      sales_user_name: null, fee_type: first.fee_type, request_date: '2026-12-19',
+      requested_amount: '4.50', approved_amount: '0.00', paid_amount: '0.00', currency: 'USD',
+      status: 'submitted', requester_user_id: 'other', requester_user_name: '申请人',
+      reviewer_id: currentUser.id, reviewer_name: currentUser.display_name,
+      approved_at: null, payment_account: null, remark: null,
+    }
+    const items = [
+      { ...first, fee_payment_requests: [request] },
+      { ...first, id: 'invoice-b', invoice_no: 'PFI-B', unpaid_amount: '5.50' },
+      // 即使意外混入外票申请，也不能展示或审批。
+      { ...first, id: 'invoice-c', invoice_no: 'PFI-C', fee_payment_requests: [request] },
+    ]
+    vi.spyOn(api, 'listPartnerFeeInvoices').mockResolvedValue({ items, total: 3 })
+    const globalRequests = vi.spyOn(api, 'listFeePaymentRequests')
+    const approve = vi.spyOn(api, 'approveFeePaymentRequest')
+    const detail = (id: string) => (
+      <FinancePage currentUser={currentUser} view={{ module: 'fees', id }} onNavigate={onNavigate} />
+    )
+    const { rerender } = render(detail(first.id))
+    expect(await screen.findByText('FPR-A')).toBeInTheDocument()
+    await waitFor(() => expect(screen.getByLabelText('审批金额')).toHaveValue('4.50'))
+    expect(screen.getByRole('button', { name: '审批付费' })).toBeEnabled()
+    fireEvent.change(screen.getByLabelText('付款账号'), { target: { value: 'test-account' } })
+    fireEvent.change(screen.getByLabelText('审批备注'), { target: { value: '仅本单' } })
+    for (const item of items.slice(1)) {
+      rerender(detail(item.id))
+      expect(screen.queryByText('FPR-A')).toBeNull()
+      expect(screen.getByText('当前费用发票暂无付费申请')).toBeInTheDocument()
+      expect(screen.getByLabelText('申请金额')).toHaveValue(item.unpaid_amount)
+      for (const label of ['审批金额', '付款账号', '审批备注']) {
+        expect(screen.getByLabelText(label)).toHaveValue('')
+        expect(screen.getByLabelText(label)).toBeDisabled()
+      }
+      const button = screen.getByRole('button', { name: '审批付费' })
+      expect(button).toBeDisabled()
+      fireEvent.submit(button.closest('form')!)
+    }
+    rerender(detail('missing'))
+    expect(screen.queryByText('FPR-A')).toBeNull()
+    expect(screen.getByLabelText('费用发票号')).toHaveValue('')
+    expect(approve).not.toHaveBeenCalled()
+    expect(globalRequests).not.toHaveBeenCalled()
+    rerender(detail(first.id))
+    expect(await screen.findByText('FPR-A')).toBeInTheDocument()
+    expect(screen.getByLabelText('审批金额')).toHaveValue('4.50')
   })
 
   it('样品费用按币种分列，付款状态使用业务文案', async () => {

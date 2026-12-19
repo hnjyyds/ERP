@@ -112,7 +112,6 @@ function FinanceModulePage({ currentUser, view, onNavigate }: FinancePageProps) 
     paymentsModule
   const {
     loadPartnerFeeInvoices,
-    loadFeePaymentRequests,
     loadFeePayables,
     setSelectedPartnerFeeInvoiceId,
   } = feesModule
@@ -143,7 +142,6 @@ function FinanceModulePage({ currentUser, view, onNavigate }: FinancePageProps) 
     void loadPaymentRequests(activeModule === 'payments' ? (itemId ?? undefined) : undefined)
     void loadPayables()
     void loadPartnerFeeInvoices()
-    void loadFeePaymentRequests(activeModule === 'fees' ? (itemId ?? undefined) : undefined)
     void loadFeePayables()
     void loadVerificationDocuments()
     void loadVerificationUsage()

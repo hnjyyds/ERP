@@ -352,3 +352,47 @@ async def test_finance_fee_payment_rejects_excess_amount_and_permissions(
     assert unauthorized_response.status_code == 401
 
 pytestmark = pytest.mark.usefixtures("reference_master_data")
+
+
+async def test_partner_fee_invoices_keep_their_own_payment_requests(
+    api_client: AsyncClient,
+    seeded_system: None,
+) -> None:
+    token = await _login_token(api_client, "finance", "finance123")
+    business = await _login_token(api_client)
+    partner = await _create_partner(api_client, business)
+    shipment = await _approved_shipment(api_client, business)
+    headers = {"Authorization": f"Bearer {token}"}
+    url = "/api/v1/finance/fee-payment-requests"
+    invoices = [
+        await _create_partner_fee_invoice(
+            api_client, token, partner, shipment, invoice_no=f"PFI-SCOPE-{index}"
+        )
+        for index in range(3)
+    ]
+    for index, invoice in enumerate(invoices[:2]):
+        response = await api_client.post(
+            url,
+            headers=headers,
+            json={
+                "partner_fee_invoice_id": invoice["id"],
+                "request_date": f"2026-10-{29-index}",
+                "requested_amount": "10.00",
+                "currency": "USD",
+                "reviewer_id": "u-finance-manager",
+            },
+        )
+        assert response.status_code == 201
+    response = await api_client.get(
+        "/api/v1/finance/partner-fee-invoices",
+        headers=headers,
+        params={"shipment_no": shipment["code"]},
+    )
+    assert response.status_code == 200
+    data = response.json()["data"]
+    assert data["total"] == 3
+    by_id = {item["id"]: item["fee_payment_requests"] for item in data["items"]}
+    for index, invoice in enumerate(invoices):
+        requests = by_id[invoice["id"]]
+        assert len(requests) == (1 if index < 2 else 0)
+        assert all(item["partner_fee_invoice_id"] == invoice["id"] for item in requests)

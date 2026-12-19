@@ -23,7 +23,6 @@ import { t } from '@/app/appI18n'
 import { formatFinanceAmount, nullableText } from '@/app/pages/appHelpers'
 import {
   initialFeePaymentRequestForm,
-  initialFeePaymentApprovalForm,
   partnerFeeInvoiceStatusTag,
   feePaymentRequestStatusTag,
   feeTypeLabel,
@@ -65,7 +64,6 @@ export function FeesView({ model, shell }: Props) {
     loadFeePayables,
     loadPartnerFeeInvoices,
     loadingFeePayables,
-    loadingFeePaymentRequests,
     loadingPartnerFeeInvoices,
     partnerFeeInvoiceForm,
     partnerFeeInvoiceNoError,
@@ -262,9 +260,6 @@ export function FeesView({ model, shell }: Props) {
                 onClick: () => {
                   setSelectedPartnerFeeInvoiceId(record.id)
                   setFeePaymentRequestForm(initialFeePaymentRequestForm(record))
-                  setFeePaymentApprovalForm(
-                    initialFeePaymentApprovalForm(record.unpaid_amount, currentUser.display_name),
-                  )
                   goDetail('fees', record.id)
                 },
               })}
@@ -564,7 +559,7 @@ export function FeesView({ model, shell }: Props) {
                     {t('finance.fee.field.feeInvoiceNo')}
                     <Input
                       readOnly
-                      value={partnerFeeInvoices.find((invoice) => invoice.id === feePaymentRequestForm.partner_fee_invoice_id)?.invoice_no ?? selectedPartnerFeeInvoice?.invoice_no ?? ''}
+                      value={selectedPartnerFeeInvoice?.invoice_no ?? ''}
                     />
                   </label>
                   <label>
@@ -629,7 +624,7 @@ export function FeesView({ model, shell }: Props) {
                   htmlType="submit"
                   icon={<Save size={16} />}
                   loading={submittingFeePaymentRequest}
-                  disabled={!selectedPartnerFeeInvoice || !feePaymentRequestForm.reviewer_id}
+                  disabled={!selectedPartnerFeeInvoice || !feePaymentRequestForm.reviewer_id || loadingPartnerFeeInvoices || partnerFeeInvoicesLoadError}
                 >
                   {t('finance.fee.action.createPaymentRequest')}
                 </Button>
@@ -640,6 +635,7 @@ export function FeesView({ model, shell }: Props) {
                   <label>
                     {t('finance.fee.field.approvedAmount')}
                     <Input
+                      disabled={!selectedFeePaymentRequestCanApprove}
                       value={feePaymentApprovalForm.approved_amount}
                       onChange={(event) =>
                         setFeePaymentApprovalForm({
@@ -653,7 +649,8 @@ export function FeesView({ model, shell }: Props) {
                     {t('finance.fee.field.approvedAt')}
                     <Input
                       type="date"
-                      value={feePaymentApprovalForm.approved_at}
+                      disabled={!selectedFeePaymentRequestCanApprove}
+                      value={selectedFeePaymentRequest ? feePaymentApprovalForm.approved_at : ''}
                       onChange={(event) =>
                         setFeePaymentApprovalForm({
                           ...feePaymentApprovalForm,
@@ -669,6 +666,7 @@ export function FeesView({ model, shell }: Props) {
                   <label>
                     {t('finance.fee.field.paymentAccount')}
                     <Input
+                      disabled={!selectedFeePaymentRequestCanApprove}
                       value={feePaymentApprovalForm.payment_account}
                       onChange={(event) =>
                         setFeePaymentApprovalForm({
@@ -681,6 +679,7 @@ export function FeesView({ model, shell }: Props) {
                   <label>
                     {t('finance.fee.field.approvalRemark')}
                     <Input
+                      disabled={!selectedFeePaymentRequestCanApprove}
                       value={feePaymentApprovalForm.remark}
                       onChange={(event) =>
                         setFeePaymentApprovalForm({
@@ -715,6 +714,11 @@ export function FeesView({ model, shell }: Props) {
             </div>
             <section className="finance-allocation-history">
               <strong>{t('finance.fee.panel.paymentRequestList')}</strong>
+              <ListRefreshError
+                error={partnerFeeInvoicesLoadError}
+                hasData={feePaymentRequests.length > 0}
+                onRetry={() => void loadPartnerFeeInvoices()}
+              />
               <Table<FeePaymentRequest>
                 scroll={{ x: 1000 }}
                 columns={[
@@ -742,8 +746,18 @@ export function FeesView({ model, shell }: Props) {
                     render: (value: string, record) => formatFinanceAmount(value, record.currency),
                   },
                 ]}
+                locale={{
+                  emptyText: (
+                    <ListEmptyState
+                      filtered={false}
+                      emptyTitle={t('finance.fee.panel.noInvoiceRequests')}
+                      error={partnerFeeInvoicesLoadError}
+                      onRetry={() => void loadPartnerFeeInvoices()}
+                    />
+                  ),
+                }}
                 dataSource={feePaymentRequests}
-                loading={loadingFeePaymentRequests}
+                loading={loadingPartnerFeeInvoices}
                 pagination={false}
                 rowClassName={(record) =>
                   record.id === selectedFeePaymentRequest?.id ? 'selected-row' : ''
@@ -753,12 +767,6 @@ export function FeesView({ model, shell }: Props) {
                 onRow={(record) => ({
                   onClick: () => {
                     setSelectedFeePaymentRequestId(record.id)
-                    setFeePaymentApprovalForm(
-                      initialFeePaymentApprovalForm(
-                        record.requested_amount,
-                        currentUser.display_name,
-                      ),
-                    )
                   },
                 })}
               />
